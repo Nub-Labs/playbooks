@@ -1,0 +1,346 @@
+{
+ "meta": {
+  "version": "1.0.0",
+  "notebook": "manufacturing/production-planning-assistant/production_planning_assistant.ipynb",
+  "python": "3.12.13",
+  "numpy": "2.5.0",
+  "pandas": "3.0.3"
+ },
+ "dataset": {
+  "commit": "ffa6da7107adb288334bcce293f6f7cadb16a16a",
+  "workOrders": 50,
+  "jobCards": 250,
+  "late": 40,
+  "distinctActual": [
+   18
+  ],
+  "plannedMin": 1.395833,
+  "plannedMax": 37.944444,
+  "quantityCorrelation": 0.987934,
+  "jobCardTimeFields": 0
+ },
+ "items": [
+  {
+   "item_code": "FG-YK-001",
+   "item_name": "Propeller Shaft Yoke",
+   "orders": 5,
+   "planned": 1.395833,
+   "actual": 18.0,
+   "late": 5,
+   "quantity": 90.0
+  },
+  {
+   "item_code": "FG-CS-3CYL",
+   "item_name": "Crankshaft 3-Cyl",
+   "orders": 5,
+   "planned": 2.451389,
+   "actual": 18.0,
+   "late": 5,
+   "quantity": 40.0
+  },
+  {
+   "item_code": "FG-VC-001",
+   "item_name": "Valve Component Body",
+   "orders": 5,
+   "planned": 2.583333,
+   "actual": 18.0,
+   "late": 5,
+   "quantity": 80.0
+  },
+  {
+   "item_code": "FG-CP-001",
+   "item_name": "Coupling Half",
+   "orders": 5,
+   "planned": 3.076389,
+   "actual": 18.0,
+   "late": 5,
+   "quantity": 200.0
+  },
+  {
+   "item_code": "FG-FL-080",
+   "item_name": "Flange DN80 Class 300",
+   "orders": 5,
+   "planned": 3.673611,
+   "actual": 18.0,
+   "late": 5,
+   "quantity": 125.0
+  },
+  {
+   "item_code": "FG-GB-M3",
+   "item_name": "Gear Blank Module 3",
+   "orders": 5,
+   "planned": 4.868056,
+   "actual": 18.0,
+   "late": 5,
+   "quantity": 80.0
+  },
+  {
+   "item_code": "FG-FL-050",
+   "item_name": "Flange DN50 Class 150",
+   "orders": 5,
+   "planned": 7.027778,
+   "actual": 18.0,
+   "late": 5,
+   "quantity": 240.0
+  },
+  {
+   "item_code": "FG-SP-001",
+   "item_name": "Steering Spindle",
+   "orders": 5,
+   "planned": 7.319444,
+   "actual": 18.0,
+   "late": 5,
+   "quantity": 250.0
+  },
+  {
+   "item_code": "FG-CR-001",
+   "item_name": "Connecting Rod 4-Cyl",
+   "orders": 5,
+   "planned": 21.319444,
+   "actual": 18.0,
+   "late": 0,
+   "quantity": 730.0
+  },
+  {
+   "item_code": "FG-KP-001",
+   "item_name": "Knuckle Pin",
+   "orders": 5,
+   "planned": 32.111111,
+   "actual": 18.0,
+   "late": 0,
+   "quantity": 1100.0
+  }
+ ],
+ "simulation": {
+  "assumptions": {
+   "orders": 600,
+   "families": {
+    "Flange": [
+     6,
+     0.45
+    ],
+    "Shaft": [
+     9,
+     0.4
+    ],
+    "Gear blank": [
+     12,
+     0.55
+    ],
+    "Connecting rod": [
+     15,
+     0.35
+    ]
+   },
+   "secondsNote": "median days in queue and processing, and spread (sigma of the log)",
+   "plannedShare": 0.35,
+   "seed": 11
+  },
+  "trainOrders": 400,
+  "testOrders": 200,
+  "rules": [
+   {
+    "rule": "Planner estimate (processing time only)",
+    "onTime": 1,
+    "orders": 200,
+    "share": 0.005,
+    "range": [
+     0.000883,
+     0.027774
+    ],
+    "averageQuoted": 3.48,
+    "averageActual": 12.34,
+    "byFamily": {
+     "Connecting rod": 0.0,
+     "Flange": 0.0,
+     "Gear blank": 0.021277,
+     "Shaft": 0.0
+    }
+   },
+   {
+    "rule": "Average of past orders",
+    "onTime": 136,
+    "orders": 200,
+    "share": 0.68,
+    "range": [
+     0.61248,
+     0.740736
+    ],
+    "averageQuoted": 12.675,
+    "averageActual": 12.34,
+    "byFamily": {
+     "Connecting rod": 0.705882,
+     "Flange": 0.754717,
+     "Gear blank": 0.595745,
+     "Shaft": 0.653061
+    }
+   },
+   {
+    "rule": "Average plus 2 days",
+    "onTime": 154,
+    "orders": 200,
+    "share": 0.77,
+    "range": [
+     0.706916,
+     0.822907
+    ],
+    "averageQuoted": 14.675,
+    "averageActual": 12.34,
+    "byFamily": {
+     "Connecting rod": 0.784314,
+     "Flange": 0.830189,
+     "Gear blank": 0.702128,
+     "Shaft": 0.755102
+    }
+   },
+   {
+    "rule": "80th percentile",
+    "onTime": 162,
+    "orders": 200,
+    "share": 0.81,
+    "range": [
+     0.749986,
+     0.858329
+    ],
+    "averageQuoted": 15.88,
+    "averageActual": 12.34,
+    "byFamily": {
+     "Connecting rod": 0.803922,
+     "Flange": 0.830189,
+     "Gear blank": 0.787234,
+     "Shaft": 0.816327
+    }
+   },
+   {
+    "rule": "90th percentile",
+    "onTime": 182,
+    "orders": 200,
+    "share": 0.91,
+    "range": [
+     0.862233,
+     0.942313
+    ],
+    "averageQuoted": 19.075,
+    "averageActual": 12.34,
+    "byFamily": {
+     "Connecting rod": 0.921569,
+     "Flange": 0.943396,
+     "Gear blank": 0.87234,
+     "Shaft": 0.897959
+    }
+   }
+  ],
+  "curve": [
+   {
+    "percentile": 50,
+    "onTime": 0.545,
+    "quoted": 10.95,
+    "byFamily": {
+     "Connecting rod": 15.0,
+     "Flange": 7.0,
+     "Gear blank": 12.0,
+     "Shaft": 10.0
+    }
+   },
+   {
+    "percentile": 55,
+    "onTime": 0.575,
+    "quoted": 11.42,
+    "byFamily": {
+     "Connecting rod": 15.0,
+     "Flange": 7.0,
+     "Gear blank": 14.0,
+     "Shaft": 10.0
+    }
+   },
+   {
+    "percentile": 60,
+    "onTime": 0.645,
+    "quoted": 12.185,
+    "byFamily": {
+     "Connecting rod": 16.0,
+     "Flange": 8.0,
+     "Gear blank": 14.0,
+     "Shaft": 11.0
+    }
+   },
+   {
+    "percentile": 65,
+    "onTime": 0.68,
+    "quoted": 12.675,
+    "byFamily": {
+     "Connecting rod": 17.0,
+     "Flange": 8.0,
+     "Gear blank": 15.0,
+     "Shaft": 11.0
+    }
+   },
+   {
+    "percentile": 70,
+    "onTime": 0.725,
+    "quoted": 13.41,
+    "byFamily": {
+     "Connecting rod": 18.0,
+     "Flange": 8.0,
+     "Gear blank": 16.0,
+     "Shaft": 12.0
+    }
+   },
+   {
+    "percentile": 75,
+    "onTime": 0.765,
+    "quoted": 14.41,
+    "byFamily": {
+     "Connecting rod": 19.0,
+     "Flange": 9.0,
+     "Gear blank": 17.0,
+     "Shaft": 13.0
+    }
+   },
+   {
+    "percentile": 80,
+    "onTime": 0.81,
+    "quoted": 15.88,
+    "byFamily": {
+     "Connecting rod": 20.0,
+     "Flange": 10.0,
+     "Gear blank": 20.0,
+     "Shaft": 14.0
+    }
+   },
+   {
+    "percentile": 85,
+    "onTime": 0.855,
+    "quoted": 17.35,
+    "byFamily": {
+     "Connecting rod": 22.0,
+     "Flange": 10.0,
+     "Gear blank": 22.0,
+     "Shaft": 16.0
+    }
+   },
+   {
+    "percentile": 90,
+    "onTime": 0.91,
+    "quoted": 19.075,
+    "byFamily": {
+     "Connecting rod": 24.0,
+     "Flange": 11.0,
+     "Gear blank": 25.0,
+     "Shaft": 17.0
+    }
+   },
+   {
+    "percentile": 95,
+    "onTime": 0.945,
+    "quoted": 22.065,
+    "byFamily": {
+     "Connecting rod": 28.0,
+     "Flange": 13.0,
+     "Gear blank": 28.0,
+     "Shaft": 20.0
+    }
+   }
+  ]
+ }
+}

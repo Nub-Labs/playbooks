@@ -1,0 +1,434 @@
+{
+ "meta": {
+  "version": "1.0.0",
+  "notebook": "ecommerce/recommendation-engine/recommendation_engine.ipynb",
+  "python": "3.12.13",
+  "numpy": "2.5.0",
+  "pandas": "3.0.3"
+ },
+ "k": 10,
+ "techheaven": {
+  "commit": "a27504733aa28268f42d3476bcb9ef7aaad93f85",
+  "cut": "2026-02-01",
+  "orders": 5000,
+  "orderLines": 15000,
+  "catalogue": 291,
+  "ordersPerCustomer": [
+   5,
+   5
+  ],
+  "customers": 781,
+  "products": 265,
+  "precisionCeiling": 0.281818,
+  "medianTargets": 2.0,
+  "density": 0.033128,
+  "models": [
+   {
+    "model": "Item-to-item",
+    "ndcg": 0.421653,
+    "recall": 0.483371,
+    "precision": 0.158515,
+    "hitRate": 0.704225,
+    "coverage": 0.939623,
+    "diffLow": 0.055965,
+    "diffHigh": 0.088344
+   },
+   {
+    "model": "Best sellers",
+    "ndcg": 0.350275,
+    "recall": 0.312065,
+    "precision": 0.127657,
+    "hitRate": 0.536492,
+    "coverage": 0.09434,
+    "diffLow": 0.0,
+    "diffHigh": 0.0
+   },
+   {
+    "model": "Matrix factorisation",
+    "ndcg": 0.251454,
+    "recall": 0.343985,
+    "precision": 0.077465,
+    "hitRate": 0.635083,
+    "coverage": 0.837736,
+    "diffLow": -0.130489,
+    "diffHigh": -0.065142
+   },
+   {
+    "model": "Blend",
+    "ndcg": 0.155414,
+    "recall": 0.238652,
+    "precision": 0.069398,
+    "hitRate": 0.540333,
+    "coverage": 0.943396,
+    "diffLow": -0.219665,
+    "diffHigh": -0.17246
+   },
+   {
+    "model": "Random",
+    "ndcg": 0.018574,
+    "recall": 0.032878,
+    "precision": 0.008195,
+    "hitRate": 0.081946,
+    "coverage": 1.0,
+    "diffLow": -0.356897,
+    "diffHigh": -0.306856
+   },
+   {
+    "model": "Product text",
+    "ndcg": 0.011858,
+    "recall": 0.017991,
+    "precision": 0.00653,
+    "hitRate": 0.06402,
+    "coverage": 0.920755,
+    "diffLow": -0.361667,
+    "diffHigh": -0.313832
+   }
+  ],
+  "shuffled": [
+   {
+    "model": "Best sellers",
+    "ndcg": 0.258894
+   },
+   {
+    "model": "Item-to-item",
+    "ndcg": 0.197913
+   },
+   {
+    "model": "Blend",
+    "ndcg": 0.058465
+   },
+   {
+    "model": "Matrix factorisation",
+    "ndcg": 0.033918
+   },
+   {
+    "model": "Random",
+    "ndcg": 0.023456
+   },
+   {
+    "model": "Product text",
+    "ndcg": 0.016086
+   }
+  ]
+ },
+ "retail": {
+  "cut": "2011-09-01",
+  "customers": 1872,
+  "products": 2766,
+  "precisionCeiling": 0.866293,
+  "medianTargets": 19.0,
+  "density": 0.01758,
+  "models": [
+   {
+    "model": "Blend",
+    "ndcg": 0.120594,
+    "recall": 0.055491,
+    "precision": 0.103259,
+    "hitRate": 0.496795,
+    "coverage": 0.420463,
+    "diffLow": 0.060293,
+    "diffHigh": 0.076037
+   },
+   {
+    "model": "Matrix factorisation",
+    "ndcg": 0.118314,
+    "recall": 0.054023,
+    "precision": 0.102671,
+    "hitRate": 0.514423,
+    "coverage": 0.264281,
+    "diffLow": 0.05854,
+    "diffHigh": 0.073518
+   },
+   {
+    "model": "Item-to-item",
+    "ndcg": 0.114679,
+    "recall": 0.051468,
+    "precision": 0.098932,
+    "hitRate": 0.489316,
+    "coverage": 0.549168,
+    "diffLow": 0.054602,
+    "diffHigh": 0.070145
+   },
+   {
+    "model": "Product text",
+    "ndcg": 0.092266,
+    "recall": 0.045821,
+    "precision": 0.079167,
+    "hitRate": 0.410791,
+    "coverage": 0.59436,
+    "diffLow": 0.032639,
+    "diffHigh": 0.047197
+   },
+   {
+    "model": "Best sellers",
+    "ndcg": 0.052428,
+    "recall": 0.02045,
+    "precision": 0.049038,
+    "hitRate": 0.336004,
+    "coverage": 0.022415,
+    "diffLow": 0.0,
+    "diffHigh": 0.0
+   },
+   {
+    "model": "Random",
+    "ndcg": 0.012088,
+    "recall": 0.004643,
+    "precision": 0.011699,
+    "hitRate": 0.103098,
+    "coverage": 0.998554,
+    "diffLow": -0.04448,
+    "diffHigh": -0.036122
+   }
+  ],
+  "shuffled": [
+   {
+    "model": "Best sellers",
+    "ndcg": 0.099896
+   },
+   {
+    "model": "Matrix factorisation",
+    "ndcg": 0.054508
+   },
+   {
+    "model": "Item-to-item",
+    "ndcg": 0.044106
+   },
+   {
+    "model": "Blend",
+    "ndcg": 0.042124
+   },
+   {
+    "model": "Product text",
+    "ndcg": 0.030813
+   },
+   {
+    "model": "Random",
+    "ndcg": 0.01483
+   }
+  ],
+  "examples": [
+   {
+    "code": "22423",
+    "name": "Regency Cakestand 3 Tier",
+    "customers": 681,
+    "similar": [
+     {
+      "code": "22699",
+      "name": "Roses Regency Teacup And Saucer",
+      "similarity": 0.524736,
+      "shared": 248
+     },
+     {
+      "code": "22697",
+      "name": "Green Regency Teacup And Saucer",
+      "similarity": 0.509705,
+      "shared": 230
+     },
+     {
+      "code": "22698",
+      "name": "Pink Regency Teacup And Saucer",
+      "similarity": 0.478393,
+      "shared": 193
+     },
+     {
+      "code": "23173",
+      "name": "Regency Teapot Roses",
+      "similarity": 0.416861,
+      "shared": 141
+     },
+     {
+      "code": "23245",
+      "name": "Set Of 3 Regency Cake Tins",
+      "similarity": 0.396018,
+      "shared": 172
+     }
+    ]
+   },
+   {
+    "code": "85099B",
+    "name": "Jumbo Bag Red Retrospot",
+    "customers": 458,
+    "similar": [
+     {
+      "code": "22386",
+      "name": "Jumbo Bag Pink Polkadot",
+      "similarity": 0.599968,
+      "shared": 216
+     },
+     {
+      "code": "85099F",
+      "name": "Jumbo Bag Strawberry",
+      "similarity": 0.554544,
+      "shared": 185
+     },
+     {
+      "code": "23199",
+      "name": "Jumbo Bag Apples",
+      "similarity": 0.52689,
+      "shared": 179
+     },
+     {
+      "code": "85099C",
+      "name": "Jumbo Bag Baroque Black White",
+      "similarity": 0.524278,
+      "shared": 172
+     },
+     {
+      "code": "23203",
+      "name": "Jumbo Bag Vintage Doily",
+      "similarity": 0.509302,
+      "shared": 198
+     }
+    ]
+   },
+   {
+    "code": "47566",
+    "name": "Party Bunting",
+    "customers": 598,
+    "similar": [
+     {
+      "code": "23298",
+      "name": "Spotty Bunting",
+      "similarity": 0.456604,
+      "shared": 231
+     },
+     {
+      "code": "47566B",
+      "name": "Tea Time Party Bunting",
+      "similarity": 0.387287,
+      "shared": 126
+     },
+     {
+      "code": "22423",
+      "name": "Regency Cakestand 3 Tier",
+      "similarity": 0.346312,
+      "shared": 221
+     },
+     {
+      "code": "85123A",
+      "name": "White Hanging Heart T-light Holder",
+      "similarity": 0.324751,
+      "shared": 208
+     },
+     {
+      "code": "84879",
+      "name": "Assorted Colour Bird Ornament",
+      "similarity": 0.287985,
+      "shared": 153
+     }
+    ]
+   },
+   {
+    "code": "22720",
+    "name": "Set Of 3 Cake Tins Pantry Design",
+    "customers": 472,
+    "similar": [
+     {
+      "code": "22722",
+      "name": "Set Of 6 Spice Tins Pantry Design",
+      "similarity": 0.530654,
+      "shared": 202
+     },
+     {
+      "code": "23243",
+      "name": "Set Of Tea Coffee Sugar Tins Pantry",
+      "similarity": 0.490916,
+      "shared": 137
+     },
+     {
+      "code": "22666",
+      "name": "Recipe Box Pantry Yellow Design",
+      "similarity": 0.478969,
+      "shared": 193
+     },
+     {
+      "code": "22960",
+      "name": "Jam Making Set With Jars",
+      "similarity": 0.420648,
+      "shared": 193
+     },
+     {
+      "code": "22961",
+      "name": "Jam Making Set Printed",
+      "similarity": 0.38578,
+      "shared": 174
+     }
+    ]
+   },
+   {
+    "code": "84879",
+    "name": "Assorted Colour Bird Ornament",
+    "customers": 472,
+    "similar": [
+     {
+      "code": "21136",
+      "name": "Painted Metal Pears Assorted",
+      "similarity": 0.469416,
+      "shared": 131
+     },
+     {
+      "code": "22423",
+      "name": "Regency Cakestand 3 Tier",
+      "similarity": 0.312197,
+      "shared": 177
+     },
+     {
+      "code": "21754",
+      "name": "Home Building Block Word",
+      "similarity": 0.306549,
+      "shared": 114
+     },
+     {
+      "code": "85123A",
+      "name": "White Hanging Heart T-light Holder",
+      "similarity": 0.304028,
+      "shared": 173
+     },
+     {
+      "code": "47566",
+      "name": "Party Bunting",
+      "similarity": 0.287985,
+      "shared": 153
+     }
+    ]
+   },
+   {
+    "code": "20725",
+    "name": "Lunch Bag Red Retrospot",
+    "customers": 431,
+    "similar": [
+     {
+      "code": "20728",
+      "name": "Lunch Bag Cars Blue",
+      "similarity": 0.607649,
+      "shared": 242
+     },
+     {
+      "code": "22384",
+      "name": "Lunch Bag Pink Polkadot",
+      "similarity": 0.605929,
+      "shared": 240
+     },
+     {
+      "code": "20727",
+      "name": "Lunch Bag Black Skull.",
+      "similarity": 0.605163,
+      "shared": 232
+     },
+     {
+      "code": "22383",
+      "name": "Lunch Bag Suki Design",
+      "similarity": 0.591299,
+      "shared": 229
+     },
+     {
+      "code": "22382",
+      "name": "Lunch Bag Spaceboy Design",
+      "similarity": 0.589607,
+      "shared": 229
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -8,3 +8,10 @@ __pycache__/
 *.csv
 *.json
 data/
+
+# Versioned inputs and outputs that the published pages depend on
+!foundations/pagerank/data/
+!foundations/pagerank/data/*.json
+!results/*.json
+!*.v1.json
+.data-cache/

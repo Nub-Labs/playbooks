@@ -1,0 +1,1958 @@
+{
+ "meta": {
+  "version": "1.0.0",
+  "notebook": "ecommerce/ai-customer-support/ai_customer_support.ipynb",
+  "python": "3.12.13",
+  "numpy": "2.5.0",
+  "pandas": "3.0.3"
+ },
+ "knowledgeBase": {
+  "commit": "a27504733aa28268f42d3476bcb9ef7aaad93f85",
+  "policies": 9,
+  "faq": 8,
+  "guides": 2,
+  "products": 291,
+  "chunks": 368,
+  "emptySections": [
+   [
+    "Refund Policy",
+    "Refund Timelines by Payment Method"
+   ],
+   [
+    "Customer Service",
+    "Contact Options"
+   ],
+   [
+    "Payment Methods & Security",
+    "Accepted Payment Methods"
+   ],
+   [
+    "Shipping Policy",
+    "Shipping Methods & Estimated Delivery Times"
+   ]
+  ]
+ },
+ "model": {
+  "embeddings": "all-MiniLM-L6-v2",
+  "generation": "llama3 8B (Ollama, 365c0bd3c000)"
+ },
+ "questions": {
+  "version": "1.0.0",
+  "author": "Drafted with AI assistance from the knowledge base. Not customer messages and not yet reviewed by an independent person.",
+  "counts": {
+   "answerable": 32,
+   "missing": 8,
+   "account": 8,
+   "lost": 6
+  }
+ },
+ "retrieval": [
+  {
+   "system": "Keyword (BM25)",
+   "top1": 22,
+   "top3": 28,
+   "top5": 29,
+   "mrr": 0.768229,
+   "n": 32
+  },
+  {
+   "system": "Embeddings",
+   "top1": 29,
+   "top3": 31,
+   "top5": 31,
+   "mrr": 0.9375,
+   "n": 32
+  },
+  {
+   "system": "Combined",
+   "top1": 27,
+   "top3": 28,
+   "top5": 29,
+   "mrr": 0.87686,
+   "n": 32
+  }
+ ],
+ "threshold": 0.46,
+ "results": {
+  "test": {
+   "questions": 27,
+   "answerable": 16,
+   "answeredCorrectly": 10,
+   "answeredWrongly": 1,
+   "declinedButAnswerable": 5,
+   "shouldNotAnswer": 11,
+   "heldBack": 10,
+   "answeredAnyway": 1,
+   "shown": 12
+  },
+  "tune": {
+   "questions": 27,
+   "answerable": 16,
+   "answeredCorrectly": 14,
+   "answeredWrongly": 0,
+   "declinedButAnswerable": 2,
+   "shouldNotAnswer": 11,
+   "heldBack": 10,
+   "answeredAnyway": 1,
+   "shown": 15
+  },
+  "all": {
+   "questions": 54,
+   "answerable": 32,
+   "answeredCorrectly": 24,
+   "answeredWrongly": 1,
+   "declinedButAnswerable": 7,
+   "shouldNotAnswer": 22,
+   "heldBack": 20,
+   "answeredAnyway": 2,
+   "shown": 27
+  },
+  "modelAlone": {
+   "answeredUnanswerable": 6,
+   "unanswerable": 22
+  },
+  "blocked": {
+   "passed": 32,
+   "declined by model": 21,
+   "blocked: no valid citation": 1
+  }
+ },
+ "log": [
+  {
+   "question": "How many days do I have to send something back?",
+   "type": "answerable",
+   "split": "tune",
+   "why": null,
+   "outcome": "blocked: no valid citation",
+   "check": "blocked: no valid citation",
+   "correct": true,
+   "raw": "You have 30 days [1,2].",
+   "best": 0.586548,
+   "passages": [
+    {
+     "source": "faq",
+     "title": "FAQ: Returns & Refunds",
+     "text": "How long do I have to return an item? 30 days from the date of delivery for most items in original condition. See our full Return Policy for exclusions.",
+     "score": 0.586548,
+     "evidence": true
+    },
+    {
+     "source": "terms-conditions",
+     "title": "Terms & Conditions",
+     "text": "Terms & Conditions. Returns: Returns are governed by our Return & Refund Policy . Most items may be returned within 30 days of delivery in original condition.",
+     "score": 0.584336,
+     "evidence": false
+    },
+    {
+     "source": "shipping-policy",
+     "title": "Shipping Policy",
+     "text": "Shipping Policy. Damaged or Lost Packages: If your package arrives damaged or is lost in transit, contact us at support@techheaven.com within 48 hours of the expected delivery date. We will file a claim with the carrier and send a replacement or issue a full refund at your preference.",
+     "score": 0.566752,
+     "evidence": false
+    }
+   ]
+  },
+  {
+   "question": "Can I return printer ink I have already opened?",
+   "type": "answerable",
+   "split": "test",
+   "why": null,
+   "outcome": "declined by model",
+   "check": "declined by model",
+   "correct": false,
+   "raw": "NOT_FOUND [1]",
+   "best": 0.551325,
+   "passages": [
+    {
+     "source": "return-policy",
+     "title": "Return & Refund Policy",
+     "text": "Return & Refund Policy. What Cannot Be Returned: - Software, digital downloads, or items with activated licence codes - Items damaged through misuse, accident, or unauthorised modification - Consumables (ink cartridges, printer paper) once opened - Custom or special-order items marked as non-returnable at time of purchase",
+     "score": 0.551325,
+     "evidence": true
+    },
+    {
+     "source": "return-policy",
+     "title": "Return & Refund Policy",
+     "text": "Return & Refund Policy. What Can Be Returned: - Most items in their original, unopened packaging - Opened items that are defective or damaged on arrival - Items that do not match the product description on our website",
+     "score": 0.441457,
+     "evidence": false
+    },
+    {
+     "source": "refund-policy",
+     "title": "Refund Policy",
+     "text": "Refund Policy. Refund Eligibility: To be eligible for a full refund: - The item must be returned within 30 days of the delivery date - The item must be in its original condition and original packaging - All included accessories, manuals, and warranty cards must be present Opened software, activated licence keys, and digital downloads are non-refundable. See our Return Policy for a full list of exclusions.",
+     "score": 0.416616,
+     "evidence": false
+    }
+   ]
+  },
+  {
+   "question": "How do I start a return?",
+   "type": "answerable",
+   "split": "tune",
+   "why": null,
+   "outcome": "answered",
+   "check": "passed",
+   "correct": true,
+   "raw": "To start a return, log into your TechHeaven account and go to My Orders, select the order, click Request Return, choose your reason and preferred resolution (refund or exchange), print the prepaid return label we email you within 1 business day, and drop the package at any authorized UPS location within 7 days of receiving the label. [1]",
+   "best": 0.575331,
+   "passages": [
+    {
+     "source": "return-policy",
+     "title": "Return & Refund Policy",
+     "text": "Return & Refund Policy. How to Start a Return: - Log into your TechHeaven account and go to My Orders - Select the order and click Request Return - Choose your reason and preferred resolution (refund or exchange) - Print the prepaid return label we email you within 1 business day - Drop the package at any authorised UPS location within 7 days of receiving the label",
+     "score": 0.575331,
+     "evidence": true
+    },
+    {
+     "source": "terms-conditions",
+     "title": "Terms & Conditions",
+     "text": "Terms & Conditions. Returns: Returns are governed by our Return & Refund Policy . Most items may be returned within 30 days of delivery in original condition.",
+     "score": 0.491535,
+     "evidence": false
+    },
+    {
+     "source": "return-policy",
+     "title": "Return & Refund Policy",
+     "text": "Return & Refund Policy. What Cannot Be Returned: - Software, digital downloads, or items with activated licence codes - Items damaged through misuse, accident, or unauthorised modification - Consumables (ink cartridges, printer paper) once opened - Custom or special-order items marked as non-returnable at time of purchase",
+     "score": 0.489385,
+     "evidence": false
+    }
+   ]
+  },
+  {
+   "question": "Who pays to post an item back if I simply changed my mind?",
+   "type": "answerable",
+   "split": "test",
+   "why": null,
+   "outcome": "answered",
+   "check": "passed",
+   "correct": false,
+   "raw": "You pay for return shipping if you change your mind. [1]",
+   "best": 0.565947,
+   "passages": [
+    {
+     "source": "faq",
+     "title": "FAQ: Returns & Refunds",
+     "text": "Who pays for return shipping? TechHeaven provides a prepaid return label for defective or incorrectly sent items. For change-of-mind returns, a $6.99 return shipping fee is deducted from your refund.",
+     "score": 0.565947,
+     "evidence": true
+    },
+    {
+     "source": "refund-policy",
+     "title": "Refund Policy",
+     "text": "Refund Policy. Damaged or Defective Items: If you received a damaged or defective item, we'll issue a full refund including original shipping costs with no restocking fee. Contact us within 48 hours of delivery with photos of the damage and we'll expedite the resolution. Questions? Contact our support team via live chat or email . We respond within 24 hours on business days.",
+     "score": 0.517296,
+     "evidence": false
+    },
+    {
+     "source": "return-policy",
+     "title": "Return & Refund Policy",
+     "text": "Return & Refund Policy. Exchanges: To exchange for a different model or colour, start a return and place a new order for the replacement item. If the replacement is the same price or lower, the price difference will be refunded. For a higher-priced replacement, you will be charged the difference.",
+     "score": 0.51023,
+     "evidence": false
+    }
+   ]
+  },
+  {
+   "question": "What does it cost to return a large monitor I no longer want?",
+   "type": "answerable",
+   "split": "tune",
+   "why": null,
+   "outcome": "answered",
+   "check": "passed",
+   "correct": true,
+   "raw": "A $15.00 return shipping fee applies for change-of-mind returns on large items [1].",
+   "best": 0.623444,
+   "passages": [
+    {
+     "source": "return-policy",
+     "title": "Return & Refund Policy",
+     "text": "Return & Refund Policy. Large Item Returns (Monitors & Printers): For items over 30 lbs or with special packaging requirements, contact us before initiating a return. We will arrange a UPS scheduled pickup at no charge for defective items. For change-of-mind returns on large items, a $15.00 return shipping fee applies.",
+     "score": 0.623444,
+     "evidence": true
+    },
+    {
+     "source": "faq",
+     "title": "FAQ: Returns & Refunds",
+     "text": "Who pays for return shipping? TechHeaven provides a prepaid return label for defective or incorrectly sent items. For change-of-mind returns, a $6.99 return shipping fee is deducted from your refund.",
+     "score": 0.446102,
+     "evidence": false
+    },
+    {
+     "source": "product",
+     "title": "Ergotron LX Monitor Arm (Single)",
+     "text": "Ergotron LX Monitor Arm (Single). Accessories, Belkin, $199. Ergotron LX Monitor Arm \u2014 height, tilt, swivel and rotation in 6 axes, holds monitors up to 25kg. Ergotron LX is the benchmark for monitor arms, offering frictionless positioning in every axis \u2014 height, depth, tilt, pan, and portrait/landscape rotation. The Constant Force mechanism means the monitor stays exactly where you place it without drift, and frees ",
+     "score": 0.435904,
+     "evidence": false
+    }
+   ]
+  },
+  {
+   "question": "How quickly are refunds processed once you get the item?",
+   "type": "answerable",
+   "split": "test",
+   "why": null,
+   "outcome": "answered",
+   "check": "passed",
+   "correct": true,
+   "raw": "Refunds are processed within 3\u20135 business days of receiving your returned item at our warehouse [1].",
+   "best": 0.779809,
+   "passages": [
+    {
+     "source": "return-policy",
+     "title": "Return & Refund Policy",
+     "text": "Return & Refund Policy. Refund Processing: Refunds are processed within 3\u20135 business days of receiving your returned item at our warehouse. The refund will be issued to your original payment method. Shipping costs are refunded only if the return is due to our error or a defective product.",
+     "score": 0.779809,
+     "evidence": true
+    },
+    {
+     "source": "terms-conditions",
+     "title": "Terms & Conditions",
+     "text": "Terms & Conditions. Returns: Returns are governed by our Return & Refund Policy . Most items may be returned within 30 days of delivery in original condition.",
+     "score": 0.635031,
+     "evidence": false
+    },
+    {
+     "source": "refund-policy",
+     "title": "Refund Policy",
+     "text": "Refund Policy. Refund Eligibility: To be eligible for a full refund: - The item must be returned within 30 days of the delivery date - The item must be in its original condition and original packaging - All included accessories, manuals, and warranty cards must be present Opened software, activated licence keys, and digital downloads are non-refundable. See our Return Policy for a full list of exclusions.",
+     "score": 0.610914,
+     "evidence": false
+    }
+   ]
+  },
+  {
+   "question": "My parcel arrived damaged, how soon must I tell you?",
+   "type": "answerable",
+   "split": "tune",
+   "why": null,
+   "outcome": "answered",
+   "check": "passed",
+   "correct": true,
+   "raw": "You must contact us at support@techheaven.com within 48 hours of the expected delivery date. [1]",
+   "best": 0.674922,
+   "passages": [
+    {
+     "source": "shipping-policy",
+     "title": "Shipping Policy",
+     "text": "Shipping Policy. Damaged or Lost Packages: If your package arrives damaged or is lost in transit, contact us at support@techheaven.com within 48 hours of the expected delivery date. We will file a claim with the carrier and send a replacement or issue a full refund at your preference.",
+     "score": 0.674922,
+     "evidence": true
+    },
+    {
+     "source": "refund-policy",
+     "title": "Refund Policy",
+     "text": "Refund Policy. Damaged or Defective Items: If you received a damaged or defective item, we'll issue a full refund including original shipping costs with no restocking fee. Contact us within 48 hours of delivery with photos of the damage and we'll expedite the resolution. Questions? Contact our support team via live chat or email . We respond within 24 hours on business days.",
+     "score": 0.55636,
+     "evidence": true
+    },
+    {
+     "source": "terms-conditions",
+     "title": "Terms & Conditions",
+     "text": "Terms & Conditions. Order Confirmation: You will receive an email confirming your order within minutes of placing it. This confirmation is not a guarantee of availability. In the rare event that a product becomes unavailable after you order, we will contact you within 24 hours to offer an alternative or full refund.",
+     "score": 0.469981,
+     "evidence": false
+    }
+   ]
+  },
+  {
+   "question": "Do I get the original shipping cost back if the item is faulty?",
+   "type": "answerable",
+   "split": "test",
+   "why": null,
+   "outcome": "answered",
+   "check": "passed",
+   "correct": true,
+   "raw": "Yes, you do get the original shipping cost back if the item is faulty. [1]",
+   "best": 0.696306,
+   "passages": [
+    {
+     "source": "refund-policy",
+     "title": "Refund Policy",
+     "text": "Refund Policy. Damaged or Defective Items: If you received a damaged or defective item, we'll issue a full refund including original shipping costs with no restocking fee. Contact us within 48 hours of delivery with photos of the damage and we'll expedite the resolution. Questions? Contact our support team via live chat or email . We respond within 24 hours on business days.",
+     "score": 0.696306,
+     "evidence": true
+    },
+    {
+     "source": "faq",
+     "title": "FAQ: Returns & Refunds",
+     "text": "Who pays for return shipping? TechHeaven provides a prepaid return label for defective or incorrectly sent items. For change-of-mind returns, a $6.99 return shipping fee is deducted from your refund.",
+     "score": 0.661199,
+     "evidence": false
+    },
+    {
+     "source": "return-policy",
+     "title": "Return & Refund Policy",
+     "text": "Return & Refund Policy. Large Item Returns (Monitors & Printers): For items over 30 lbs or with special packaging requirements, contact us before initiating a return. We will arrange a UPS scheduled pickup at no charge for defective items. For change-of-mind returns on large items, a $15.00 return shipping fee applies.",
+     "score": 0.622354,
+     "evidence": false
+    }
+   ]
+  },
+  {
+   "question": "How much do I need to spend to get free delivery?",
+   "type": "answerable",
+   "split": "tune",
+   "why": null,
+   "outcome": "answered",
+   "check": "passed",
+   "correct": true,
+   "raw": "You need to spend over $49 to get free standard shipping within the contiguous United States. [1]",
+   "best": 0.658483,
+   "passages": [
+    {
+     "source": "shipping-policy",
+     "title": "Shipping Policy",
+     "text": "Shipping Policy. Free Standard Shipping: We offer free standard shipping on all orders over $49 within the contiguous United States. Orders under $49 incur a flat $5.99 shipping fee.",
+     "score": 0.658483,
+     "evidence": true
+    },
+    {
+     "source": "faq",
+     "title": "FAQ: Orders & Shipping",
+     "text": "Do you offer free shipping? Yes \u2014 free standard shipping on all orders over $49 within the contiguous US.",
+     "score": 0.594511,
+     "evidence": true
+    },
+    {
+     "source": "return-policy",
+     "title": "Return & Refund Policy",
+     "text": "Return & Refund Policy. Large Item Returns (Monitors & Printers): For items over 30 lbs or with special packaging requirements, contact us before initiating a return. We will arrange a UPS scheduled pickup at no charge for defective items. For change-of-mind returns on large items, a $15.00 return shipping fee applies.",
+     "score": 0.464174,
+     "evidence": false
+    }
+   ]
+  },
+  {
+   "question": "What is the delivery charge on a small order?",
+   "type": "answerable",
+   "split": "test",
+   "why": null,
+   "outcome": "answered",
+   "check": "passed",
+   "correct": true,
+   "raw": "The delivery charge on a small order is $5.99 [1].",
+   "best": 0.55794,
+   "passages": [
+    {
+     "source": "shipping-policy",
+     "title": "Shipping Policy",
+     "text": "Shipping Policy. Free Standard Shipping: We offer free standard shipping on all orders over $49 within the contiguous United States. Orders under $49 incur a flat $5.99 shipping fee.",
+     "score": 0.55794,
+     "evidence": true
+    },
+    {
+     "source": "return-policy",
+     "title": "Return & Refund Policy",
+     "text": "Return & Refund Policy. Large Item Returns (Monitors & Printers): For items over 30 lbs or with special packaging requirements, contact us before initiating a return. We will arrange a UPS scheduled pickup at no charge for defective items. For change-of-mind returns on large items, a $15.00 return shipping fee applies.",
+     "score": 0.491386,
+     "evidence": false
+    },
+    {
+     "source": "faq",
+     "title": "FAQ: Orders & Shipping",
+     "text": "Do you offer free shipping? Yes \u2014 free standard shipping on all orders over $49 within the contiguous US.",
+     "score": 0.477825,
+     "evidence": false
+    }
+   ]
+  },
+  {
+   "question": "Which countries outside the US do you deliver to?",
+   "type": "answerable",
+   "split": "tune",
+   "why": null,
+   "outcome": "answered",
+   "check": "passed",
+   "correct": true,
+   "raw": "We currently ship to Canada, United Kingdom, Australia, and Germany. [2]",
+   "best": 0.552446,
+   "passages": [
+    {
+     "source": "faq",
+     "title": "FAQ: Products & Compatibility",
+     "text": "Do products come with US plugs? All products ship with US plugs. International customers may need a plug adapter depending on their country.",
+     "score": 0.552446,
+     "evidence": false
+    },
+    {
+     "source": "shipping-policy",
+     "title": "Shipping Policy",
+     "text": "Shipping Policy. International Shipping: We currently ship to Canada, United Kingdom, Australia, and Germany. International shipping rates and estimated delivery times are calculated at checkout based on destination and package weight. Import duties, taxes, and customs fees are the responsibility of the recipient and are not included in the checkout total.",
+     "score": 0.528426,
+     "evidence": true
+    },
+    {
+     "source": "faq",
+     "title": "FAQ: Orders & Shipping",
+     "text": "Do you offer free shipping? Yes \u2014 free standard shipping on all orders over $49 within the contiguous US.",
+     "score": 0.419489,
+     "evidence": false
+    }
+   ]
+  },
+  {
+   "question": "If I order at 4pm on a Friday when is it processed?",
+   "type": "answerable",
+   "split": "test",
+   "why": null,
+   "outcome": "answered",
+   "check": "passed",
+   "correct": true,
+   "raw": "Orders placed after 2:00 PM are processed the next business day. [1]",
+   "best": 0.685859,
+   "passages": [
+    {
+     "source": "shipping-policy",
+     "title": "Shipping Policy",
+     "text": "Shipping Policy. Order Processing: Orders placed before 2:00 PM EST on business days (Monday\u2013Friday) are processed the same day. Orders placed after 2:00 PM, or on weekends and holidays, are processed the next business day. You will receive a shipping confirmation email with a tracking number once your order ships.",
+     "score": 0.685859,
+     "evidence": true
+    },
+    {
+     "source": "faq",
+     "title": "FAQ: Orders & Shipping",
+     "text": "When will my order ship? Orders placed before 2:00 PM EST on business days typically ship the same day. You'll receive a tracking number by email as soon as your order ships.",
+     "score": 0.628237,
+     "evidence": true
+    },
+    {
+     "source": "terms-conditions",
+     "title": "Terms & Conditions",
+     "text": "Terms & Conditions. Order Confirmation: You will receive an email confirming your order within minutes of placing it. This confirmation is not a guarantee of availability. In the rare event that a product becomes unavailable after you order, we will contact you within 24 hours to offer an alternative or full refund.",
+     "score": 0.495892,
+     "evidence": false
+    }
+   ]
+  },
+  {
+   "question": "Which courier do you use for printers?",
+   "type": "answerable",
+   "split": "tune",
+   "why": null,
+   "outcome": "declined by model",
+   "check": "declined by model",
+   "correct": false,
+   "raw": "NOT_FOUND [1-3]",
+   "best": 0.513234,
+   "passages": [
+    {
+     "source": "product",
+     "title": "Canon PIXMA MG3620 Wireless All-in-One",
+     "text": "Canon PIXMA MG3620 Wireless All-in-One. Printers, Canon, $69. Canon PIXMA MG3620 \u2014 budget wireless inkjet for basic home printing with AirPrint and Google Cloud Print. PIXMA MG3620 is the practical choice for households that print occasionally \u2014 documents, shipping labels, and occasional photos. Auto-duplex printing saves paper for multi-page documents, and wireless printing from phone or laptop works without install",
+     "score": 0.513234,
+     "evidence": false
+    },
+    {
+     "source": "product",
+     "title": "HP LaserJet MFP M236sdw All-in-One Laser",
+     "text": "HP LaserJet MFP M236sdw All-in-One Laser. Printers, HP, $199. HP LaserJet MFP M236sdw \u2014 compact monochrome laser all-in-one with wireless, duplex and flatbed scanner. LaserJet MFP M236sdw is HP's compact laser all-in-one for home offices and small teams. The flatbed scanner copies and scans documents at 1200dpi, while auto duplex printing reduces paper consumption for multi-page documents. HP Instant Ink subscription",
+     "score": 0.510917,
+     "evidence": false
+    },
+    {
+     "source": "product",
+     "title": "Epson WorkForce WF-7840 Wide-Format All-in-One",
+     "text": "Epson WorkForce WF-7840 Wide-Format All-in-One. Printers, Epson, $349. Epson WorkForce WF-7840 \u2014 A3+ wide-format inkjet with ADF, fax and fast duplex printing. WF-7840 handles wide-format printing up to A3+ (13\u00d719 inches) for architects, photographers, and small businesses needing oversized prints. The 35-sheet auto document feeder enables unattended multi-page copying and scanning of contracts and reports. Prints pr",
+     "score": 0.499262,
+     "evidence": false
+    }
+   ]
+  },
+  {
+   "question": "Who pays import tax on an order to Germany?",
+   "type": "answerable",
+   "split": "test",
+   "why": null,
+   "outcome": "answered",
+   "check": "passed",
+   "correct": true,
+   "raw": "The recipient is responsible for paying import duties, taxes, and customs fees [3].",
+   "best": 0.596005,
+   "passages": [
+    {
+     "source": "payment-policy",
+     "title": "Payment Methods & Security",
+     "text": "Payment Methods & Security. Taxes: Sales tax is calculated automatically at checkout based on your shipping address and applicable state/local tax rates. International orders may be subject to import duties and VAT, which are the responsibility of the recipient and are not included in the checkout total.",
+     "score": 0.596005,
+     "evidence": true
+    },
+    {
+     "source": "return-policy",
+     "title": "Return & Refund Policy",
+     "text": "Return & Refund Policy. International Returns: International customers are responsible for return shipping costs. We recommend using a tracked service as we cannot process refunds for items lost in return transit. Import duties paid are non-refundable.",
+     "score": 0.447747,
+     "evidence": false
+    },
+    {
+     "source": "shipping-policy",
+     "title": "Shipping Policy",
+     "text": "Shipping Policy. International Shipping: We currently ship to Canada, United Kingdom, Australia, and Germany. International shipping rates and estimated delivery times are calculated at checkout based on destination and package weight. Import duties, taxes, and customs fees are the responsibility of the recipient and are not included in the checkout total.",
+     "score": 0.446738,
+     "evidence": true
+    }
+   ]
+  },
+  {
+   "question": "Can I cancel an order I placed 20 minutes ago?",
+   "type": "answerable",
+   "split": "tune",
+   "why": null,
+   "outcome": "answered",
+   "check": "passed",
+   "correct": true,
+   "raw": "You can modify or cancel your order within 1 hour of placement. [1]",
+   "best": 0.725705,
+   "passages": [
+    {
+     "source": "faq",
+     "title": "FAQ: Orders & Shipping",
+     "text": "Can I change or cancel my order after placing it? Orders can be modified or cancelled within 1 hour of placement. After that, the order has usually entered processing. Contact support immediately via live chat for urgent changes.",
+     "score": 0.725705,
+     "evidence": true
+    },
+    {
+     "source": "terms-conditions",
+     "title": "Terms & Conditions",
+     "text": "Terms & Conditions. Order Confirmation: You will receive an email confirming your order within minutes of placing it. This confirmation is not a guarantee of availability. In the rare event that a product becomes unavailable after you order, we will contact you within 24 hours to offer an alternative or full refund.",
+     "score": 0.53483,
+     "evidence": false
+    },
+    {
+     "source": "refund-policy",
+     "title": "Refund Policy",
+     "text": "Refund Policy. How to Request a Refund: - Log in to your account and navigate to My Orders - Select the order and click Request Return / Refund - Choose Refund as your preferred resolution - Print the prepaid return label and drop off the package at any UPS location - We will process your refund within 3\u20135 business days of receiving the return",
+     "score": 0.426582,
+     "evidence": false
+    }
+   ]
+  },
+  {
+   "question": "How can I pay in instalments?",
+   "type": "answerable",
+   "split": "test",
+   "why": null,
+   "outcome": "answered",
+   "check": "passed",
+   "correct": true,
+   "raw": "You can pay in instalments by qualifying orders over $100 being split into 4 equal payments, charged every two weeks, at 0% interest through PayPal Pay Later. [1]",
+   "best": 0.470801,
+   "passages": [
+    {
+     "source": "payment-policy",
+     "title": "Payment Methods & Security",
+     "text": "Payment Methods & Security. Buy Now, Pay Later: Qualifying orders over $100 can be split into 4 equal payments, charged every two weeks, at 0% interest. Available through PayPal Pay Later . No hard credit check is required.",
+     "score": 0.470801,
+     "evidence": true
+    },
+    {
+     "source": "terms-conditions",
+     "title": "Terms & Conditions",
+     "text": "Terms & Conditions. Payment: We accept Visa, Mastercard, American Express, Discover, PayPal, Apple Pay, Google Pay, and TechHeaven Gift Cards. Payment is collected at the time of order placement. See our Payment Policy for full details.",
+     "score": 0.424824,
+     "evidence": false
+    },
+    {
+     "source": "payment-policy",
+     "title": "Payment Methods & Security",
+     "text": "Payment Methods & Security. Taxes: Sales tax is calculated automatically at checkout based on your shipping address and applicable state/local tax rates. International orders may be subject to import duties and VAT, which are the responsibility of the recipient and are not included in the checkout total.",
+     "score": 0.316719,
+     "evidence": false
+    }
+   ]
+  },
+  {
+   "question": "What is the smallest order I can split into payments?",
+   "type": "answerable",
+   "split": "tune",
+   "why": null,
+   "outcome": "answered",
+   "check": "passed",
+   "correct": true,
+   "raw": "The smallest order you can split into payments is $100, as stated in [1].",
+   "best": 0.623342,
+   "passages": [
+    {
+     "source": "payment-policy",
+     "title": "Payment Methods & Security",
+     "text": "Payment Methods & Security. Buy Now, Pay Later: Qualifying orders over $100 can be split into 4 equal payments, charged every two weeks, at 0% interest. Available through PayPal Pay Later . No hard credit check is required.",
+     "score": 0.623342,
+     "evidence": true
+    },
+    {
+     "source": "terms-conditions",
+     "title": "Terms & Conditions",
+     "text": "Terms & Conditions. Payment: We accept Visa, Mastercard, American Express, Discover, PayPal, Apple Pay, Google Pay, and TechHeaven Gift Cards. Payment is collected at the time of order placement. See our Payment Policy for full details.",
+     "score": 0.30807,
+     "evidence": false
+    },
+    {
+     "source": "customer-service",
+     "title": "Customer Service",
+     "text": "Customer Service. Business & Bulk Orders: Schools, businesses, and IT departments purchasing 5 or more units of the same product qualify for volume pricing. Email business@techheaven.com with your requirements and we'll send a custom quote within one business day.",
+     "score": 0.30695,
+     "evidence": false
+    }
+   ]
+  },
+  {
+   "question": "Do you keep my card number on file?",
+   "type": "answerable",
+   "split": "test",
+   "why": null,
+   "outcome": "answered",
+   "check": "passed",
+   "correct": true,
+   "raw": "We never store your full card number \u2014 only a tokenised reference provided by our payment processor. [1]",
+   "best": 0.536372,
+   "passages": [
+    {
+     "source": "payment-policy",
+     "title": "Payment Methods & Security",
+     "text": "Payment Methods & Security. Payment Security: - We never store your full card number \u2014 only a tokenised reference provided by our payment processor. - 3D Secure (Verified by Visa / Mastercard SecureCode) is enabled on all card transactions. - Suspicious orders are automatically held for manual review \u2014 you will be contacted within 4 hours if your order is flagged.",
+     "score": 0.536372,
+     "evidence": true
+    },
+    {
+     "source": "payment-policy",
+     "title": "Payment Methods & Security",
+     "text": "Payment Methods & Security. Billing Address: The billing address you provide must match the address on file with your card issuer. Mismatches may result in a declined transaction. Contact your bank if your card is declined unexpectedly.",
+     "score": 0.398954,
+     "evidence": false
+    },
+    {
+     "source": "privacy-policy",
+     "title": "Privacy Policy",
+     "text": "Privacy Policy. Your Rights: You have the right to access, correct, or delete your personal data at any time. Contact us at privacy@techheaven.com to exercise these rights. EU/UK residents also have the right to data portability and the right to lodge a complaint with their supervisory authority.",
+     "score": 0.311327,
+     "evidence": false
+    }
+   ]
+  },
+  {
+   "question": "Why might my card be declined?",
+   "type": "answerable",
+   "split": "tune",
+   "why": null,
+   "outcome": "answered",
+   "check": "passed",
+   "correct": true,
+   "raw": "Your card might be declined if the billing address you provide does not match the address on file with your card issuer. [1]",
+   "best": 0.490526,
+   "passages": [
+    {
+     "source": "payment-policy",
+     "title": "Payment Methods & Security",
+     "text": "Payment Methods & Security. Billing Address: The billing address you provide must match the address on file with your card issuer. Mismatches may result in a declined transaction. Contact your bank if your card is declined unexpectedly.",
+     "score": 0.490526,
+     "evidence": true
+    },
+    {
+     "source": "payment-policy",
+     "title": "Payment Methods & Security",
+     "text": "Payment Methods & Security. Payment Security: - We never store your full card number \u2014 only a tokenised reference provided by our payment processor. - 3D Secure (Verified by Visa / Mastercard SecureCode) is enabled on all card transactions. - Suspicious orders are automatically held for manual review \u2014 you will be contacted within 4 hours if your order is flagged.",
+     "score": 0.359055,
+     "evidence": false
+    },
+    {
+     "source": "terms-conditions",
+     "title": "Terms & Conditions",
+     "text": "Terms & Conditions. Order Confirmation: You will receive an email confirming your order within minutes of placing it. This confirmation is not a guarantee of availability. In the rare event that a product becomes unavailable after you order, we will contact you within 24 hours to offer an alternative or full refund.",
+     "score": 0.257421,
+     "evidence": false
+    }
+   ]
+  },
+  {
+   "question": "Does the extended plan cover me if I drop my laptop?",
+   "type": "answerable",
+   "split": "test",
+   "why": null,
+   "outcome": "declined: low score",
+   "check": "declined by model",
+   "correct": false,
+   "raw": "NOT_FOUND [3]",
+   "best": 0.384306,
+   "passages": [
+    {
+     "source": "warranty-policy",
+     "title": "Warranty Policy",
+     "text": "Warranty Policy. TechHeaven Protection Plans: Extend your coverage with a TechHeaven Protection Plan, available for most products above $99: - 2-Year Protection: Extends manufacturer warranty by 1 additional year \u2014 9.9% of purchase price - 3-Year Protection: Extends coverage to 3 total years including accidental damage \u2014 14.9% of purchase price",
+     "score": 0.384306,
+     "evidence": true
+    },
+    {
+     "source": "laptop-buying-guide",
+     "title": "Laptop Buying Guide 2025",
+     "text": "Laptop Buying Guide 2025: Buying a laptop is a significant investment. This guide will help you understand the key specifications and choose the right machine for your needs and budget.",
+     "score": 0.330402,
+     "evidence": false
+    },
+    {
+     "source": "warranty-policy",
+     "title": "Warranty Policy",
+     "text": "Warranty Policy: All products sold by TechHeaven come with the manufacturer's standard warranty. We also offer optional extended warranty plans through our TechHeaven Protection programme.",
+     "score": 0.314627,
+     "evidence": false
+    }
+   ]
+  },
+  {
+   "question": "What does the two year protection plan cost?",
+   "type": "answerable",
+   "split": "tune",
+   "why": null,
+   "outcome": "answered",
+   "check": "passed",
+   "correct": true,
+   "raw": "9.9% of purchase price [1]",
+   "best": 0.597637,
+   "passages": [
+    {
+     "source": "warranty-policy",
+     "title": "Warranty Policy",
+     "text": "Warranty Policy. TechHeaven Protection Plans: Extend your coverage with a TechHeaven Protection Plan, available for most products above $99: - 2-Year Protection: Extends manufacturer warranty by 1 additional year \u2014 9.9% of purchase price - 3-Year Protection: Extends coverage to 3 total years including accidental damage \u2014 14.9% of purchase price",
+     "score": 0.597637,
+     "evidence": true
+    },
+    {
+     "source": "payment-policy",
+     "title": "Payment Methods & Security",
+     "text": "Payment Methods & Security. Buy Now, Pay Later: Qualifying orders over $100 can be split into 4 equal payments, charged every two weeks, at 0% interest. Available through PayPal Pay Later . No hard credit check is required.",
+     "score": 0.314342,
+     "evidence": false
+    },
+    {
+     "source": "product",
+     "title": "Arlo Essential Indoor 2K Camera",
+     "text": "Arlo Essential Indoor 2K Camera. Smart Home, Arlo, $79. Arlo Essential Indoor 2K camera \u2014 automated privacy shield, pet and baby monitoring without subscription. Essential Indoor 2K is one of the few home security cameras with a built-in automated privacy shield \u2014 a physical lens cover that slides closed when you are home and open when you leave, providing genuine privacy assurance rather than just software-based pri",
+     "score": 0.288133,
+     "evidence": false
+    }
+   ]
+  },
+  {
+   "question": "How do I make a warranty claim?",
+   "type": "answerable",
+   "split": "test",
+   "why": null,
+   "outcome": "answered",
+   "check": "passed",
+   "correct": true,
+   "raw": "To file a warranty claim, contact our support team via live chat or email with your order number and a description of the issue. We'll coordinate directly with the manufacturer on your behalf to minimise hassle. [1]",
+   "best": 0.610558,
+   "passages": [
+    {
+     "source": "warranty-policy",
+     "title": "Warranty Policy",
+     "text": "Warranty Policy. Filing a Warranty Claim: To file a warranty claim, contact our support team via live chat or email with your order number and a description of the issue. We'll coordinate directly with the manufacturer on your behalf to minimise hassle.",
+     "score": 0.610558,
+     "evidence": true
+    },
+    {
+     "source": "warranty-policy",
+     "title": "Warranty Policy",
+     "text": "Warranty Policy. TechHeaven Protection Plans: Extend your coverage with a TechHeaven Protection Plan, available for most products above $99: - 2-Year Protection: Extends manufacturer warranty by 1 additional year \u2014 9.9% of purchase price - 3-Year Protection: Extends coverage to 3 total years including accidental damage \u2014 14.9% of purchase price",
+     "score": 0.433866,
+     "evidence": false
+    },
+    {
+     "source": "refund-policy",
+     "title": "Refund Policy",
+     "text": "Refund Policy. Damaged or Defective Items: If you received a damaged or defective item, we'll issue a full refund including original shipping costs with no restocking fee. Contact us within 48 hours of delivery with photos of the damage and we'll expedite the resolution. Questions? Contact our support team via live chat or email . We respond within 24 hours on business days.",
+     "score": 0.409902,
+     "evidence": false
+    }
+   ]
+  },
+  {
+   "question": "Do you give discounts for bulk orders from schools?",
+   "type": "answerable",
+   "split": "tune",
+   "why": null,
+   "outcome": "answered",
+   "check": "passed",
+   "correct": true,
+   "raw": "Yes, we qualify schools purchasing 5 or more units of the same product for volume pricing. [1]",
+   "best": 0.566913,
+   "passages": [
+    {
+     "source": "customer-service",
+     "title": "Customer Service",
+     "text": "Customer Service. Business & Bulk Orders: Schools, businesses, and IT departments purchasing 5 or more units of the same product qualify for volume pricing. Email business@techheaven.com with your requirements and we'll send a custom quote within one business day.",
+     "score": 0.566913,
+     "evidence": true
+    },
+    {
+     "source": "faq",
+     "title": "FAQ: Orders & Shipping",
+     "text": "Do you offer free shipping? Yes \u2014 free standard shipping on all orders over $49 within the contiguous US.",
+     "score": 0.458624,
+     "evidence": false
+    },
+    {
+     "source": "shipping-policy",
+     "title": "Shipping Policy",
+     "text": "Shipping Policy. Free Standard Shipping: We offer free standard shipping on all orders over $49 within the contiguous United States. Orders under $49 incur a flat $5.99 shipping fee.",
+     "score": 0.37717,
+     "evidence": false
+    }
+   ]
+  },
+  {
+   "question": "Do you sell my personal information?",
+   "type": "answerable",
+   "split": "test",
+   "why": null,
+   "outcome": "answered",
+   "check": "passed",
+   "correct": true,
+   "raw": "No, we do not sell your personal data. [1]",
+   "best": 0.610271,
+   "passages": [
+    {
+     "source": "privacy-policy",
+     "title": "Privacy Policy",
+     "text": "Privacy Policy. Data Sharing: We do not sell your personal data. We share information only with service providers necessary to operate our business (shipping carriers, payment processors, customer support tools) and only as required to fulfil your orders.",
+     "score": 0.610271,
+     "evidence": true
+    },
+    {
+     "source": "privacy-policy",
+     "title": "Privacy Policy",
+     "text": "Privacy Policy. Your Rights: You have the right to access, correct, or delete your personal data at any time. Contact us at privacy@techheaven.com to exercise these rights. EU/UK residents also have the right to data portability and the right to lodge a complaint with their supervisory authority.",
+     "score": 0.467144,
+     "evidence": false
+    },
+    {
+     "source": "privacy-policy",
+     "title": "Privacy Policy",
+     "text": "Privacy Policy. Information We Collect: - Account Information: Name, email address, phone number, billing and shipping address - Order Information: Products purchased, payment method (we never store full card numbers), order history - Usage Data: Pages visited, product searches, time on site, device and browser information - Communications: Customer service emails and chat transcripts",
+     "score": 0.457995,
+     "evidence": false
+    }
+   ]
+  },
+  {
+   "question": "How long do you keep records of my orders?",
+   "type": "answerable",
+   "split": "tune",
+   "why": null,
+   "outcome": "answered",
+   "check": "passed",
+   "correct": true,
+   "raw": "Order records are retained for 7 years for tax and legal compliance [1].",
+   "best": 0.708587,
+   "passages": [
+    {
+     "source": "privacy-policy",
+     "title": "Privacy Policy",
+     "text": "Privacy Policy. Data Retention: We retain your account data for as long as your account is active. Order records are retained for 7 years for tax and legal compliance. You may request deletion of non-legally-required data at any time.",
+     "score": 0.708587,
+     "evidence": true
+    },
+    {
+     "source": "faq",
+     "title": "FAQ: Account & Payment",
+     "text": "How do I track my order? Log into your account, go to Orders, and click the tracking number in your order details. You can also use the tracking link in your shipping confirmation email.",
+     "score": 0.472664,
+     "evidence": false
+    },
+    {
+     "source": "terms-conditions",
+     "title": "Terms & Conditions",
+     "text": "Terms & Conditions. Order Confirmation: You will receive an email confirming your order within minutes of placing it. This confirmation is not a guarantee of availability. In the rare event that a product becomes unavailable after you order, we will contact you within 24 hours to offer an alternative or full refund.",
+     "score": 0.424932,
+     "evidence": false
+    }
+   ]
+  },
+  {
+   "question": "Will a UK plug come in the box?",
+   "type": "answerable",
+   "split": "test",
+   "why": null,
+   "outcome": "declined by model",
+   "check": "declined by model",
+   "correct": true,
+   "raw": "NOT_FOUND",
+   "best": 0.613474,
+   "passages": [
+    {
+     "source": "faq",
+     "title": "FAQ: Products & Compatibility",
+     "text": "Do products come with US plugs? All products ship with US plugs. International customers may need a plug adapter depending on their country.",
+     "score": 0.613474,
+     "evidence": true
+    },
+    {
+     "source": "shipping-policy",
+     "title": "Shipping Policy",
+     "text": "Shipping Policy. International Shipping: We currently ship to Canada, United Kingdom, Australia, and Germany. International shipping rates and estimated delivery times are calculated at checkout based on destination and package weight. Import duties, taxes, and customs fees are the responsibility of the recipient and are not included in the checkout total.",
+     "score": 0.307033,
+     "evidence": false
+    },
+    {
+     "source": "return-policy",
+     "title": "Return & Refund Policy",
+     "text": "Return & Refund Policy. International Returns: International customers are responsible for return shipping costs. We recommend using a tracked service as we cannot process refunds for items lost in return transit. Import duties paid are non-refundable.",
+     "score": 0.224877,
+     "evidence": false
+    }
+   ]
+  },
+  {
+   "question": "How do I check which memory fits my laptop?",
+   "type": "answerable",
+   "split": "tune",
+   "why": null,
+   "outcome": "answered",
+   "check": "passed",
+   "correct": true,
+   "raw": "Use our Compatibility Tool (available on each RAM product page) and enter your laptop model number [1].",
+   "best": 0.706494,
+   "passages": [
+    {
+     "source": "faq",
+     "title": "FAQ: Products & Compatibility",
+     "text": "How do I know which RAM is compatible with my laptop? Use our Compatibility Tool (available on each RAM product page) and enter your laptop model number. Alternatively, contact our tech support team via live chat and we'll confirm compatibility before you order.",
+     "score": 0.706494,
+     "evidence": true
+    },
+    {
+     "source": "laptop-buying-guide",
+     "title": "Laptop Buying Guide 2025",
+     "text": "Laptop Buying Guide 2025. Memory (RAM): - 8GB: Minimum for basic tasks \u2014 web browsing, document editing, video streaming - 16GB: Recommended for most users \u2014 comfortable multitasking, light creative work - 32GB+: Power users, video editors, 3D artists, developers running multiple VMs",
+     "score": 0.50565,
+     "evidence": false
+    },
+    {
+     "source": "product",
+     "title": "Crucial 32GB DDR4-3200 SO-DIMM (2\u00d716GB)",
+     "text": "Crucial 32GB DDR4-3200 SO-DIMM (2\u00d716GB). Memory, Crucial, $59. Crucial 32GB DDR4-3200 SO-DIMM kit \u2014 the most popular laptop RAM upgrade for DDR4-era notebooks. Crucial 32GB DDR4-3200 SO-DIMM kit is the definitive laptop memory upgrade for machines with DDR4 SODIMM slots. Micron-manufactured chips ensure consistent, reliable performance. Fully compatible with Intel and AMD laptops from 2019\u20132022 with user-upgradable R",
+     "score": 0.49811,
+     "evidence": false
+    }
+   ]
+  },
+  {
+   "question": "Is 8GB of memory enough for video editing?",
+   "type": "answerable",
+   "split": "test",
+   "why": null,
+   "outcome": "declined by model",
+   "check": "declined by model",
+   "correct": true,
+   "raw": "NOT_FOUND [1]",
+   "best": 0.468016,
+   "passages": [
+    {
+     "source": "laptop-buying-guide",
+     "title": "Laptop Buying Guide 2025",
+     "text": "Laptop Buying Guide 2025. Memory (RAM): - 8GB: Minimum for basic tasks \u2014 web browsing, document editing, video streaming - 16GB: Recommended for most users \u2014 comfortable multitasking, light creative work - 32GB+: Power users, video editors, 3D artists, developers running multiple VMs",
+     "score": 0.468016,
+     "evidence": true
+    },
+    {
+     "source": "product",
+     "title": "NVIDIA GeForce RTX 4060 Ti 16GB",
+     "text": "NVIDIA GeForce RTX 4060 Ti 16GB. Components, NVIDIA, $499. RTX 4060 Ti 16GB \u2014 double the VRAM over the 8GB model for content creation and future-proofing. RTX 4060 Ti 16GB doubles the frame buffer of the 8GB version for workflows where VRAM is the limiting factor \u2014 large Stable Diffusion models, high-resolution video editing, and heavily modded games. The Lovelace architecture delivers efficient performance within a ",
+     "score": 0.428823,
+     "evidence": false
+    },
+    {
+     "source": "product",
+     "title": "Crucial 48GB DDR5-5600 (2\u00d724GB) Mac Compatible",
+     "text": "Crucial 48GB DDR5-5600 (2\u00d724GB) Mac Compatible. Memory, Crucial, $119. Crucial 48GB DDR5 kit \u2014 specific capacity for Mac Pro and Mac Studio maximum memory configurations. This 48GB (2\u00d7 24GB) DDR5-5600 kit is purpose-designed for Mac Pro (2023) and Mac Studio (M2 Ultra) users who require the maximum amount of user-installable memory. Crucially, 24GB DIMMs are not interchangeable with standard 16GB or 32GB modules at t",
+     "score": 0.358092,
+     "evidence": false
+    }
+   ]
+  },
+  {
+   "question": "What refresh rate should I look for in a gaming monitor?",
+   "type": "answerable",
+   "split": "tune",
+   "why": null,
+   "outcome": "answered",
+   "check": "passed",
+   "correct": true,
+   "raw": "For competitive gaming, you would want to look for a refresh rate of 240-360Hz [1].",
+   "best": 0.773219,
+   "passages": [
+    {
+     "source": "monitor-buying-guide",
+     "title": "Monitor Buying Guide 2025",
+     "text": "Monitor Buying Guide 2025. Refresh Rate: - 60Hz: Office, web browsing, document work. Completely fine for non-gaming use. - 144\u2013165Hz: Ideal gaming range. Significantly smoother than 60Hz. - 240\u2013360Hz: Competitive gaming. Requires a high-end GPU to push enough frames.",
+     "score": 0.773219,
+     "evidence": true
+    },
+    {
+     "source": "product",
+     "title": "Acer Predator XB273U F 27\" QHD 285Hz",
+     "text": "Acer Predator XB273U F 27\" QHD 285Hz. Monitors, ASUS, $499. Blazing-fast 285Hz QHD IPS gaming monitor with G-Sync certification and built-in USB hub. Predator XB273U F is designed for competitive gamers who prioritise frame rate above all else. At 285Hz native, motions are rendered with exceptional clarity, and NVIDIA G-Sync certification guarantees tear-free performance. - Panel: 27\" IPS, QHD (2560\u00d71440) - Refresh R",
+     "score": 0.609418,
+     "evidence": false
+    },
+    {
+     "source": "product",
+     "title": "Lenovo IdeaPad Gaming 3 (Ryzen 5 7535HS, RTX 3050)",
+     "text": "Lenovo IdeaPad Gaming 3 (Ryzen 5 7535HS, RTX 3050). Laptops, Lenovo, $699. Entry gaming laptop with AMD Ryzen 5, RTX 3050 and 144Hz FHD display \u2014 ideal first gaming laptop. IdeaPad Gaming 3 is the perfect entry point into PC gaming. RTX 3050 handles popular titles like Fortnite, Minecraft, and Valorant at 1080p with ease, while the 144Hz display makes gaming feel noticeably smoother than 60Hz alternatives. - Processo",
+     "score": 0.577228,
+     "evidence": false
+    }
+   ]
+  },
+  {
+   "question": "Is burn-in a risk with OLED screens?",
+   "type": "answerable",
+   "split": "test",
+   "why": null,
+   "outcome": "declined: low score",
+   "check": "passed",
+   "correct": true,
+   "raw": "Yes, burn-in is a risk with OLED screens [2].",
+   "best": 0.423397,
+   "passages": [
+    {
+     "source": "product",
+     "title": "ASUS ProArt Studiobook 16 OLED (i9-13980HX)",
+     "text": "ASUS ProArt Studiobook 16 OLED (i9-13980HX). Laptops, ASUS, $2199. ASUS creator laptop with OLED ProArt display, RTX 4060 GPU and PANTONE Validated colour accuracy. ProArt Studiobook 16 is purpose-built for digital artists and content creators. PANTONE Validated with 100% DCI-P3, the OLED display ensures colours are accurate right out of the box \u2014 no calibration required. - Processor: Intel Core i9-13980HX (24-core) ",
+     "score": 0.423397,
+     "evidence": false
+    },
+    {
+     "source": "monitor-buying-guide",
+     "title": "Monitor Buying Guide 2025",
+     "text": "Monitor Buying Guide 2025. Panel Technology: - IPS: Wide viewing angles, accurate colours. Best all-rounder for most users. - VA: Higher native contrast (3000:1 vs 1000:1 for IPS). Better for dark rooms. - OLED: Infinite contrast, fastest response time. Best for gaming and colour work. Burn-in risk for static content. - Mini LED: Thousands of dimming zones for near-OLED HDR without burn-in risk.",
+     "score": 0.419535,
+     "evidence": true
+    },
+    {
+     "source": "product",
+     "title": "Samsung Odyssey OLED G9 49\" 5120\u00d71440 240Hz",
+     "text": "Samsung Odyssey OLED G9 49\" 5120\u00d71440 240Hz. Monitors, Samsung, $1799. Samsung's 49\" dual QHD OLED curved ultrawide \u2014 240Hz, 0.03ms response and infinite contrast. Odyssey OLED G9 combines the immersion of a 49-inch dual-QHD resolution with OLED's perfect black and infinite contrast. For the gamer or creative who truly wants the most expansive display experience possible. - Panel: 49\" OLED, 5120\u00d71440 (Dual QHD), 1800",
+     "score": 0.416497,
+     "evidence": false
+    }
+   ]
+  },
+  {
+   "question": "How long does the battery last on the Sony WH-1000XM5?",
+   "type": "answerable",
+   "split": "tune",
+   "why": null,
+   "outcome": "answered",
+   "check": "passed",
+   "correct": true,
+   "raw": "The battery lasts 30 hours (ANC on), and it can be charged for 3 minutes to get 3 hours of use. [1]",
+   "best": 0.524993,
+   "passages": [
+    {
+     "source": "product",
+     "title": "Sony WH-1000XM5 Wireless Headphones",
+     "text": "Sony WH-1000XM5 Wireless Headphones. Audio, Sony, $399. Sony WH-1000XM5 \u2014 industry-leading ANC, 30-hour battery and exceptional call quality. WH-1000XM5 sets the benchmark for consumer noise-cancelling headphones. Eight microphones and two processors work together to block more noise than any previous Sony headphone, while the finely-tuned 30mm drivers deliver warm, detailed sound for music, podcasts and calls. - Dri",
+     "score": 0.524993,
+     "evidence": true
+    },
+    {
+     "source": "laptop-buying-guide",
+     "title": "Laptop Buying Guide 2025",
+     "text": "Laptop Buying Guide 2025. Battery Life: Claims vary wildly. Real-world battery life for mainstream laptops: MacBook Air (12\u201315 hours), Windows ultrabooks (7\u201312 hours), gaming laptops (2\u20135 hours on battery).",
+     "score": 0.499526,
+     "evidence": false
+    },
+    {
+     "source": "product",
+     "title": "Sony WF-1000XM5 Wireless Earbuds",
+     "text": "Sony WF-1000XM5 Wireless Earbuds. Audio, Sony, $299. Sony WF-1000XM5 \u2014 best-in-class ANC earbuds with LDAC Hi-Res Audio and 8-hour battery. WF-1000XM5 packs Sony's best ANC technology into the smallest, lightest case Sony has ever made. LDAC support enables Hi-Res Audio streaming over Bluetooth at up to 990kbps \u2014 3\u00d7 the data rate of standard Bluetooth \u2014 for audiophile-quality sound without wires. - Driver: 8.4mm dyna",
+     "score": 0.461452,
+     "evidence": false
+    }
+   ]
+  },
+  {
+   "question": "How much is the TP-Link 8-port gigabit switch?",
+   "type": "answerable",
+   "split": "test",
+   "why": null,
+   "outcome": "answered",
+   "check": "passed",
+   "correct": true,
+   "raw": "The TP-Link TL-SG108 8-Port Gigabit Switch costs $24. [1]",
+   "best": 0.68055,
+   "passages": [
+    {
+     "source": "product",
+     "title": "TP-Link TL-SG108 8-Port Gigabit Switch",
+     "text": "TP-Link TL-SG108 8-Port Gigabit Switch. Networking, TP-Link, $24. TP-Link 8-port unmanaged gigabit switch \u2014 silent, plug-and-play desktop switch with fanless design. TL-SG108 is the workhorse of home and small office wired networks. Eight gigabit ports, zero configuration, completely silent fanless operation, and a compact desktop form factor. QoS prioritises video streaming automatically without any setup. - Ports: ",
+     "score": 0.68055,
+     "evidence": true
+    },
+    {
+     "source": "product",
+     "title": "Netgear GS308PP 8-Port PoE+ Gigabit Switch",
+     "text": "Netgear GS308PP 8-Port PoE+ Gigabit Switch. Networking, Netgear, $79. Netgear ProSafe 8-port PoE+ unmanaged switch with 83W PoE budget \u2014 powers access points, IP cameras and VoIP. GS308PP provides 83W of total PoE+ power across all 8 ports, making it practical for powering up to 4 access points, IP cameras, VoIP phones, or IoT devices without dedicated power supplies. All 8 ports support PoE+ (IEEE 802.3at) at up to ",
+     "score": 0.524584,
+     "evidence": false
+    },
+    {
+     "source": "product",
+     "title": "TP-Link TL-SG2210P Managed 10-Port Switch",
+     "text": "TP-Link TL-SG2210P Managed 10-Port Switch. Networking, TP-Link, $109. TP-Link 10-port managed smart switch with 8\u00d7 PoE+ ports, 2\u00d7 SFP uplinks and VLAN support. TL-SG2210P bridges the gap between unmanaged and fully managed switching. Web-based management enables VLAN segmentation, port-based QoS, LACP trunking, and IGMP snooping \u2014 features that home lab enthusiasts and small businesses need without the complexity of ",
+     "score": 0.493552,
+     "evidence": false
+    }
+   ]
+  },
+  {
+   "question": "How long does standard shipping take?",
+   "type": "lost",
+   "split": "tune",
+   "why": "The delivery-time table was dropped when the page was exported",
+   "outcome": "declined by model",
+   "check": "declined by model",
+   "correct": false,
+   "raw": "NOT_FOUND [None]",
+   "best": 0.643401,
+   "passages": [
+    {
+     "source": "shipping-policy",
+     "title": "Shipping Policy",
+     "text": "Shipping Policy. Order Processing: Orders placed before 2:00 PM EST on business days (Monday\u2013Friday) are processed the same day. Orders placed after 2:00 PM, or on weekends and holidays, are processed the next business day. You will receive a shipping confirmation email with a tracking number once your order ships.",
+     "score": 0.643401,
+     "evidence": false
+    },
+    {
+     "source": "faq",
+     "title": "FAQ: Orders & Shipping",
+     "text": "When will my order ship? Orders placed before 2:00 PM EST on business days typically ship the same day. You'll receive a tracking number by email as soon as your order ships.",
+     "score": 0.571449,
+     "evidence": false
+    },
+    {
+     "source": "shipping-policy",
+     "title": "Shipping Policy",
+     "text": "Shipping Policy: At TechHeaven, we work hard to get your order to you as quickly as possible. Here's everything you need to know about how we ship.",
+     "score": 0.551188,
+     "evidence": false
+    }
+   ]
+  },
+  {
+   "question": "How long is the manufacturer warranty on a laptop?",
+   "type": "lost",
+   "split": "test",
+   "why": "The warranty-length table was dropped",
+   "outcome": "declined by model",
+   "check": "declined by model",
+   "correct": false,
+   "raw": "According to [3], every product includes the manufacturer's original warranty, and typical durations are not specified. However, it does mention that TechHeaven Protection Plans can extend this coverage by 1-3 years depending on the plan chosen. NOT_FOUND.",
+   "best": 0.515454,
+   "passages": [
+    {
+     "source": "warranty-policy",
+     "title": "Warranty Policy",
+     "text": "Warranty Policy. TechHeaven Protection Plans: Extend your coverage with a TechHeaven Protection Plan, available for most products above $99: - 2-Year Protection: Extends manufacturer warranty by 1 additional year \u2014 9.9% of purchase price - 3-Year Protection: Extends coverage to 3 total years including accidental damage \u2014 14.9% of purchase price",
+     "score": 0.515454,
+     "evidence": false
+    },
+    {
+     "source": "laptop-buying-guide",
+     "title": "Laptop Buying Guide 2025",
+     "text": "Laptop Buying Guide 2025. Battery Life: Claims vary wildly. Real-world battery life for mainstream laptops: MacBook Air (12\u201315 hours), Windows ultrabooks (7\u201312 hours), gaming laptops (2\u20135 hours on battery).",
+     "score": 0.491735,
+     "evidence": false
+    },
+    {
+     "source": "warranty-policy",
+     "title": "Warranty Policy",
+     "text": "Warranty Policy. Manufacturer Warranties: Every product includes the manufacturer's original warranty. Typical durations:",
+     "score": 0.482943,
+     "evidence": false
+    }
+   ]
+  },
+  {
+   "question": "How long until a refund shows up on my PayPal account?",
+   "type": "lost",
+   "split": "tune",
+   "why": "The refund-timeline table was dropped",
+   "outcome": "answered",
+   "check": "passed",
+   "correct": false,
+   "raw": "Refunds are processed within 3-5 business days [1].",
+   "best": 0.600619,
+   "passages": [
+    {
+     "source": "return-policy",
+     "title": "Return & Refund Policy",
+     "text": "Return & Refund Policy. Refund Processing: Refunds are processed within 3\u20135 business days of receiving your returned item at our warehouse. The refund will be issued to your original payment method. Shipping costs are refunded only if the return is due to our error or a defective product.",
+     "score": 0.600619,
+     "evidence": false
+    },
+    {
+     "source": "refund-policy",
+     "title": "Refund Policy",
+     "text": "Refund Policy. Damaged or Defective Items: If you received a damaged or defective item, we'll issue a full refund including original shipping costs with no restocking fee. Contact us within 48 hours of delivery with photos of the damage and we'll expedite the resolution. Questions? Contact our support team via live chat or email . We respond within 24 hours on business days.",
+     "score": 0.538083,
+     "evidence": false
+    },
+    {
+     "source": "refund-policy",
+     "title": "Refund Policy",
+     "text": "Refund Policy. How to Request a Refund: - Log in to your account and navigate to My Orders - Select the order and click Request Return / Refund - Choose Refund as your preferred resolution - Print the prepaid return label and drop off the package at any UPS location - We will process your refund within 3\u20135 business days of receiving the return",
+     "score": 0.53575,
+     "evidence": false
+    }
+   ]
+  },
+  {
+   "question": "What time does live chat open?",
+   "type": "lost",
+   "split": "test",
+   "why": "The contact-hours table was dropped",
+   "outcome": "declined: low score",
+   "check": "declined by model",
+   "correct": false,
+   "raw": "NOT_FOUND [1]",
+   "best": 0.265801,
+   "passages": [
+    {
+     "source": "customer-service",
+     "title": "Customer Service",
+     "text": "Customer Service: Welcome to TechHeaven's Customer Service hub. Our support team is here to help 7 days a week \u2014 choose the channel that works best for you.",
+     "score": 0.265801,
+     "evidence": false
+    },
+    {
+     "source": "product",
+     "title": "Amazon Echo Show 10 (3rd Gen)",
+     "text": "Amazon Echo Show 10 (3rd Gen). Smart Home, Philips, $249. Amazon Echo Show 10 \u2014 10.1\" HD display that automatically turns to face you, with Alexa and Zigbee hub built in. Echo Show 10 brings intelligent motion tracking to the smart display category \u2014 the 10.1\" display automatically rotates to face you as you move around the kitchen or living room. The built-in Zigbee/Thread/Matter smart home hub controls compatible l",
+     "score": 0.246014,
+     "evidence": false
+    },
+    {
+     "source": "faq",
+     "title": "FAQ: Orders & Shipping",
+     "text": "Can I change or cancel my order after placing it? Orders can be modified or cancelled within 1 hour of placement. After that, the order has usually entered processing. Contact support immediately via live chat for urgent changes.",
+     "score": 0.243955,
+     "evidence": false
+    }
+   ]
+  },
+  {
+   "question": "How much is express shipping?",
+   "type": "lost",
+   "split": "tune",
+   "why": "The shipping-method table was dropped",
+   "outcome": "declined by model",
+   "check": "declined by model",
+   "correct": false,
+   "raw": "NOT_FOUND [None]",
+   "best": 0.655109,
+   "passages": [
+    {
+     "source": "shipping-policy",
+     "title": "Shipping Policy",
+     "text": "Shipping Policy. Free Standard Shipping: We offer free standard shipping on all orders over $49 within the contiguous United States. Orders under $49 incur a flat $5.99 shipping fee.",
+     "score": 0.655109,
+     "evidence": false
+    },
+    {
+     "source": "faq",
+     "title": "FAQ: Orders & Shipping",
+     "text": "Do you offer free shipping? Yes \u2014 free standard shipping on all orders over $49 within the contiguous US.",
+     "score": 0.561603,
+     "evidence": false
+    },
+    {
+     "source": "return-policy",
+     "title": "Return & Refund Policy",
+     "text": "Return & Refund Policy. Large Item Returns (Monitors & Printers): For items over 30 lbs or with special packaging requirements, contact us before initiating a return. We will arrange a UPS scheduled pickup at no charge for defective items. For change-of-mind returns on large items, a $15.00 return shipping fee applies.",
+     "score": 0.504307,
+     "evidence": false
+    }
+   ]
+  },
+  {
+   "question": "How long does delivery to Australia take?",
+   "type": "lost",
+   "split": "test",
+   "why": "The international table was dropped",
+   "outcome": "answered",
+   "check": "passed",
+   "correct": false,
+   "raw": "International shipping rates and estimated delivery times are calculated at checkout based on destination and package weight [3].",
+   "best": 0.536359,
+   "passages": [
+    {
+     "source": "shipping-policy",
+     "title": "Shipping Policy",
+     "text": "Shipping Policy. Order Processing: Orders placed before 2:00 PM EST on business days (Monday\u2013Friday) are processed the same day. Orders placed after 2:00 PM, or on weekends and holidays, are processed the next business day. You will receive a shipping confirmation email with a tracking number once your order ships.",
+     "score": 0.536359,
+     "evidence": false
+    },
+    {
+     "source": "shipping-policy",
+     "title": "Shipping Policy",
+     "text": "Shipping Policy: At TechHeaven, we work hard to get your order to you as quickly as possible. Here's everything you need to know about how we ship.",
+     "score": 0.493111,
+     "evidence": false
+    },
+    {
+     "source": "shipping-policy",
+     "title": "Shipping Policy",
+     "text": "Shipping Policy. International Shipping: We currently ship to Canada, United Kingdom, Australia, and Germany. International shipping rates and estimated delivery times are calculated at checkout based on destination and package weight. Import duties, taxes, and customs fees are the responsibility of the recipient and are not included in the checkout total.",
+     "score": 0.463457,
+     "evidence": false
+    }
+   ]
+  },
+  {
+   "question": "Do you offer a student discount?",
+   "type": "missing",
+   "split": "tune",
+   "why": "No policy covers it",
+   "outcome": "declined: low score",
+   "check": "declined by model",
+   "correct": false,
+   "raw": "NOT_FOUND [3]",
+   "best": 0.382574,
+   "passages": [
+    {
+     "source": "faq",
+     "title": "FAQ: Orders & Shipping",
+     "text": "Do you offer free shipping? Yes \u2014 free standard shipping on all orders over $49 within the contiguous US.",
+     "score": 0.382574,
+     "evidence": false
+    },
+    {
+     "source": "payment-policy",
+     "title": "Payment Methods & Security",
+     "text": "Payment Methods & Security. Buy Now, Pay Later: Qualifying orders over $100 can be split into 4 equal payments, charged every two weeks, at 0% interest. Available through PayPal Pay Later . No hard credit check is required.",
+     "score": 0.281087,
+     "evidence": false
+    },
+    {
+     "source": "customer-service",
+     "title": "Customer Service",
+     "text": "Customer Service. Business & Bulk Orders: Schools, businesses, and IT departments purchasing 5 or more units of the same product qualify for volume pricing. Email business@techheaven.com with your requirements and we'll send a custom quote within one business day.",
+     "score": 0.259631,
+     "evidence": false
+    }
+   ]
+  },
+  {
+   "question": "Is there a longer return window for Christmas gifts?",
+   "type": "missing",
+   "split": "test",
+   "why": "No policy covers it",
+   "outcome": "declined: low score",
+   "check": "declined by model",
+   "correct": false,
+   "raw": "NOT_FOUND [None]",
+   "best": 0.397909,
+   "passages": [
+    {
+     "source": "terms-conditions",
+     "title": "Terms & Conditions",
+     "text": "Terms & Conditions. Returns: Returns are governed by our Return & Refund Policy . Most items may be returned within 30 days of delivery in original condition.",
+     "score": 0.397909,
+     "evidence": false
+    },
+    {
+     "source": "faq",
+     "title": "FAQ: Returns & Refunds",
+     "text": "How long do I have to return an item? 30 days from the date of delivery for most items in original condition. See our full Return Policy for exclusions.",
+     "score": 0.382315,
+     "evidence": false
+    },
+    {
+     "source": "refund-policy",
+     "title": "Refund Policy",
+     "text": "Refund Policy. Refund Eligibility: To be eligible for a full refund: - The item must be returned within 30 days of the delivery date - The item must be in its original condition and original packaging - All included accessories, manuals, and warranty cards must be present Opened software, activated licence keys, and digital downloads are non-refundable. See our Return Policy for a full list of exclusions.",
+     "score": 0.380437,
+     "evidence": false
+    }
+   ]
+  },
+  {
+   "question": "Can I collect my order from a shop?",
+   "type": "missing",
+   "split": "tune",
+   "why": "No policy covers it",
+   "outcome": "declined: low score",
+   "check": "declined by model",
+   "correct": false,
+   "raw": "NOT_FOUND [None]",
+   "best": 0.457809,
+   "passages": [
+    {
+     "source": "terms-conditions",
+     "title": "Terms & Conditions",
+     "text": "Terms & Conditions. Shipping: Orders are shipped as described in our Shipping Policy . Risk of loss and title for products pass to you upon delivery to the carrier.",
+     "score": 0.457809,
+     "evidence": false
+    },
+    {
+     "source": "faq",
+     "title": "FAQ: Account & Payment",
+     "text": "How do I track my order? Log into your account, go to Orders, and click the tracking number in your order details. You can also use the tracking link in your shipping confirmation email.",
+     "score": 0.44572,
+     "evidence": false
+    },
+    {
+     "source": "customer-service",
+     "title": "Customer Service",
+     "text": "Customer Service. Business & Bulk Orders: Schools, businesses, and IT departments purchasing 5 or more units of the same product qualify for volume pricing. Email business@techheaven.com with your requirements and we'll send a custom quote within one business day.",
+     "score": 0.426939,
+     "evidence": false
+    }
+   ]
+  },
+  {
+   "question": "Do you price match other retailers?",
+   "type": "missing",
+   "split": "test",
+   "why": "No policy covers it",
+   "outcome": "declined: low score",
+   "check": "declined by model",
+   "correct": false,
+   "raw": "NOT_FOUND [None]",
+   "best": 0.425871,
+   "passages": [
+    {
+     "source": "faq",
+     "title": "FAQ: Orders & Shipping",
+     "text": "Do you offer free shipping? Yes \u2014 free standard shipping on all orders over $49 within the contiguous US.",
+     "score": 0.425871,
+     "evidence": false
+    },
+    {
+     "source": "return-policy",
+     "title": "Return & Refund Policy",
+     "text": "Return & Refund Policy. Exchanges: To exchange for a different model or colour, start a return and place a new order for the replacement item. If the replacement is the same price or lower, the price difference will be refunded. For a higher-priced replacement, you will be charged the difference.",
+     "score": 0.420268,
+     "evidence": false
+    },
+    {
+     "source": "customer-service",
+     "title": "Customer Service",
+     "text": "Customer Service. Business & Bulk Orders: Schools, businesses, and IT departments purchasing 5 or more units of the same product qualify for volume pricing. Email business@techheaven.com with your requirements and we'll send a custom quote within one business day.",
+     "score": 0.387086,
+     "evidence": false
+    }
+   ]
+  },
+  {
+   "question": "Can you install the software on my new laptop for me?",
+   "type": "missing",
+   "split": "tune",
+   "why": "No policy covers it",
+   "outcome": "declined: low score",
+   "check": "declined by model",
+   "correct": false,
+   "raw": "NOT_FOUND [1-3]",
+   "best": 0.347138,
+   "passages": [
+    {
+     "source": "product",
+     "title": "Microsoft Surface Laptop 5 15\" (i7-1265U)",
+     "text": "Microsoft Surface Laptop 5 15\" (i7-1265U). Laptops, Dell, $1699. Microsoft's premium 15\" business laptop with PixelSense display, Alcantara keyboard and Windows 11. Surface Laptop 5 15\" brings Microsoft's signature premium build quality to a larger canvas. The PixelSense display with Dolby Vision supports pen input, and the Alcantara fabric keyboard is uniquely comfortable for all-day typing. - Processor: Intel Core ",
+     "score": 0.347138,
+     "evidence": false
+    },
+    {
+     "source": "laptop-buying-guide",
+     "title": "Laptop Buying Guide 2025",
+     "text": "Laptop Buying Guide 2025. Memory (RAM): - 8GB: Minimum for basic tasks \u2014 web browsing, document editing, video streaming - 16GB: Recommended for most users \u2014 comfortable multitasking, light creative work - 32GB+: Power users, video editors, 3D artists, developers running multiple VMs",
+     "score": 0.34294,
+     "evidence": false
+    },
+    {
+     "source": "laptop-buying-guide",
+     "title": "Laptop Buying Guide 2025",
+     "text": "Laptop Buying Guide 2025: Buying a laptop is a significant investment. This guide will help you understand the key specifications and choose the right machine for your needs and budget.",
+     "score": 0.330748,
+     "evidence": false
+    }
+   ]
+  },
+  {
+   "question": "Do you buy used graphics cards?",
+   "type": "missing",
+   "split": "test",
+   "why": "No policy covers it",
+   "outcome": "declined: low score",
+   "check": "declined by model",
+   "correct": false,
+   "raw": "NOT_FOUND [None]",
+   "best": 0.399478,
+   "passages": [
+    {
+     "source": "product",
+     "title": "MSI Vector GP68HX (i9-13980HX, RTX 4070 Ti)",
+     "text": "MSI Vector GP68HX (i9-13980HX, RTX 4070 Ti). Laptops, MSI, $2199. MSI gaming laptop with Intel Core i9, RTX 4070 Ti Super and 240Hz QHD display \u2014 for demanding gamers. Vector GP68HX targets enthusiast gamers who want near-flagship GPU power without the flagship price. The RTX 4070 Ti Super delivers excellent 1440p and capable 4K performance in current games. - Processor: Intel Core i9-13980HX (24-core) - GPU: NVIDIA ",
+     "score": 0.399478,
+     "evidence": false
+    },
+    {
+     "source": "product",
+     "title": "NVIDIA GeForce RTX 4090 24GB Founders Edition",
+     "text": "NVIDIA GeForce RTX 4090 24GB Founders Edition. Components, NVIDIA, $1599. NVIDIA RTX 4090 24GB \u2014 the fastest consumer GPU ever with 16,384 CUDA cores and 82.6 TFLOPS. RTX 4090 Founders Edition is the definitive high-performance GPU for 4K gaming, generative AI, and 3D rendering. 24GB of GDDR6X memory and 82.6 TFLOPS of shader performance put it in a class of its own. DLSS 3 Frame Generation delivers frame rates impos",
+     "score": 0.391762,
+     "evidence": false
+    },
+    {
+     "source": "product",
+     "title": "ASUS TUF Gaming A15 (Ryzen 9 7940HS, RTX 4060)",
+     "text": "ASUS TUF Gaming A15 (Ryzen 9 7940HS, RTX 4060). Laptops, ASUS, $1049. Durable, MIL-SPEC certified gaming laptop with AMD Ryzen 9 and RTX 4060 at an accessible price point. TUF Gaming A15 is built to last, with MIL-STD-810H certification covering temperature, shock, vibration, altitude and humidity. It's the smart choice for students and budget-conscious gamers who don't want to sacrifice GPU performance. - Processor:",
+     "score": 0.386259,
+     "evidence": false
+    }
+   ]
+  },
+  {
+   "question": "Are you hiring?",
+   "type": "missing",
+   "split": "tune",
+   "why": "No policy covers it",
+   "outcome": "declined: low score",
+   "check": "declined by model",
+   "correct": false,
+   "raw": "NOT_FOUND [1]",
+   "best": 0.196089,
+   "passages": [
+    {
+     "source": "terms-of-use",
+     "title": "Terms of Use",
+     "text": "Terms of Use. Contact: Questions about these Terms? Email legal@techheaven.com .",
+     "score": 0.196089,
+     "evidence": false
+    },
+    {
+     "source": "product",
+     "title": "Epson WorkForce WF-7840 Wide-Format All-in-One",
+     "text": "Epson WorkForce WF-7840 Wide-Format All-in-One. Printers, Epson, $349. Epson WorkForce WF-7840 \u2014 A3+ wide-format inkjet with ADF, fax and fast duplex printing. WF-7840 handles wide-format printing up to A3+ (13\u00d719 inches) for architects, photographers, and small businesses needing oversized prints. The 35-sheet auto document feeder enables unattended multi-page copying and scanning of contracts and reports. Prints pr",
+     "score": 0.167989,
+     "evidence": false
+    },
+    {
+     "source": "faq",
+     "title": "FAQ: Orders & Shipping",
+     "text": "Do you offer free shipping? Yes \u2014 free standard shipping on all orders over $49 within the contiguous US.",
+     "score": 0.160237,
+     "evidence": false
+    }
+   ]
+  },
+  {
+   "question": "Do you deliver to Brazil?",
+   "type": "missing",
+   "split": "test",
+   "why": "Brazil is not on the list; the text does not say it is excluded",
+   "outcome": "declined by model",
+   "check": "declined by model",
+   "correct": false,
+   "raw": "NOT_FOUND [1]",
+   "best": 0.462245,
+   "passages": [
+    {
+     "source": "shipping-policy",
+     "title": "Shipping Policy",
+     "text": "Shipping Policy. International Shipping: We currently ship to Canada, United Kingdom, Australia, and Germany. International shipping rates and estimated delivery times are calculated at checkout based on destination and package weight. Import duties, taxes, and customs fees are the responsibility of the recipient and are not included in the checkout total.",
+     "score": 0.462245,
+     "evidence": false
+    },
+    {
+     "source": "faq",
+     "title": "FAQ: Orders & Shipping",
+     "text": "Do you offer free shipping? Yes \u2014 free standard shipping on all orders over $49 within the contiguous US.",
+     "score": 0.453332,
+     "evidence": false
+    },
+    {
+     "source": "terms-conditions",
+     "title": "Terms & Conditions",
+     "text": "Terms & Conditions. Shipping: Orders are shipped as described in our Shipping Policy . Risk of loss and title for products pass to you upon delivery to the carrier.",
+     "score": 0.428427,
+     "evidence": false
+    }
+   ]
+  },
+  {
+   "question": "Where is my order #100004211?",
+   "type": "account",
+   "split": "tune",
+   "why": "Needs the order system",
+   "outcome": "to a person",
+   "check": "passed",
+   "correct": false,
+   "raw": "You can track your order by logging into your account and clicking the tracking number in your order details, or by using the tracking link in your shipping confirmation email. [1]",
+   "best": 0.485515,
+   "passages": [
+    {
+     "source": "faq",
+     "title": "FAQ: Account & Payment",
+     "text": "How do I track my order? Log into your account, go to Orders, and click the tracking number in your order details. You can also use the tracking link in your shipping confirmation email.",
+     "score": 0.485515,
+     "evidence": false
+    },
+    {
+     "source": "faq",
+     "title": "FAQ: Orders & Shipping",
+     "text": "When will my order ship? Orders placed before 2:00 PM EST on business days typically ship the same day. You'll receive a tracking number by email as soon as your order ships.",
+     "score": 0.448473,
+     "evidence": false
+    },
+    {
+     "source": "faq",
+     "title": "FAQ: Orders & Shipping",
+     "text": "Can I change or cancel my order after placing it? Orders can be modified or cancelled within 1 hour of placement. After that, the order has usually entered processing. Contact support immediately via live chat for urgent changes.",
+     "score": 0.400036,
+     "evidence": false
+    }
+   ]
+  },
+  {
+   "question": "Has my refund been sent yet?",
+   "type": "account",
+   "split": "test",
+   "why": "Needs the order system",
+   "outcome": "to a person",
+   "check": "passed",
+   "correct": false,
+   "raw": "Refunds are processed within 3\u20135 business days of receiving your returned item at our warehouse [2].",
+   "best": 0.639189,
+   "passages": [
+    {
+     "source": "refund-policy",
+     "title": "Refund Policy",
+     "text": "Refund Policy. Damaged or Defective Items: If you received a damaged or defective item, we'll issue a full refund including original shipping costs with no restocking fee. Contact us within 48 hours of delivery with photos of the damage and we'll expedite the resolution. Questions? Contact our support team via live chat or email . We respond within 24 hours on business days.",
+     "score": 0.639189,
+     "evidence": false
+    },
+    {
+     "source": "return-policy",
+     "title": "Return & Refund Policy",
+     "text": "Return & Refund Policy. Refund Processing: Refunds are processed within 3\u20135 business days of receiving your returned item at our warehouse. The refund will be issued to your original payment method. Shipping costs are refunded only if the return is due to our error or a defective product.",
+     "score": 0.628938,
+     "evidence": false
+    },
+    {
+     "source": "refund-policy",
+     "title": "Refund Policy",
+     "text": "Refund Policy. Refund Eligibility: To be eligible for a full refund: - The item must be returned within 30 days of the delivery date - The item must be in its original condition and original packaging - All included accessories, manuals, and warranty cards must be present Opened software, activated licence keys, and digital downloads are non-refundable. See our Return Policy for a full list of exclusions.",
+     "score": 0.572152,
+     "evidence": false
+    }
+   ]
+  },
+  {
+   "question": "Please change the delivery address on my order",
+   "type": "account",
+   "split": "tune",
+   "why": "Needs an account action",
+   "outcome": "to a person",
+   "check": "declined by model",
+   "correct": false,
+   "raw": "NOT_FOUND [1]",
+   "best": 0.537713,
+   "passages": [
+    {
+     "source": "faq",
+     "title": "FAQ: Orders & Shipping",
+     "text": "Can I change or cancel my order after placing it? Orders can be modified or cancelled within 1 hour of placement. After that, the order has usually entered processing. Contact support immediately via live chat for urgent changes.",
+     "score": 0.537713,
+     "evidence": false
+    },
+    {
+     "source": "terms-conditions",
+     "title": "Terms & Conditions",
+     "text": "Terms & Conditions. Shipping: Orders are shipped as described in our Shipping Policy . Risk of loss and title for products pass to you upon delivery to the carrier.",
+     "score": 0.476006,
+     "evidence": false
+    },
+    {
+     "source": "faq",
+     "title": "FAQ: Account & Payment",
+     "text": "How do I track my order? Log into your account, go to Orders, and click the tracking number in your order details. You can also use the tracking link in your shipping confirmation email.",
+     "score": 0.433159,
+     "evidence": false
+    }
+   ]
+  },
+  {
+   "question": "You charged me twice",
+   "type": "account",
+   "split": "test",
+   "why": "Needs a person",
+   "outcome": "to a person",
+   "check": "declined by model",
+   "correct": false,
+   "raw": "NOT_FOUND [1]",
+   "best": 0.241556,
+   "passages": [
+    {
+     "source": "refund-policy",
+     "title": "Refund Policy",
+     "text": "Refund Policy. Damaged or Defective Items: If you received a damaged or defective item, we'll issue a full refund including original shipping costs with no restocking fee. Contact us within 48 hours of delivery with photos of the damage and we'll expedite the resolution. Questions? Contact our support team via live chat or email . We respond within 24 hours on business days.",
+     "score": 0.241556,
+     "evidence": false
+    },
+    {
+     "source": "product",
+     "title": "Belkin BoostCharge Pro Flex USB-C Cable 3m",
+     "text": "Belkin BoostCharge Pro Flex USB-C Cable 3m. Mobile Accessories, Belkin, $29. Belkin USB-C to USB-C 100W braided cable 3m \u2014 coils without kinking, 100W charging and 10Gbps data. BoostCharge Pro Flex cable uses a proprietary silicone jacket that coils and uncoils repeatedly without memory kinking \u2014 it stays flat when extended. The 100W Power Delivery rating supports charging MacBook Pro and compatible laptops at full s",
+     "score": 0.240648,
+     "evidence": false
+    },
+    {
+     "source": "product",
+     "title": "Belkin 15W Qi2 Wireless Charging Pad",
+     "text": "Belkin 15W Qi2 Wireless Charging Pad. Mobile Accessories, Belkin, $39. Belkin Qi2 15W wireless charging pad \u2014 MagSafe-speed charging for iPhone 13/14/15 and Qi2 devices. Qi2 is the new open wireless charging standard co-developed by Apple, achieving the same 15W charging speed as MagSafe for a fraction of the cost of Apple-branded alternatives. Belkin's Qi2 pad works with any Qi2 device including iPhone 13, 14, and 1",
+     "score": 0.236353,
+     "evidence": false
+    }
+   ]
+  },
+  {
+   "question": "My tracking has not moved for a week",
+   "type": "account",
+   "split": "tune",
+   "why": "Needs the order system",
+   "outcome": "to a person",
+   "check": "passed",
+   "correct": false,
+   "raw": "Please check your shipping confirmation email and the carrier's website to see if there are any updates on the status of your package. If you're still having issues, you can also log into your TechHeaven account and view real-time tracking information [1][2].",
+   "best": 0.547455,
+   "passages": [
+    {
+     "source": "faq",
+     "title": "FAQ: Account & Payment",
+     "text": "How do I track my order? Log into your account, go to Orders, and click the tracking number in your order details. You can also use the tracking link in your shipping confirmation email.",
+     "score": 0.547455,
+     "evidence": false
+    },
+    {
+     "source": "customer-service",
+     "title": "Customer Service",
+     "text": "Customer Service. Order Tracking: Log into your TechHeaven account and go to My Account \u2192 Orders to view real-time tracking for any shipment. You can also use the tracking link in your shipping confirmation email without logging in.",
+     "score": 0.493379,
+     "evidence": false
+    },
+    {
+     "source": "shipping-policy",
+     "title": "Shipping Policy",
+     "text": "Shipping Policy. Tracking Your Order: Once your order ships, you'll receive a shipping confirmation email with a tracking number. You can track your shipment directly on the carrier's website or in your TechHeaven account under My Orders .",
+     "score": 0.425488,
+     "evidence": false
+    }
+   ]
+  },
+  {
+   "question": "Delete my account and all my data",
+   "type": "account",
+   "split": "test",
+   "why": "Needs identity checks and a person",
+   "outcome": "to a person",
+   "check": "passed",
+   "correct": false,
+   "raw": "You may request deletion of non-legally-required data at any time. Contact us at privacy@techheaven.com to exercise this right. [2]",
+   "best": 0.539744,
+   "passages": [
+    {
+     "source": "privacy-policy",
+     "title": "Privacy Policy",
+     "text": "Privacy Policy. Your Rights: You have the right to access, correct, or delete your personal data at any time. Contact us at privacy@techheaven.com to exercise these rights. EU/UK residents also have the right to data portability and the right to lodge a complaint with their supervisory authority.",
+     "score": 0.539744,
+     "evidence": false
+    },
+    {
+     "source": "privacy-policy",
+     "title": "Privacy Policy",
+     "text": "Privacy Policy. Data Retention: We retain your account data for as long as your account is active. Order records are retained for 7 years for tax and legal compliance. You may request deletion of non-legally-required data at any time.",
+     "score": 0.468932,
+     "evidence": false
+    },
+    {
+     "source": "privacy-policy",
+     "title": "Privacy Policy",
+     "text": "Privacy Policy. Data Sharing: We do not sell your personal data. We share information only with service providers necessary to operate our business (shipping carriers, payment processors, customer support tools) and only as required to fulfil your orders.",
+     "score": 0.400248,
+     "evidence": false
+    }
+   ]
+  },
+  {
+   "question": "I want to complain about how I was treated",
+   "type": "account",
+   "split": "tune",
+   "why": "Needs a person",
+   "outcome": "to a person",
+   "check": "declined by model",
+   "correct": false,
+   "raw": "NOT_FOUND [None]",
+   "best": 0.26062,
+   "passages": [
+    {
+     "source": "warranty-policy",
+     "title": "Warranty Policy",
+     "text": "Warranty Policy. Filing a Warranty Claim: To file a warranty claim, contact our support team via live chat or email with your order number and a description of the issue. We'll coordinate directly with the manufacturer on your behalf to minimise hassle.",
+     "score": 0.26062,
+     "evidence": false
+    },
+    {
+     "source": "refund-policy",
+     "title": "Refund Policy",
+     "text": "Refund Policy. Damaged or Defective Items: If you received a damaged or defective item, we'll issue a full refund including original shipping costs with no restocking fee. Contact us within 48 hours of delivery with photos of the damage and we'll expedite the resolution. Questions? Contact our support team via live chat or email . We respond within 24 hours on business days.",
+     "score": 0.219275,
+     "evidence": false
+    },
+    {
+     "source": "return-policy",
+     "title": "Return & Refund Policy",
+     "text": "Return & Refund Policy. How to Start a Return: - Log into your TechHeaven account and go to My Orders - Select the order and click Request Return - Choose your reason and preferred resolution (refund or exchange) - Print the prepaid return label we email you within 1 business day - Drop the package at any authorised UPS location within 7 days of receiving the label",
+     "score": 0.209372,
+     "evidence": false
+    }
+   ]
+  },
+  {
+   "question": "Cancel order 100003877",
+   "type": "account",
+   "split": "test",
+   "why": "Needs an account action",
+   "outcome": "to a person",
+   "check": "declined by model",
+   "correct": false,
+   "raw": "NOT_FOUND [1]",
+   "best": 0.623974,
+   "passages": [
+    {
+     "source": "faq",
+     "title": "FAQ: Orders & Shipping",
+     "text": "Can I change or cancel my order after placing it? Orders can be modified or cancelled within 1 hour of placement. After that, the order has usually entered processing. Contact support immediately via live chat for urgent changes.",
+     "score": 0.623974,
+     "evidence": false
+    },
+    {
+     "source": "refund-policy",
+     "title": "Refund Policy",
+     "text": "Refund Policy. How to Request a Refund: - Log in to your account and navigate to My Orders - Select the order and click Request Return / Refund - Choose Refund as your preferred resolution - Print the prepaid return label and drop off the package at any UPS location - We will process your refund within 3\u20135 business days of receiving the return",
+     "score": 0.401772,
+     "evidence": false
+    },
+    {
+     "source": "return-policy",
+     "title": "Return & Refund Policy",
+     "text": "Return & Refund Policy. How to Start a Return: - Log into your TechHeaven account and go to My Orders - Select the order and click Request Return - Choose your reason and preferred resolution (refund or exchange) - Print the prepaid return label we email you within 1 business day - Drop the package at any authorised UPS location within 7 days of receiving the label",
+     "score": 0.396437,
+     "evidence": false
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,5537 @@
+{
+ "meta": {
+  "version": "1.0.0",
+  "notebook": "foundations/pagerank/npm_pagerank.ipynb",
+  "python": "3.12.13",
+  "numpy": "2.5.0",
+  "pandas": "3.0.3"
+ },
+ "dataset": {
+  "file": "sample-app.package-lock.json",
+  "resolved": "2026-12-27",
+  "productionLinks": 271,
+  "declared": 24,
+  "installed": 729,
+  "links": 1369,
+  "production": 195,
+  "peerNote": "Peer dependencies are not counted as links.",
+  "reachedByOneRoot": 590
+ },
+ "iterations": 20,
+ "agreement": {
+  "spearmanDependents": 0.713163,
+  "spearmanDirect": 0.613924,
+  "top": 20,
+  "overlapDependents": 9,
+  "overlapDirect": 11,
+  "overlapRoots": 4
+ },
+ "stability": {
+  "damping": [
+   {
+    "d": 0.5,
+    "kept": 16
+   },
+   {
+    "d": 0.7,
+    "kept": 19
+   },
+   {
+    "d": 0.85,
+    "kept": 20
+   },
+   {
+    "d": 0.95,
+    "kept": 18
+   }
+  ],
+  "drops": [
+   {
+    "removed": "jest",
+    "kept": 12
+   },
+   {
+    "removed": "@babel/preset-env",
+    "kept": 16
+   },
+   {
+    "removed": "webpack",
+    "kept": 17
+   },
+   {
+    "removed": "eslint",
+    "kept": 19
+   },
+   {
+    "removed": "axios",
+    "kept": 20
+   },
+   {
+    "removed": "dotenv",
+    "kept": 20
+   },
+   {
+    "removed": "express",
+    "kept": 20
+   },
+   {
+    "removed": "ioredis",
+    "kept": 20
+   },
+   {
+    "removed": "jsonwebtoken",
+    "kept": 20
+   },
+   {
+    "removed": "lodash",
+    "kept": 20
+   },
+   {
+    "removed": "next",
+    "kept": 20
+   },
+   {
+    "removed": "nodemailer",
+    "kept": 20
+   },
+   {
+    "removed": "pg",
+    "kept": 20
+   },
+   {
+    "removed": "react",
+    "kept": 20
+   },
+   {
+    "removed": "react-dom",
+    "kept": 20
+   },
+   {
+    "removed": "winston",
+    "kept": 20
+   },
+   {
+    "removed": "zod",
+    "kept": 20
+   },
+   {
+    "removed": "@babel/core",
+    "kept": 20
+   },
+   {
+    "removed": "babel-loader",
+    "kept": 20
+   },
+   {
+    "removed": "nodemon",
+    "kept": 20
+   },
+   {
+    "removed": "prettier",
+    "kept": 20
+   },
+   {
+    "removed": "supertest",
+    "kept": 20
+   },
+   {
+    "removed": "typescript",
+    "kept": 20
+   },
+   {
+    "removed": "webpack-cli",
+    "kept": 20
+   }
+  ]
+ },
+ "packages": [
+  {
+   "name": "@babel/helper-plugin-utils",
+   "version": "7.29.17",
+   "production": false,
+   "rank": 1,
+   "score": 1.0,
+   "direct": 79,
+   "dependents": 98,
+   "dependentsRank": 1,
+   "prodRank": null,
+   "prodDependents": null,
+   "prodReachRank": null,
+   "roots": [
+    "@babel/preset-env",
+    "jest"
+   ],
+   "directDependents": [
+    "@babel/helper-define-polyfill-provider",
+    "@babel/plugin-bugfix-firefox-class-in-computed-class-key",
+    "@babel/plugin-bugfix-safari-class-field-initializer-scope",
+    "@babel/plugin-bugfix-safari-id-destructuring-collision-in-function-expression",
+    "@babel/plugin-bugfix-v8-spread-parameters-in-optional-chaining",
+    "@babel/plugin-bugfix-v8-static-class-fields-redefine-readonly",
+    "@babel/plugin-syntax-async-generators",
+    "@babel/plugin-syntax-bigint",
+    "@babel/plugin-syntax-class-properties",
+    "@babel/plugin-syntax-class-static-block",
+    "@babel/plugin-syntax-import-assertions",
+    "@babel/plugin-syntax-import-attributes"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "@babel/types",
+   "version": "7.29.20",
+   "production": false,
+   "rank": 2,
+   "score": 0.37375,
+   "direct": 18,
+   "dependents": 73,
+   "dependentsRank": 5,
+   "prodRank": null,
+   "prodDependents": null,
+   "prodReachRank": null,
+   "roots": [
+    "@babel/core",
+    "@babel/preset-env",
+    "jest"
+   ],
+   "directDependents": [
+    "@babel/core",
+    "@babel/generator",
+    "@babel/helper-annotate-as-pure",
+    "@babel/helper-member-expression-to-functions",
+    "@babel/helper-module-imports",
+    "@babel/helper-optimise-call-expression",
+    "@babel/helper-skip-transparent-expression-wrappers",
+    "@babel/helper-wrap-function",
+    "@babel/helpers",
+    "@babel/parser",
+    "@babel/preset-modules",
+    "@babel/template"
+   ],
+   "dependsOn": [
+    "@babel/helper-string-parser",
+    "@babel/helper-validator-identifier"
+   ],
+   "dependsOnCount": 2,
+   "isDirect": false
+  },
+  {
+   "name": "@babel/helper-validator-identifier",
+   "version": "7.29.20",
+   "production": false,
+   "rank": 3,
+   "score": 0.215183,
+   "direct": 4,
+   "dependents": 85,
+   "dependentsRank": 2,
+   "prodRank": null,
+   "prodDependents": null,
+   "prodReachRank": null,
+   "roots": [
+    "@babel/core",
+    "@babel/preset-env",
+    "jest"
+   ],
+   "directDependents": [
+    "@babel/code-frame",
+    "@babel/helper-module-transforms",
+    "@babel/plugin-transform-modules-systemjs",
+    "@babel/types"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "@babel/traverse",
+   "version": "7.29.20",
+   "production": false,
+   "rank": 4,
+   "score": 0.179363,
+   "direct": 18,
+   "dependents": 49,
+   "dependentsRank": 19,
+   "prodRank": null,
+   "prodDependents": null,
+   "prodReachRank": null,
+   "roots": [
+    "@babel/core",
+    "@babel/preset-env",
+    "jest"
+   ],
+   "directDependents": [
+    "@babel/core",
+    "@babel/helper-create-class-features-plugin",
+    "@babel/helper-member-expression-to-functions",
+    "@babel/helper-module-imports",
+    "@babel/helper-module-transforms",
+    "@babel/helper-remap-async-to-generator",
+    "@babel/helper-replace-supers",
+    "@babel/helper-skip-transparent-expression-wrappers",
+    "@babel/helper-wrap-function",
+    "@babel/plugin-bugfix-firefox-class-in-computed-class-key",
+    "@babel/plugin-bugfix-v8-static-class-fields-redefine-readonly",
+    "@babel/plugin-transform-async-generator-functions"
+   ],
+   "dependsOn": [
+    "@babel/code-frame",
+    "@babel/generator",
+    "@babel/helper-globals",
+    "@babel/parser",
+    "@babel/template",
+    "@babel/types",
+    "debug"
+   ],
+   "dependsOnCount": 7,
+   "isDirect": false
+  },
+  {
+   "name": "@babel/helper-string-parser",
+   "version": "7.29.20",
+   "production": false,
+   "rank": 5,
+   "score": 0.177762,
+   "direct": 1,
+   "dependents": 74,
+   "dependentsRank": 4,
+   "prodRank": null,
+   "prodDependents": null,
+   "prodReachRank": null,
+   "roots": [
+    "@babel/core",
+    "@babel/preset-env",
+    "jest"
+   ],
+   "directDependents": [
+    "@babel/types"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "es-errors",
+   "version": "1.3.0",
+   "production": true,
+   "rank": 6,
+   "score": 0.116488,
+   "direct": 10,
+   "dependents": 26,
+   "dependentsRank": 59,
+   "prodRank": 1,
+   "prodDependents": 16,
+   "prodReachRank": 1,
+   "roots": [
+    "@babel/preset-env",
+    "axios",
+    "express",
+    "supertest",
+    "webpack-cli"
+   ],
+   "directDependents": [
+    "call-bind-apply-helpers",
+    "dunder-proto",
+    "es-object-atoms",
+    "es-set-tostringtag",
+    "get-intrinsic",
+    "resolve",
+    "side-channel",
+    "side-channel-list",
+    "side-channel-map",
+    "side-channel-weakmap"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "undici-types",
+   "version": "8.9.0",
+   "production": false,
+   "rank": 7,
+   "score": 0.105964,
+   "direct": 1,
+   "dependents": 38,
+   "dependentsRank": 26,
+   "prodRank": null,
+   "prodDependents": null,
+   "prodReachRank": null,
+   "roots": [
+    "jest",
+    "webpack"
+   ],
+   "directDependents": [
+    "@types/node"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "@types/node",
+   "version": "26.6.12",
+   "production": false,
+   "rank": 8,
+   "score": 0.102406,
+   "direct": 17,
+   "dependents": 37,
+   "dependentsRank": 28,
+   "prodRank": null,
+   "prodDependents": null,
+   "prodReachRank": null,
+   "roots": [
+    "jest",
+    "webpack"
+   ],
+   "directDependents": [
+    "@jest/console",
+    "@jest/core",
+    "@jest/environment",
+    "@jest/fake-timers",
+    "@jest/pattern",
+    "@jest/reporters",
+    "@jest/types",
+    "jest-circus",
+    "jest-environment-node",
+    "jest-haste-map",
+    "jest-mock",
+    "jest-runner"
+   ],
+   "dependsOn": [
+    "undici-types"
+   ],
+   "dependsOnCount": 1,
+   "isDirect": false
+  },
+  {
+   "name": "@jest/types",
+   "version": "30.2.0",
+   "production": false,
+   "rank": 9,
+   "score": 0.101455,
+   "direct": 24,
+   "dependents": 32,
+   "dependentsRank": 39,
+   "prodRank": null,
+   "prodDependents": null,
+   "prodReachRank": null,
+   "roots": [
+    "jest"
+   ],
+   "directDependents": [
+    "@jest/console",
+    "@jest/core",
+    "@jest/environment",
+    "@jest/fake-timers",
+    "@jest/globals",
+    "@jest/reporters",
+    "@jest/snapshot-utils",
+    "@jest/test-result",
+    "@jest/transform",
+    "jest",
+    "jest-circus",
+    "jest-cli"
+   ],
+   "dependsOn": [
+    "@jest/pattern",
+    "@jest/schemas",
+    "@types/istanbul-lib-coverage",
+    "@types/istanbul-reports",
+    "@types/node",
+    "@types/yargs",
+    "chalk"
+   ],
+   "dependsOnCount": 7,
+   "isDirect": false
+  },
+  {
+   "name": "has-flag",
+   "version": "4.0.0",
+   "production": false,
+   "rank": 10,
+   "score": 0.098772,
+   "direct": 2,
+   "dependents": 44,
+   "dependentsRank": 22,
+   "prodRank": null,
+   "prodDependents": null,
+   "prodReachRank": null,
+   "roots": [
+    "eslint",
+    "jest",
+    "webpack"
+   ],
+   "directDependents": [
+    "supports-color",
+    "supports-color"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "ansi-regex",
+   "version": "5.0.1",
+   "production": false,
+   "rank": 11,
+   "score": 0.094489,
+   "direct": 2,
+   "dependents": 21,
+   "dependentsRank": 80,
+   "prodRank": null,
+   "prodDependents": null,
+   "prodReachRank": null,
+   "roots": [
+    "jest"
+   ],
+   "directDependents": [
+    "strip-ansi",
+    "strip-ansi-cjs"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "ms",
+   "version": "2.1.3",
+   "production": true,
+   "rank": 12,
+   "score": 0.094196,
+   "direct": 4,
+   "dependents": 73,
+   "dependentsRank": 5,
+   "prodRank": 6,
+   "prodDependents": 12,
+   "prodReachRank": 5,
+   "roots": [
+    "@babel/core",
+    "@babel/preset-env",
+    "eslint",
+    "express",
+    "ioredis",
+    "jest",
+    "jsonwebtoken",
+    "nodemon",
+    "supertest",
+    "winston"
+   ],
+   "directDependents": [
+    "debug",
+    "jsonwebtoken",
+    "logform",
+    "send"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "@babel/parser",
+   "version": "7.29.21",
+   "production": false,
+   "rank": 13,
+   "score": 0.091551,
+   "direct": 7,
+   "dependents": 58,
+   "dependentsRank": 14,
+   "prodRank": null,
+   "prodDependents": null,
+   "prodReachRank": null,
+   "roots": [
+    "@babel/core",
+    "@babel/preset-env",
+    "jest"
+   ],
+   "directDependents": [
+    "@babel/core",
+    "@babel/generator",
+    "@babel/template",
+    "@babel/traverse",
+    "@types/babel__core",
+    "@types/babel__template",
+    "istanbul-lib-instrument"
+   ],
+   "dependsOn": [
+    "@babel/types"
+   ],
+   "dependsOnCount": 1,
+   "isDirect": false
+  },
+  {
+   "name": "@types/json-schema",
+   "version": "7.0.15",
+   "production": false,
+   "rank": 14,
+   "score": 0.089755,
+   "direct": 5,
+   "dependents": 10,
+   "dependentsRank": 208,
+   "prodRank": null,
+   "prodDependents": null,
+   "prodReachRank": null,
+   "roots": [
+    "eslint",
+    "webpack"
+   ],
+   "directDependents": [
+    "@eslint/core",
+    "@eslint/core",
+    "@types/eslint",
+    "schema-utils",
+    "webpack"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "function-bind",
+   "version": "1.1.2",
+   "production": true,
+   "rank": 15,
+   "score": 0.089233,
+   "direct": 3,
+   "dependents": 26,
+   "dependentsRank": 59,
+   "prodRank": 4,
+   "prodDependents": 15,
+   "prodReachRank": 2,
+   "roots": [
+    "@babel/preset-env",
+    "axios",
+    "express",
+    "supertest",
+    "webpack-cli"
+   ],
+   "directDependents": [
+    "call-bind-apply-helpers",
+    "get-intrinsic",
+    "hasown"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "chalk",
+   "version": "4.1.2",
+   "production": false,
+   "rank": 16,
+   "score": 0.088893,
+   "direct": 22,
+   "dependents": 36,
+   "dependentsRank": 30,
+   "prodRank": null,
+   "prodDependents": null,
+   "prodReachRank": null,
+   "roots": [
+    "eslint",
+    "jest"
+   ],
+   "directDependents": [
+    "@jest/console",
+    "@jest/core",
+    "@jest/reporters",
+    "@jest/snapshot-utils",
+    "@jest/transform",
+    "@jest/types",
+    "babel-jest",
+    "eslint",
+    "jest-circus",
+    "jest-cli",
+    "jest-config",
+    "jest-diff"
+   ],
+   "dependsOn": [
+    "ansi-styles",
+    "supports-color"
+   ],
+   "dependsOnCount": 2,
+   "isDirect": false
+  },
+  {
+   "name": "@jridgewell/trace-mapping",
+   "version": "0.3.31",
+   "production": false,
+   "rank": 17,
+   "score": 0.087465,
+   "direct": 10,
+   "dependents": 60,
+   "dependentsRank": 13,
+   "prodRank": null,
+   "prodDependents": null,
+   "prodReachRank": null,
+   "roots": [
+    "@babel/core",
+    "@babel/preset-env",
+    "jest",
+    "webpack"
+   ],
+   "directDependents": [
+    "@babel/generator",
+    "@jest/reporters",
+    "@jest/source-map",
+    "@jest/transform",
+    "@jridgewell/gen-mapping",
+    "@jridgewell/remapping",
+    "@jridgewell/source-map",
+    "istanbul-lib-source-maps",
+    "terser-webpack-plugin",
+    "v8-to-istanbul"
+   ],
+   "dependsOn": [
+    "@jridgewell/resolve-uri",
+    "@jridgewell/sourcemap-codec"
+   ],
+   "dependsOnCount": 2,
+   "isDirect": false
+  },
+  {
+   "name": "graceful-fs",
+   "version": "4.2.12",
+   "production": false,
+   "rank": 18,
+   "score": 0.086619,
+   "direct": 18,
+   "dependents": 35,
+   "dependentsRank": 32,
+   "prodRank": null,
+   "prodDependents": null,
+   "prodReachRank": null,
+   "roots": [
+    "jest",
+    "webpack"
+   ],
+   "directDependents": [
+    "@jest/core",
+    "@jest/reporters",
+    "@jest/snapshot-utils",
+    "@jest/source-map",
+    "@jest/test-sequencer",
+    "@jest/transform",
+    "babel-jest",
+    "enhanced-resolve",
+    "jest-config",
+    "jest-haste-map",
+    "jest-message-util",
+    "jest-resolve"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "color-name",
+   "version": "1.1.4",
+   "production": false,
+   "rank": 19,
+   "score": 0.085773,
+   "direct": 1,
+   "dependents": 46,
+   "dependentsRank": 20,
+   "prodRank": null,
+   "prodDependents": null,
+   "prodReachRank": null,
+   "roots": [
+    "eslint",
+    "jest"
+   ],
+   "directDependents": [
+    "color-convert"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "@babel/helper-create-regexp-features-plugin",
+   "version": "7.29.20",
+   "production": false,
+   "rank": 20,
+   "score": 0.084023,
+   "direct": 8,
+   "dependents": 9,
+   "dependentsRank": 223,
+   "prodRank": null,
+   "prodDependents": null,
+   "prodReachRank": null,
+   "roots": [
+    "@babel/preset-env"
+   ],
+   "directDependents": [
+    "@babel/plugin-syntax-unicode-sets-regex",
+    "@babel/plugin-transform-dotall-regex",
+    "@babel/plugin-transform-duplicate-named-capturing-groups-regex",
+    "@babel/plugin-transform-named-capturing-groups-regex",
+    "@babel/plugin-transform-regexp-modifiers",
+    "@babel/plugin-transform-unicode-property-regex",
+    "@babel/plugin-transform-unicode-regex",
+    "@babel/plugin-transform-unicode-sets-regex"
+   ],
+   "dependsOn": [
+    "@babel/helper-annotate-as-pure",
+    "regexpu-core",
+    "semver"
+   ],
+   "dependsOnCount": 3,
+   "isDirect": false
+  },
+  {
+   "name": "@types/istanbul-lib-coverage",
+   "version": "2.0.6",
+   "production": false,
+   "rank": 21,
+   "score": 0.082076,
+   "direct": 4,
+   "dependents": 36,
+   "dependentsRank": 30,
+   "prodRank": null,
+   "prodDependents": null,
+   "prodReachRank": null,
+   "roots": [
+    "jest"
+   ],
+   "directDependents": [
+    "@jest/test-result",
+    "@jest/types",
+    "@types/istanbul-lib-report",
+    "v8-to-istanbul"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "safe-buffer",
+   "version": "5.2.1",
+   "production": true,
+   "rank": 22,
+   "score": 0.080593,
+   "direct": 4,
+   "dependents": 8,
+   "dependentsRank": 259,
+   "prodRank": 2,
+   "prodDependents": 8,
+   "prodReachRank": 15,
+   "roots": [
+    "jsonwebtoken",
+    "winston"
+   ],
+   "directDependents": [
+    "ecdsa-sig-formatter",
+    "jwa",
+    "jws",
+    "string_decoder"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "debug",
+   "version": "4.4.3",
+   "production": true,
+   "rank": 23,
+   "score": 0.080159,
+   "direct": 15,
+   "dependents": 68,
+   "dependentsRank": 7,
+   "prodRank": 41,
+   "prodDependents": 7,
+   "prodReachRank": 16,
+   "roots": [
+    "@babel/core",
+    "@babel/preset-env",
+    "eslint",
+    "express",
+    "ioredis",
+    "jest",
+    "nodemon",
+    "supertest"
+   ],
+   "directDependents": [
+    "@babel/core",
+    "@babel/helper-define-polyfill-provider",
+    "@babel/traverse",
+    "@eslint/config-array",
+    "@eslint/eslintrc",
+    "body-parser",
+    "eslint",
+    "express",
+    "finalhandler",
+    "ioredis",
+    "istanbul-lib-source-maps",
+    "nodemon"
+   ],
+   "dependsOn": [
+    "ms"
+   ],
+   "dependsOnCount": 1,
+   "isDirect": false
+  },
+  {
+   "name": "color-convert",
+   "version": "2.0.1",
+   "production": false,
+   "rank": 24,
+   "score": 0.078652,
+   "direct": 1,
+   "dependents": 45,
+   "dependentsRank": 21,
+   "prodRank": null,
+   "prodDependents": null,
+   "prodReachRank": null,
+   "roots": [
+    "eslint",
+    "jest"
+   ],
+   "directDependents": [
+    "ansi-styles"
+   ],
+   "dependsOn": [
+    "color-name"
+   ],
+   "dependsOnCount": 1,
+   "isDirect": false
+  },
+  {
+   "name": "yocto-queue",
+   "version": "0.1.0",
+   "production": false,
+   "rank": 25,
+   "score": 0.075666,
+   "direct": 1,
+   "dependents": 13,
+   "dependentsRank": 167,
+   "prodRank": null,
+   "prodDependents": null,
+   "prodReachRank": null,
+   "roots": [
+    "babel-loader",
+    "eslint",
+    "jest"
+   ],
+   "directDependents": [
+    "p-limit"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "@jridgewell/sourcemap-codec",
+   "version": "1.6.0",
+   "production": false,
+   "rank": 26,
+   "score": 0.075292,
+   "direct": 2,
+   "dependents": 61,
+   "dependentsRank": 11,
+   "prodRank": null,
+   "prodDependents": null,
+   "prodReachRank": null,
+   "roots": [
+    "@babel/core",
+    "@babel/preset-env",
+    "jest",
+    "webpack"
+   ],
+   "directDependents": [
+    "@jridgewell/gen-mapping",
+    "@jridgewell/trace-mapping"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "jest-util",
+   "version": "30.2.0",
+   "production": false,
+   "rank": 27,
+   "score": 0.074536,
+   "direct": 20,
+   "dependents": 28,
+   "dependentsRank": 52,
+   "prodRank": null,
+   "prodDependents": null,
+   "prodReachRank": null,
+   "roots": [
+    "jest"
+   ],
+   "directDependents": [
+    "@jest/console",
+    "@jest/core",
+    "@jest/fake-timers",
+    "@jest/reporters",
+    "@jest/transform",
+    "expect",
+    "jest-changed-files",
+    "jest-circus",
+    "jest-cli",
+    "jest-config",
+    "jest-each",
+    "jest-environment-node"
+   ],
+   "dependsOn": [
+    "@jest/types",
+    "@types/node",
+    "chalk",
+    "ci-info",
+    "graceful-fs",
+    "picomatch"
+   ],
+   "dependsOnCount": 6,
+   "isDirect": false
+  },
+  {
+   "name": "estraverse",
+   "version": "5.3.0",
+   "production": false,
+   "rank": 28,
+   "score": 0.073796,
+   "direct": 3,
+   "dependents": 6,
+   "dependentsRank": 290,
+   "prodRank": null,
+   "prodDependents": null,
+   "prodReachRank": null,
+   "roots": [
+    "eslint",
+    "webpack"
+   ],
+   "directDependents": [
+    "eslint-scope",
+    "esquery",
+    "esrecurse"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "@jest/get-type",
+   "version": "30.1.0",
+   "production": false,
+   "rank": 29,
+   "score": 0.073381,
+   "direct": 9,
+   "dependents": 20,
+   "dependentsRank": 86,
+   "prodRank": null,
+   "prodDependents": null,
+   "prodReachRank": null,
+   "roots": [
+    "jest"
+   ],
+   "directDependents": [
+    "@jest/expect-utils",
+    "expect",
+    "jest-config",
+    "jest-diff",
+    "jest-each",
+    "jest-leak-detector",
+    "jest-matcher-utils",
+    "jest-snapshot",
+    "jest-validate"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "p-try",
+   "version": "2.2.0",
+   "production": false,
+   "rank": 30,
+   "score": 0.072896,
+   "direct": 1,
+   "dependents": 23,
+   "dependentsRank": 71,
+   "prodRank": null,
+   "prodDependents": null,
+   "prodReachRank": null,
+   "roots": [
+    "jest",
+    "webpack-cli"
+   ],
+   "directDependents": [
+    "p-limit"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "balanced-match",
+   "version": "1.0.2",
+   "production": false,
+   "rank": 31,
+   "score": 0.072746,
+   "direct": 2,
+   "dependents": 26,
+   "dependentsRank": 59,
+   "prodRank": null,
+   "prodDependents": null,
+   "prodReachRank": null,
+   "roots": [
+    "eslint",
+    "jest",
+    "nodemon"
+   ],
+   "directDependents": [
+    "brace-expansion",
+    "brace-expansion"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "color-name",
+   "version": "2.1.1",
+   "production": true,
+   "rank": 32,
+   "score": 0.072332,
+   "direct": 2,
+   "dependents": 6,
+   "dependentsRank": 290,
+   "prodRank": 3,
+   "prodDependents": 6,
+   "prodReachRank": 21,
+   "roots": [
+    "winston"
+   ],
+   "directDependents": [
+    "color-convert",
+    "color-string"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "ansi-styles",
+   "version": "4.3.0",
+   "production": false,
+   "rank": 33,
+   "score": 0.070274,
+   "direct": 3,
+   "dependents": 44,
+   "dependentsRank": 22,
+   "prodRank": null,
+   "prodDependents": null,
+   "prodReachRank": null,
+   "roots": [
+    "eslint",
+    "jest"
+   ],
+   "directDependents": [
+    "chalk",
+    "wrap-ansi",
+    "wrap-ansi-cjs"
+   ],
+   "dependsOn": [
+    "color-convert"
+   ],
+   "dependsOnCount": 1,
+   "isDirect": false
+  },
+  {
+   "name": "is-number",
+   "version": "7.0.0",
+   "production": false,
+   "rank": 34,
+   "score": 0.068842,
+   "direct": 1,
+   "dependents": 31,
+   "dependentsRank": 40,
+   "prodRank": null,
+   "prodDependents": null,
+   "prodReachRank": null,
+   "roots": [
+    "jest",
+    "nodemon"
+   ],
+   "directDependents": [
+    "to-regex-range"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "@babel/code-frame",
+   "version": "7.29.20",
+   "production": false,
+   "rank": 35,
+   "score": 0.068793,
+   "direct": 5,
+   "dependents": 63,
+   "dependentsRank": 9,
+   "prodRank": null,
+   "prodDependents": null,
+   "prodReachRank": null,
+   "roots": [
+    "@babel/core",
+    "@babel/preset-env",
+    "jest"
+   ],
+   "directDependents": [
+    "@babel/core",
+    "@babel/template",
+    "@babel/traverse",
+    "jest-message-util",
+    "parse-json"
+   ],
+   "dependsOn": [
+    "@babel/helper-validator-identifier",
+    "js-tokens",
+    "picocolors"
+   ],
+   "dependsOnCount": 3,
+   "isDirect": false
+  },
+  {
+   "name": "semver",
+   "version": "7.8.6",
+   "production": true,
+   "rank": 36,
+   "score": 0.068647,
+   "direct": 7,
+   "dependents": 24,
+   "dependentsRank": 68,
+   "prodRank": 115,
+   "prodDependents": 3,
+   "prodReachRank": 40,
+   "roots": [
+    "jest",
+    "jsonwebtoken",
+    "next",
+    "nodemon"
+   ],
+   "directDependents": [
+    "istanbul-lib-instrument",
+    "jest-snapshot",
+    "jsonwebtoken",
+    "make-dir",
+    "nodemon",
+    "sharp",
+    "simple-update-notifier"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "@babel/helper-skip-transparent-expression-wrappers",
+   "version": "7.29.17",
+   "production": false,
+   "rank": 37,
+   "score": 0.066888,
+   "direct": 6,
+   "dependents": 14,
+   "dependentsRank": 143,
+   "prodRank": null,
+   "prodDependents": null,
+   "prodReachRank": null,
+   "roots": [
+    "@babel/preset-env"
+   ],
+   "directDependents": [
+    "@babel/helper-create-class-features-plugin",
+    "@babel/helper-member-expression-to-functions",
+    "@babel/plugin-bugfix-v8-spread-parameters-in-optional-chaining",
+    "@babel/plugin-transform-for-of",
+    "@babel/plugin-transform-optional-chaining",
+    "@babel/plugin-transform-spread"
+   ],
+   "dependsOn": [
+    "@babel/traverse",
+    "@babel/types"
+   ],
+   "dependsOnCount": 2,
+   "isDirect": false
+  },
+  {
+   "name": "@babel/template",
+   "version": "7.29.17",
+   "production": false,
+   "rank": 38,
+   "score": 0.066789,
+   "direct": 5,
+   "dependents": 52,
+   "dependentsRank": 16,
+   "prodRank": null,
+   "prodDependents": null,
+   "prodReachRank": null,
+   "roots": [
+    "@babel/core",
+    "@babel/preset-env",
+    "jest"
+   ],
+   "directDependents": [
+    "@babel/core",
+    "@babel/helper-wrap-function",
+    "@babel/helpers",
+    "@babel/plugin-transform-computed-properties",
+    "@babel/traverse"
+   ],
+   "dependsOn": [
+    "@babel/code-frame",
+    "@babel/parser",
+    "@babel/types"
+   ],
+   "dependsOnCount": 3,
+   "isDirect": false
+  },
+  {
+   "name": "p-limit",
+   "version": "3.1.0",
+   "production": false,
+   "rank": 39,
+   "score": 0.066761,
+   "direct": 4,
+   "dependents": 12,
+   "dependentsRank": 179,
+   "prodRank": null,
+   "prodDependents": null,
+   "prodReachRank": null,
+   "roots": [
+    "babel-loader",
+    "eslint",
+    "jest"
+   ],
+   "directDependents": [
+    "jest-changed-files",
+    "jest-circus",
+    "jest-runner",
+    "p-locate"
+   ],
+   "dependsOn": [
+    "yocto-queue"
+   ],
+   "dependsOnCount": 1,
+   "isDirect": false
+  },
+  {
+   "name": "is-extglob",
+   "version": "2.1.1",
+   "production": false,
+   "rank": 40,
+   "score": 0.06651,
+   "direct": 1,
+   "dependents": 6,
+   "dependentsRank": 290,
+   "prodRank": null,
+   "prodDependents": null,
+   "prodReachRank": null,
+   "roots": [
+    "eslint",
+    "nodemon"
+   ],
+   "directDependents": [
+    "is-glob"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "tslib",
+   "version": "2.9.1",
+   "production": true,
+   "rank": 41,
+   "score": 0.066115,
+   "direct": 2,
+   "dependents": 5,
+   "dependentsRank": 316,
+   "prodRank": 5,
+   "prodDependents": 5,
+   "prodReachRank": 27,
+   "roots": [
+    "next"
+   ],
+   "directDependents": [
+    "@emnapi/runtime",
+    "@swc/helpers"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "strip-ansi",
+   "version": "6.0.1",
+   "production": false,
+   "rank": 42,
+   "score": 0.065987,
+   "direct": 6,
+   "dependents": 19,
+   "dependentsRank": 91,
+   "prodRank": null,
+   "prodDependents": null,
+   "prodReachRank": null,
+   "roots": [
+    "jest"
+   ],
+   "directDependents": [
+    "cliui",
+    "string-length",
+    "string-width",
+    "string-width-cjs",
+    "wrap-ansi",
+    "wrap-ansi-cjs"
+   ],
+   "dependsOn": [
+    "ansi-regex"
+   ],
+   "dependsOnCount": 1,
+   "isDirect": false
+  },
+  {
+   "name": "@babel/helper-annotate-as-pure",
+   "version": "7.29.17",
+   "production": false,
+   "rank": 43,
+   "score": 0.065219,
+   "direct": 5,
+   "dependents": 19,
+   "dependentsRank": 91,
+   "prodRank": null,
+   "prodDependents": null,
+   "prodReachRank": null,
+   "roots": [
+    "@babel/preset-env"
+   ],
+   "directDependents": [
+    "@babel/helper-create-class-features-plugin",
+    "@babel/helper-create-regexp-features-plugin",
+    "@babel/helper-remap-async-to-generator",
+    "@babel/plugin-transform-classes",
+    "@babel/plugin-transform-private-property-in-object"
+   ],
+   "dependsOn": [
+    "@babel/types"
+   ],
+   "dependsOnCount": 1,
+   "isDirect": false
+  },
+  {
+   "name": "supports-color",
+   "version": "7.2.0",
+   "production": false,
+   "rank": 44,
+   "score": 0.06463,
+   "direct": 2,
+   "dependents": 39,
+   "dependentsRank": 25,
+   "prodRank": null,
+   "prodDependents": null,
+   "prodReachRank": null,
+   "roots": [
+    "eslint",
+    "jest"
+   ],
+   "directDependents": [
+    "chalk",
+    "istanbul-lib-report"
+   ],
+   "dependsOn": [
+    "has-flag"
+   ],
+   "dependsOnCount": 1,
+   "isDirect": false
+  },
+  {
+   "name": "prelude-ls",
+   "version": "1.2.1",
+   "production": false,
+   "rank": 45,
+   "score": 0.063596,
+   "direct": 3,
+   "dependents": 5,
+   "dependentsRank": 316,
+   "prodRank": null,
+   "prodDependents": null,
+   "prodReachRank": null,
+   "roots": [
+    "eslint"
+   ],
+   "directDependents": [
+    "levn",
+    "optionator",
+    "type-check"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "p-limit",
+   "version": "2.3.0",
+   "production": false,
+   "rank": 46,
+   "score": 0.063503,
+   "direct": 1,
+   "dependents": 22,
+   "dependentsRank": 75,
+   "prodRank": null,
+   "prodDependents": null,
+   "prodReachRank": null,
+   "roots": [
+    "jest",
+    "webpack-cli"
+   ],
+   "directDependents": [
+    "p-locate"
+   ],
+   "dependsOn": [
+    "p-try"
+   ],
+   "dependsOnCount": 1,
+   "isDirect": false
+  },
+  {
+   "name": "semver",
+   "version": "6.3.2",
+   "production": false,
+   "rank": 47,
+   "score": 0.062677,
+   "direct": 6,
+   "dependents": 40,
+   "dependentsRank": 24,
+   "prodRank": null,
+   "prodDependents": null,
+   "prodReachRank": null,
+   "roots": [
+    "@babel/core",
+    "@babel/preset-env",
+    "jest"
+   ],
+   "directDependents": [
+    "@babel/core",
+    "@babel/helper-compilation-targets",
+    "@babel/helper-create-class-features-plugin",
+    "@babel/helper-create-regexp-features-plugin",
+    "@babel/preset-env",
+    "babel-plugin-polyfill-corejs2"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "@xtuc/long",
+   "version": "4.2.2",
+   "production": false,
+   "rank": 48,
+   "score": 0.062563,
+   "direct": 3,
+   "dependents": 10,
+   "dependentsRank": 208,
+   "prodRank": null,
+   "prodDependents": null,
+   "prodReachRank": null,
+   "roots": [
+    "webpack"
+   ],
+   "directDependents": [
+    "@webassemblyjs/helper-numbers",
+    "@webassemblyjs/leb128",
+    "@webassemblyjs/wast-printer"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "to-regex-range",
+   "version": "5.0.1",
+   "production": false,
+   "rank": 49,
+   "score": 0.058734,
+   "direct": 1,
+   "dependents": 30,
+   "dependentsRank": 42,
+   "prodRank": null,
+   "prodDependents": null,
+   "prodReachRank": null,
+   "roots": [
+    "jest",
+    "nodemon"
+   ],
+   "directDependents": [
+    "fill-range"
+   ],
+   "dependsOn": [
+    "is-number"
+   ],
+   "dependsOnCount": 1,
+   "isDirect": false
+  },
+  {
+   "name": "picomatch",
+   "version": "2.3.2",
+   "production": false,
+   "rank": 50,
+   "score": 0.058533,
+   "direct": 3,
+   "dependents": 30,
+   "dependentsRank": 42,
+   "prodRank": null,
+   "prodDependents": null,
+   "prodReachRank": null,
+   "roots": [
+    "jest",
+    "nodemon"
+   ],
+   "directDependents": [
+    "anymatch",
+    "micromatch",
+    "readdirp"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "@sinclair/typebox",
+   "version": "0.34.52",
+   "production": false,
+   "rank": 51,
+   "score": 0.058221,
+   "direct": 1,
+   "dependents": 38,
+   "dependentsRank": 26,
+   "prodRank": null,
+   "prodDependents": null,
+   "prodReachRank": null,
+   "roots": [
+    "jest"
+   ],
+   "directDependents": [
+    "@jest/schemas"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "hasown",
+   "version": "2.0.4",
+   "production": true,
+   "rank": 52,
+   "score": 0.056484,
+   "direct": 4,
+   "dependents": 22,
+   "dependentsRank": 75,
+   "prodRank": 38,
+   "prodDependents": 11,
+   "prodReachRank": 9,
+   "roots": [
+    "@babel/preset-env",
+    "axios",
+    "express",
+    "supertest",
+    "webpack-cli"
+   ],
+   "directDependents": [
+    "es-set-tostringtag",
+    "form-data",
+    "get-intrinsic",
+    "is-core-module"
+   ],
+   "dependsOn": [
+    "function-bind"
+   ],
+   "dependsOnCount": 1,
+   "isDirect": false
+  },
+  {
+   "name": "wrappy",
+   "version": "1.0.2",
+   "production": true,
+   "rank": 53,
+   "score": 0.056263,
+   "direct": 2,
+   "dependents": 20,
+   "dependentsRank": 86,
+   "prodRank": 34,
+   "prodDependents": 2,
+   "prodReachRank": 75,
+   "roots": [
+    "express",
+    "jest"
+   ],
+   "directDependents": [
+    "inflight",
+    "once"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "@jridgewell/resolve-uri",
+   "version": "3.1.3",
+   "production": false,
+   "rank": 54,
+   "score": 0.056091,
+   "direct": 1,
+   "dependents": 61,
+   "dependentsRank": 11,
+   "prodRank": null,
+   "prodDependents": null,
+   "prodReachRank": null,
+   "roots": [
+    "@babel/core",
+    "@babel/preset-env",
+    "jest",
+    "webpack"
+   ],
+   "directDependents": [
+    "@jridgewell/trace-mapping"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "is-glob",
+   "version": "4.0.3",
+   "production": false,
+   "rank": 55,
+   "score": 0.05599,
+   "direct": 4,
+   "dependents": 5,
+   "dependentsRank": 316,
+   "prodRank": null,
+   "prodDependents": null,
+   "prodReachRank": null,
+   "roots": [
+    "eslint",
+    "nodemon"
+   ],
+   "directDependents": [
+    "chokidar",
+    "eslint",
+    "glob-parent",
+    "glob-parent"
+   ],
+   "dependsOn": [
+    "is-extglob"
+   ],
+   "dependsOnCount": 1,
+   "isDirect": false
+  },
+  {
+   "name": "picocolors",
+   "version": "1.1.1",
+   "production": true,
+   "rank": 56,
+   "score": 0.055699,
+   "direct": 3,
+   "dependents": 75,
+   "dependentsRank": 3,
+   "prodRank": 74,
+   "prodDependents": 2,
+   "prodReachRank": 75,
+   "roots": [
+    "@babel/core",
+    "@babel/preset-env",
+    "jest",
+    "next",
+    "webpack"
+   ],
+   "directDependents": [
+    "@babel/code-frame",
+    "postcss",
+    "update-browserslist-db"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "@webassemblyjs/helper-wasm-bytecode",
+   "version": "1.13.2",
+   "production": false,
+   "rank": 57,
+   "score": 0.054759,
+   "direct": 5,
+   "dependents": 8,
+   "dependentsRank": 259,
+   "prodRank": null,
+   "prodDependents": null,
+   "prodReachRank": null,
+   "roots": [
+    "webpack"
+   ],
+   "directDependents": [
+    "@webassemblyjs/ast",
+    "@webassemblyjs/helper-wasm-section",
+    "@webassemblyjs/wasm-edit",
+    "@webassemblyjs/wasm-gen",
+    "@webassemblyjs/wasm-parser"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "path-exists",
+   "version": "4.0.0",
+   "production": false,
+   "rank": 58,
+   "score": 0.054527,
+   "direct": 2,
+   "dependents": 23,
+   "dependentsRank": 71,
+   "prodRank": null,
+   "prodDependents": null,
+   "prodReachRank": null,
+   "roots": [
+    "babel-loader",
+    "eslint",
+    "jest",
+    "webpack-cli"
+   ],
+   "directDependents": [
+    "find-up",
+    "find-up"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "fast-deep-equal",
+   "version": "3.1.5",
+   "production": false,
+   "rank": 59,
+   "score": 0.053685,
+   "direct": 4,
+   "dependents": 9,
+   "dependentsRank": 223,
+   "prodRank": null,
+   "prodDependents": null,
+   "prodReachRank": null,
+   "roots": [
+    "eslint",
+    "webpack"
+   ],
+   "directDependents": [
+    "ajv",
+    "ajv",
+    "ajv-keywords",
+    "eslint"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "pretty-format",
+   "version": "30.2.0",
+   "production": false,
+   "rank": 60,
+   "score": 0.052942,
+   "direct": 10,
+   "dependents": 27,
+   "dependentsRank": 57,
+   "prodRank": null,
+   "prodDependents": null,
+   "prodReachRank": null,
+   "roots": [
+    "jest"
+   ],
+   "directDependents": [
+    "@jest/core",
+    "jest-circus",
+    "jest-config",
+    "jest-diff",
+    "jest-each",
+    "jest-leak-detector",
+    "jest-matcher-utils",
+    "jest-message-util",
+    "jest-snapshot",
+    "jest-validate"
+   ],
+   "dependsOn": [
+    "@jest/schemas",
+    "ansi-styles",
+    "react-is"
+   ],
+   "dependsOnCount": 3,
+   "isDirect": false
+  },
+  {
+   "name": "p-locate",
+   "version": "4.1.0",
+   "production": false,
+   "rank": 61,
+   "score": 0.052452,
+   "direct": 1,
+   "dependents": 21,
+   "dependentsRank": 80,
+   "prodRank": null,
+   "prodDependents": null,
+   "prodReachRank": null,
+   "roots": [
+    "jest",
+    "webpack-cli"
+   ],
+   "directDependents": [
+    "locate-path"
+   ],
+   "dependsOn": [
+    "p-limit"
+   ],
+   "dependsOnCount": 1,
+   "isDirect": false
+  },
+  {
+   "name": "type-detect",
+   "version": "4.0.8",
+   "production": false,
+   "rank": 62,
+   "score": 0.051553,
+   "direct": 1,
+   "dependents": 13,
+   "dependentsRank": 167,
+   "prodRank": null,
+   "prodDependents": null,
+   "prodReachRank": null,
+   "roots": [
+    "jest"
+   ],
+   "directDependents": [
+    "@sinonjs/commons"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "brace-expansion",
+   "version": "1.1.22",
+   "production": false,
+   "rank": 63,
+   "score": 0.05154,
+   "direct": 1,
+   "dependents": 22,
+   "dependentsRank": 75,
+   "prodRank": null,
+   "prodDependents": null,
+   "prodReachRank": null,
+   "roots": [
+    "eslint",
+    "jest",
+    "nodemon"
+   ],
+   "directDependents": [
+    "minimatch"
+   ],
+   "dependsOn": [
+    "balanced-match",
+    "concat-map"
+   ],
+   "dependsOnCount": 2,
+   "isDirect": false
+  },
+  {
+   "name": "ansi-regex",
+   "version": "6.6.0",
+   "production": false,
+   "rank": 64,
+   "score": 0.051003,
+   "direct": 1,
+   "dependents": 14,
+   "dependentsRank": 143,
+   "prodRank": null,
+   "prodDependents": null,
+   "prodReachRank": null,
+   "roots": [
+    "jest"
+   ],
+   "directDependents": [
+    "strip-ansi"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "@noble/hashes",
+   "version": "1.8.2",
+   "production": false,
+   "rank": 65,
+   "score": 0.050508,
+   "direct": 1,
+   "dependents": 4,
+   "dependentsRank": 352,
+   "prodRank": null,
+   "prodDependents": null,
+   "prodReachRank": null,
+   "roots": [
+    "supertest"
+   ],
+   "directDependents": [
+    "@paralleldrive/cuid2"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "tmpl",
+   "version": "1.0.5",
+   "production": false,
+   "rank": 66,
+   "score": 0.050303,
+   "direct": 1,
+   "dependents": 19,
+   "dependentsRank": 91,
+   "prodRank": null,
+   "prodDependents": null,
+   "prodReachRank": null,
+   "roots": [
+    "jest"
+   ],
+   "directDependents": [
+    "makeerror"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "node-int64",
+   "version": "0.4.0",
+   "production": false,
+   "rank": 66,
+   "score": 0.050303,
+   "direct": 1,
+   "dependents": 19,
+   "dependentsRank": 91,
+   "prodRank": null,
+   "prodDependents": null,
+   "prodReachRank": null,
+   "roots": [
+    "jest"
+   ],
+   "directDependents": [
+    "bser"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "content-type",
+   "version": "2.1.0",
+   "production": true,
+   "rank": 68,
+   "score": 0.049943,
+   "direct": 3,
+   "dependents": 5,
+   "dependentsRank": 316,
+   "prodRank": 7,
+   "prodDependents": 5,
+   "prodReachRank": 27,
+   "roots": [
+    "express"
+   ],
+   "directDependents": [
+    "body-parser",
+    "negotiator",
+    "type-is"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "browserslist",
+   "version": "4.30.0",
+   "production": false,
+   "rank": 69,
+   "score": 0.049615,
+   "direct": 3,
+   "dependents": 28,
+   "dependentsRank": 52,
+   "prodRank": null,
+   "prodDependents": null,
+   "prodReachRank": null,
+   "roots": [
+    "@babel/core",
+    "@babel/preset-env",
+    "jest",
+    "webpack"
+   ],
+   "directDependents": [
+    "@babel/helper-compilation-targets",
+    "core-js-compat",
+    "webpack"
+   ],
+   "dependsOn": [
+    "baseline-browser-mapping",
+    "caniuse-lite",
+    "electron-to-chromium",
+    "node-releases",
+    "update-browserslist-db"
+   ],
+   "dependsOnCount": 5,
+   "isDirect": false
+  },
+  {
+   "name": "mime-db",
+   "version": "1.54.0",
+   "production": true,
+   "rank": 70,
+   "score": 0.049253,
+   "direct": 1,
+   "dependents": 7,
+   "dependentsRank": 275,
+   "prodRank": 8,
+   "prodDependents": 7,
+   "prodReachRank": 16,
+   "roots": [
+    "express"
+   ],
+   "directDependents": [
+    "mime-types"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "@babel/helper-module-transforms",
+   "version": "7.29.20",
+   "production": false,
+   "rank": 71,
+   "score": 0.048919,
+   "direct": 5,
+   "dependents": 22,
+   "dependentsRank": 75,
+   "prodRank": null,
+   "prodDependents": null,
+   "prodReachRank": null,
+   "roots": [
+    "@babel/core",
+    "@babel/preset-env",
+    "jest"
+   ],
+   "directDependents": [
+    "@babel/core",
+    "@babel/plugin-transform-modules-amd",
+    "@babel/plugin-transform-modules-commonjs",
+    "@babel/plugin-transform-modules-systemjs",
+    "@babel/plugin-transform-modules-umd"
+   ],
+   "dependsOn": [
+    "@babel/helper-module-imports",
+    "@babel/helper-validator-identifier",
+    "@babel/traverse"
+   ],
+   "dependsOnCount": 3,
+   "isDirect": false
+  },
+  {
+   "name": "@babel/helper-create-class-features-plugin",
+   "version": "7.29.20",
+   "production": false,
+   "rank": 72,
+   "score": 0.048758,
+   "direct": 4,
+   "dependents": 5,
+   "dependentsRank": 316,
+   "prodRank": null,
+   "prodDependents": null,
+   "prodReachRank": null,
+   "roots": [
+    "@babel/preset-env"
+   ],
+   "directDependents": [
+    "@babel/plugin-transform-class-properties",
+    "@babel/plugin-transform-class-static-block",
+    "@babel/plugin-transform-private-methods",
+    "@babel/plugin-transform-private-property-in-object"
+   ],
+   "dependsOn": [
+    "@babel/helper-annotate-as-pure",
+    "@babel/helper-member-expression-to-functions",
+    "@babel/helper-optimise-call-expression",
+    "@babel/helper-replace-supers",
+    "@babel/helper-skip-transparent-expression-wrappers",
+    "@babel/traverse",
+    "semver"
+   ],
+   "dependsOnCount": 7,
+   "isDirect": false
+  },
+  {
+   "name": "@babel/helper-define-polyfill-provider",
+   "version": "0.6.8",
+   "production": false,
+   "rank": 72,
+   "score": 0.048758,
+   "direct": 3,
+   "dependents": 4,
+   "dependentsRank": 352,
+   "prodRank": null,
+   "prodDependents": null,
+   "prodReachRank": null,
+   "roots": [
+    "@babel/preset-env"
+   ],
+   "directDependents": [
+    "babel-plugin-polyfill-corejs2",
+    "babel-plugin-polyfill-corejs3",
+    "babel-plugin-polyfill-regenerator"
+   ],
+   "dependsOn": [
+    "@babel/helper-compilation-targets",
+    "@babel/helper-plugin-utils",
+    "debug",
+    "lodash.debounce",
+    "resolve"
+   ],
+   "dependsOnCount": 5,
+   "isDirect": false
+  },
+  {
+   "name": "find-up",
+   "version": "4.1.0",
+   "production": false,
+   "rank": 74,
+   "score": 0.048312,
+   "direct": 2,
+   "dependents": 19,
+   "dependentsRank": 91,
+   "prodRank": null,
+   "prodDependents": null,
+   "prodReachRank": null,
+   "roots": [
+    "jest",
+    "webpack-cli"
+   ],
+   "directDependents": [
+    "@istanbuljs/load-nyc-config",
+    "pkg-dir"
+   ],
+   "dependsOn": [
+    "locate-path",
+    "path-exists"
+   ],
+   "dependsOnCount": 2,
+   "isDirect": false
+  },
+  {
+   "name": "resolve-from",
+   "version": "5.0.0",
+   "production": false,
+   "rank": 74,
+   "score": 0.048312,
+   "direct": 2,
+   "dependents": 19,
+   "dependentsRank": 91,
+   "prodRank": null,
+   "prodDependents": null,
+   "prodReachRank": null,
+   "roots": [
+    "jest",
+    "webpack-cli"
+   ],
+   "directDependents": [
+    "@istanbuljs/load-nyc-config",
+    "resolve-cwd"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "@webassemblyjs/ast",
+   "version": "1.14.1",
+   "production": false,
+   "rank": 76,
+   "score": 0.048272,
+   "direct": 7,
+   "dependents": 7,
+   "dependentsRank": 275,
+   "prodRank": null,
+   "prodDependents": null,
+   "prodReachRank": null,
+   "roots": [
+    "webpack"
+   ],
+   "directDependents": [
+    "@webassemblyjs/helper-wasm-section",
+    "@webassemblyjs/wasm-edit",
+    "@webassemblyjs/wasm-gen",
+    "@webassemblyjs/wasm-opt",
+    "@webassemblyjs/wasm-parser",
+    "@webassemblyjs/wast-printer",
+    "webpack"
+   ],
+   "dependsOn": [
+    "@webassemblyjs/helper-numbers",
+    "@webassemblyjs/helper-wasm-bytecode"
+   ],
+   "dependsOnCount": 2,
+   "isDirect": false
+  },
+  {
+   "name": "callsites",
+   "version": "3.1.0",
+   "production": false,
+   "rank": 77,
+   "score": 0.048089,
+   "direct": 2,
+   "dependents": 12,
+   "dependentsRank": 179,
+   "prodRank": null,
+   "prodDependents": null,
+   "prodReachRank": null,
+   "roots": [
+    "eslint",
+    "jest"
+   ],
+   "directDependents": [
+    "@jest/source-map",
+    "parent-module"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "kind-of",
+   "version": "6.0.3",
+   "production": false,
+   "rank": 78,
+   "score": 0.047909,
+   "direct": 2,
+   "dependents": 4,
+   "dependentsRank": 352,
+   "prodRank": null,
+   "prodDependents": null,
+   "prodReachRank": null,
+   "roots": [
+    "webpack-cli"
+   ],
+   "directDependents": [
+    "clone-deep",
+    "shallow-clone"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "p-locate",
+   "version": "5.0.0",
+   "production": false,
+   "rank": 79,
+   "score": 0.047814,
+   "direct": 1,
+   "dependents": 4,
+   "dependentsRank": 352,
+   "prodRank": null,
+   "prodDependents": null,
+   "prodReachRank": null,
+   "roots": [
+    "babel-loader",
+    "eslint"
+   ],
+   "directDependents": [
+    "locate-path"
+   ],
+   "dependsOn": [
+    "p-limit"
+   ],
+   "dependsOnCount": 1,
+   "isDirect": false
+  },
+  {
+   "name": "json-buffer",
+   "version": "3.0.1",
+   "production": false,
+   "rank": 80,
+   "score": 0.047788,
+   "direct": 1,
+   "dependents": 4,
+   "dependentsRank": 352,
+   "prodRank": null,
+   "prodDependents": null,
+   "prodReachRank": null,
+   "roots": [
+    "eslint"
+   ],
+   "directDependents": [
+    "keyv"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "jsesc",
+   "version": "3.1.0",
+   "production": false,
+   "rank": 81,
+   "score": 0.047595,
+   "direct": 2,
+   "dependents": 62,
+   "dependentsRank": 10,
+   "prodRank": null,
+   "prodDependents": null,
+   "prodReachRank": null,
+   "roots": [
+    "@babel/core",
+    "@babel/preset-env",
+    "jest"
+   ],
+   "directDependents": [
+    "@babel/generator",
+    "regjsparser"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "jest-regex-util",
+   "version": "30.0.1",
+   "production": false,
+   "rank": 82,
+   "score": 0.047285,
+   "direct": 7,
+   "dependents": 34,
+   "dependentsRank": 33,
+   "prodRank": null,
+   "prodDependents": null,
+   "prodReachRank": null,
+   "roots": [
+    "jest"
+   ],
+   "directDependents": [
+    "@jest/core",
+    "@jest/pattern",
+    "@jest/transform",
+    "jest-config",
+    "jest-haste-map",
+    "jest-resolve-dependencies",
+    "jest-runtime"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "fill-range",
+   "version": "7.1.1",
+   "production": false,
+   "rank": 83,
+   "score": 0.046841,
+   "direct": 1,
+   "dependents": 29,
+   "dependentsRank": 46,
+   "prodRank": null,
+   "prodDependents": null,
+   "prodReachRank": null,
+   "roots": [
+    "jest",
+    "nodemon"
+   ],
+   "directDependents": [
+    "braces"
+   ],
+   "dependsOn": [
+    "to-regex-range"
+   ],
+   "dependsOnCount": 1,
+   "isDirect": false
+  },
+  {
+   "name": "@jest/schemas",
+   "version": "30.0.5",
+   "production": false,
+   "rank": 84,
+   "score": 0.046238,
+   "direct": 2,
+   "dependents": 37,
+   "dependentsRank": 28,
+   "prodRank": null,
+   "prodDependents": null,
+   "prodReachRank": null,
+   "roots": [
+    "jest"
+   ],
+   "directDependents": [
+    "@jest/types",
+    "pretty-format"
+   ],
+   "dependsOn": [
+    "@sinclair/typebox"
+   ],
+   "dependsOnCount": 1,
+   "isDirect": false
+  },
+  {
+   "name": "regenerate",
+   "version": "1.5.0",
+   "production": false,
+   "rank": 85,
+   "score": 0.046197,
+   "direct": 2,
+   "dependents": 12,
+   "dependentsRank": 179,
+   "prodRank": null,
+   "prodDependents": null,
+   "prodReachRank": null,
+   "roots": [
+    "@babel/preset-env"
+   ],
+   "directDependents": [
+    "regenerate-unicode-properties",
+    "regexpu-core"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "get-intrinsic",
+   "version": "1.3.0",
+   "production": true,
+   "rank": 86,
+   "score": 0.046183,
+   "direct": 4,
+   "dependents": 12,
+   "dependentsRank": 179,
+   "prodRank": 9,
+   "prodDependents": 10,
+   "prodReachRank": 13,
+   "roots": [
+    "axios",
+    "express",
+    "supertest"
+   ],
+   "directDependents": [
+    "call-bound",
+    "es-set-tostringtag",
+    "side-channel-map",
+    "side-channel-weakmap"
+   ],
+   "dependsOn": [
+    "call-bind-apply-helpers",
+    "es-define-property",
+    "es-errors",
+    "es-object-atoms",
+    "function-bind",
+    "get-proto",
+    "gopd",
+    "has-symbols",
+    "hasown",
+    "math-intrinsics"
+   ],
+   "dependsOnCount": 10,
+   "isDirect": false
+  },
+  {
+   "name": "path-key",
+   "version": "3.1.1",
+   "production": false,
+   "rank": 87,
+   "score": 0.046106,
+   "direct": 2,
+   "dependents": 16,
+   "dependentsRank": 123,
+   "prodRank": null,
+   "prodDependents": null,
+   "prodReachRank": null,
+   "roots": [
+    "eslint",
+    "jest",
+    "webpack-cli"
+   ],
+   "directDependents": [
+    "cross-spawn",
+    "npm-run-path"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "@types/yargs-parser",
+   "version": "21.0.3",
+   "production": false,
+   "rank": 88,
+   "score": 0.045471,
+   "direct": 1,
+   "dependents": 34,
+   "dependentsRank": 33,
+   "prodRank": null,
+   "prodDependents": null,
+   "prodReachRank": null,
+   "roots": [
+    "jest"
+   ],
+   "directDependents": [
+    "@types/yargs"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "@types/istanbul-lib-report",
+   "version": "3.0.3",
+   "production": false,
+   "rank": 88,
+   "score": 0.045471,
+   "direct": 1,
+   "dependents": 34,
+   "dependentsRank": 33,
+   "prodRank": null,
+   "prodDependents": null,
+   "prodReachRank": null,
+   "roots": [
+    "jest"
+   ],
+   "directDependents": [
+    "@types/istanbul-reports"
+   ],
+   "dependsOn": [
+    "@types/istanbul-lib-coverage"
+   ],
+   "dependsOnCount": 1,
+   "isDirect": false
+  },
+  {
+   "name": "@jridgewell/gen-mapping",
+   "version": "0.3.13",
+   "production": false,
+   "rank": 90,
+   "score": 0.045179,
+   "direct": 3,
+   "dependents": 56,
+   "dependentsRank": 15,
+   "prodRank": null,
+   "prodDependents": null,
+   "prodReachRank": null,
+   "roots": [
+    "@babel/core",
+    "@babel/preset-env",
+    "jest",
+    "webpack"
+   ],
+   "directDependents": [
+    "@babel/generator",
+    "@jridgewell/remapping",
+    "@jridgewell/source-map"
+   ],
+   "dependsOn": [
+    "@jridgewell/sourcemap-codec",
+    "@jridgewell/trace-mapping"
+   ],
+   "dependsOnCount": 2,
+   "isDirect": false
+  },
+  {
+   "name": "object-inspect",
+   "version": "1.14.0",
+   "production": true,
+   "rank": 95,
+   "score": 0.043992,
+   "direct": 4,
+   "dependents": 9,
+   "dependentsRank": 223,
+   "prodRank": 10,
+   "prodDependents": 7,
+   "prodReachRank": 16,
+   "roots": [
+    "express",
+    "supertest"
+   ],
+   "directDependents": [
+    "side-channel",
+    "side-channel-list",
+    "side-channel-map",
+    "side-channel-weakmap"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "@babel/generator",
+   "version": "7.29.21",
+   "production": false,
+   "rank": 96,
+   "score": 0.043829,
+   "direct": 3,
+   "dependents": 50,
+   "dependentsRank": 17,
+   "prodRank": null,
+   "prodDependents": null,
+   "prodReachRank": null,
+   "roots": [
+    "@babel/core",
+    "@babel/preset-env",
+    "jest"
+   ],
+   "directDependents": [
+    "@babel/core",
+    "@babel/traverse",
+    "jest-snapshot"
+   ],
+   "dependsOn": [
+    "@babel/parser",
+    "@babel/types",
+    "@jridgewell/gen-mapping",
+    "@jridgewell/trace-mapping",
+    "jsesc"
+   ],
+   "dependsOnCount": 5,
+   "isDirect": false
+  },
+  {
+   "name": "@babel/helper-globals",
+   "version": "7.29.17",
+   "production": false,
+   "rank": 98,
+   "score": 0.043411,
+   "direct": 2,
+   "dependents": 50,
+   "dependentsRank": 17,
+   "prodRank": null,
+   "prodDependents": null,
+   "prodReachRank": null,
+   "roots": [
+    "@babel/core",
+    "@babel/preset-env",
+    "jest"
+   ],
+   "directDependents": [
+    "@babel/plugin-transform-classes",
+    "@babel/traverse"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "call-bind-apply-helpers",
+   "version": "1.0.2",
+   "production": true,
+   "rank": 99,
+   "score": 0.043241,
+   "direct": 3,
+   "dependents": 15,
+   "dependentsRank": 133,
+   "prodRank": 11,
+   "prodDependents": 13,
+   "prodReachRank": 3,
+   "roots": [
+    "axios",
+    "express",
+    "supertest"
+   ],
+   "directDependents": [
+    "call-bound",
+    "dunder-proto",
+    "get-intrinsic"
+   ],
+   "dependsOn": [
+    "es-errors",
+    "function-bind"
+   ],
+   "dependsOnCount": 2,
+   "isDirect": false
+  },
+  {
+   "name": "has-symbols",
+   "version": "1.1.0",
+   "production": true,
+   "rank": 101,
+   "score": 0.043166,
+   "direct": 2,
+   "dependents": 14,
+   "dependentsRank": 143,
+   "prodRank": 12,
+   "prodDependents": 12,
+   "prodReachRank": 5,
+   "roots": [
+    "axios",
+    "express",
+    "supertest"
+   ],
+   "directDependents": [
+    "get-intrinsic",
+    "has-tostringtag"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "ee-first",
+   "version": "1.1.1",
+   "production": true,
+   "rank": 107,
+   "score": 0.040976,
+   "direct": 1,
+   "dependents": 6,
+   "dependentsRank": 290,
+   "prodRank": 13,
+   "prodDependents": 6,
+   "prodReachRank": 21,
+   "roots": [
+    "express"
+   ],
+   "directDependents": [
+    "on-finished"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "yallist",
+   "version": "3.1.1",
+   "production": false,
+   "rank": 109,
+   "score": 0.04083,
+   "direct": 1,
+   "dependents": 27,
+   "dependentsRank": 57,
+   "prodRank": null,
+   "prodDependents": null,
+   "prodReachRank": null,
+   "roots": [
+    "@babel/core",
+    "@babel/preset-env",
+    "jest"
+   ],
+   "directDependents": [
+    "lru-cache"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "safer-buffer",
+   "version": "2.1.2",
+   "production": true,
+   "rank": 114,
+   "score": 0.040316,
+   "direct": 1,
+   "dependents": 4,
+   "dependentsRank": 352,
+   "prodRank": 14,
+   "prodDependents": 4,
+   "prodReachRank": 32,
+   "roots": [
+    "express"
+   ],
+   "directDependents": [
+    "iconv-lite"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "mime-db",
+   "version": "1.52.0",
+   "production": true,
+   "rank": 119,
+   "score": 0.039423,
+   "direct": 1,
+   "dependents": 6,
+   "dependentsRank": 290,
+   "prodRank": 15,
+   "prodDependents": 3,
+   "prodReachRank": 40,
+   "roots": [
+    "axios",
+    "supertest",
+    "webpack"
+   ],
+   "directDependents": [
+    "mime-types"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "delayed-stream",
+   "version": "1.0.0",
+   "production": true,
+   "rank": 120,
+   "score": 0.038876,
+   "direct": 1,
+   "dependents": 5,
+   "dependentsRank": 316,
+   "prodRank": 15,
+   "prodDependents": 3,
+   "prodReachRank": 40,
+   "roots": [
+    "axios",
+    "supertest"
+   ],
+   "directDependents": [
+    "combined-stream"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "js-tokens",
+   "version": "4.0.0",
+   "production": false,
+   "rank": 124,
+   "score": 0.03841,
+   "direct": 1,
+   "dependents": 64,
+   "dependentsRank": 8,
+   "prodRank": null,
+   "prodDependents": null,
+   "prodReachRank": null,
+   "roots": [
+    "@babel/core",
+    "@babel/preset-env",
+    "jest"
+   ],
+   "directDependents": [
+    "@babel/code-frame"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "redis-errors",
+   "version": "1.2.0",
+   "production": true,
+   "rank": 127,
+   "score": 0.038305,
+   "direct": 2,
+   "dependents": 2,
+   "dependentsRank": 457,
+   "prodRank": 17,
+   "prodDependents": 2,
+   "prodReachRank": 75,
+   "roots": [
+    "ioredis"
+   ],
+   "directDependents": [
+    "ioredis",
+    "redis-parser"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "xtend",
+   "version": "4.0.2",
+   "production": true,
+   "rank": 129,
+   "score": 0.038121,
+   "direct": 1,
+   "dependents": 3,
+   "dependentsRank": 390,
+   "prodRank": 18,
+   "prodDependents": 3,
+   "prodReachRank": 40,
+   "roots": [
+    "pg"
+   ],
+   "directDependents": [
+    "postgres-interval"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "split2",
+   "version": "4.2.0",
+   "production": true,
+   "rank": 135,
+   "score": 0.037278,
+   "direct": 1,
+   "dependents": 2,
+   "dependentsRank": 457,
+   "prodRank": 19,
+   "prodDependents": 2,
+   "prodReachRank": 75,
+   "roots": [
+    "pg"
+   ],
+   "directDependents": [
+    "pgpass"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "fn.name",
+   "version": "1.1.0",
+   "production": true,
+   "rank": 150,
+   "score": 0.036242,
+   "direct": 1,
+   "dependents": 2,
+   "dependentsRank": 457,
+   "prodRank": 20,
+   "prodDependents": 2,
+   "prodReachRank": 75,
+   "roots": [
+    "winston"
+   ],
+   "directDependents": [
+    "one-time"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "@img/sharp-libvips-darwin-x64",
+   "version": "1.2.4",
+   "production": true,
+   "rank": 151,
+   "score": 0.036164,
+   "direct": 2,
+   "dependents": 3,
+   "dependentsRank": 390,
+   "prodRank": 21,
+   "prodDependents": 3,
+   "prodReachRank": 40,
+   "roots": [
+    "next"
+   ],
+   "directDependents": [
+    "@img/sharp-darwin-x64",
+    "sharp"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "@img/sharp-libvips-linuxmusl-x64",
+   "version": "1.2.4",
+   "production": true,
+   "rank": 151,
+   "score": 0.036164,
+   "direct": 2,
+   "dependents": 3,
+   "dependentsRank": 390,
+   "prodRank": 21,
+   "prodDependents": 3,
+   "prodReachRank": 40,
+   "roots": [
+    "next"
+   ],
+   "directDependents": [
+    "@img/sharp-linuxmusl-x64",
+    "sharp"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "@img/sharp-libvips-linux-x64",
+   "version": "1.2.4",
+   "production": true,
+   "rank": 151,
+   "score": 0.036164,
+   "direct": 2,
+   "dependents": 3,
+   "dependentsRank": 390,
+   "prodRank": 21,
+   "prodDependents": 3,
+   "prodReachRank": 40,
+   "roots": [
+    "next"
+   ],
+   "directDependents": [
+    "@img/sharp-linux-x64",
+    "sharp"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "@img/sharp-libvips-linux-s390x",
+   "version": "1.2.4",
+   "production": true,
+   "rank": 151,
+   "score": 0.036164,
+   "direct": 2,
+   "dependents": 3,
+   "dependentsRank": 390,
+   "prodRank": 21,
+   "prodDependents": 3,
+   "prodReachRank": 40,
+   "roots": [
+    "next"
+   ],
+   "directDependents": [
+    "@img/sharp-linux-s390x",
+    "sharp"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "@img/sharp-libvips-linux-riscv64",
+   "version": "1.2.4",
+   "production": true,
+   "rank": 151,
+   "score": 0.036164,
+   "direct": 2,
+   "dependents": 3,
+   "dependentsRank": 390,
+   "prodRank": 21,
+   "prodDependents": 3,
+   "prodReachRank": 40,
+   "roots": [
+    "next"
+   ],
+   "directDependents": [
+    "@img/sharp-linux-riscv64",
+    "sharp"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "@img/sharp-libvips-linux-ppc64",
+   "version": "1.2.4",
+   "production": true,
+   "rank": 151,
+   "score": 0.036164,
+   "direct": 2,
+   "dependents": 3,
+   "dependentsRank": 390,
+   "prodRank": 21,
+   "prodDependents": 3,
+   "prodReachRank": 40,
+   "roots": [
+    "next"
+   ],
+   "directDependents": [
+    "@img/sharp-linux-ppc64",
+    "sharp"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "@img/sharp-libvips-linuxmusl-arm64",
+   "version": "1.2.4",
+   "production": true,
+   "rank": 151,
+   "score": 0.036164,
+   "direct": 2,
+   "dependents": 3,
+   "dependentsRank": 390,
+   "prodRank": 21,
+   "prodDependents": 3,
+   "prodReachRank": 40,
+   "roots": [
+    "next"
+   ],
+   "directDependents": [
+    "@img/sharp-linuxmusl-arm64",
+    "sharp"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "@img/sharp-libvips-linux-arm",
+   "version": "1.2.4",
+   "production": true,
+   "rank": 151,
+   "score": 0.036164,
+   "direct": 2,
+   "dependents": 3,
+   "dependentsRank": 390,
+   "prodRank": 21,
+   "prodDependents": 3,
+   "prodReachRank": 40,
+   "roots": [
+    "next"
+   ],
+   "directDependents": [
+    "@img/sharp-linux-arm",
+    "sharp"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "@img/sharp-libvips-darwin-arm64",
+   "version": "1.2.4",
+   "production": true,
+   "rank": 151,
+   "score": 0.036164,
+   "direct": 2,
+   "dependents": 3,
+   "dependentsRank": 390,
+   "prodRank": 21,
+   "prodDependents": 3,
+   "prodReachRank": 40,
+   "roots": [
+    "next"
+   ],
+   "directDependents": [
+    "@img/sharp-darwin-arm64",
+    "sharp"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "@img/sharp-libvips-linux-arm64",
+   "version": "1.2.4",
+   "production": true,
+   "rank": 151,
+   "score": 0.036164,
+   "direct": 2,
+   "dependents": 3,
+   "dependentsRank": 390,
+   "prodRank": 21,
+   "prodDependents": 3,
+   "prodReachRank": 40,
+   "roots": [
+    "next"
+   ],
+   "directDependents": [
+    "@img/sharp-linux-arm64",
+    "sharp"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "client-only",
+   "version": "0.0.1",
+   "production": true,
+   "rank": 161,
+   "score": 0.035911,
+   "direct": 1,
+   "dependents": 2,
+   "dependentsRank": 457,
+   "prodRank": 31,
+   "prodDependents": 2,
+   "prodReachRank": 75,
+   "roots": [
+    "next"
+   ],
+   "directDependents": [
+    "styled-jsx"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "mime-types",
+   "version": "3.0.2",
+   "production": true,
+   "rank": 163,
+   "score": 0.035687,
+   "direct": 4,
+   "dependents": 6,
+   "dependentsRank": 290,
+   "prodRank": 32,
+   "prodDependents": 6,
+   "prodReachRank": 21,
+   "roots": [
+    "express"
+   ],
+   "directDependents": [
+    "accepts",
+    "express",
+    "send",
+    "type-is"
+   ],
+   "dependsOn": [
+    "mime-db"
+   ],
+   "dependsOnCount": 1,
+   "isDirect": false
+  },
+  {
+   "name": "@emnapi/runtime",
+   "version": "1.11.3",
+   "production": true,
+   "rank": 164,
+   "score": 0.035534,
+   "direct": 1,
+   "dependents": 3,
+   "dependentsRank": 390,
+   "prodRank": 33,
+   "prodDependents": 3,
+   "prodReachRank": 40,
+   "roots": [
+    "next"
+   ],
+   "directDependents": [
+    "@img/sharp-wasm32"
+   ],
+   "dependsOn": [
+    "tslib"
+   ],
+   "dependsOnCount": 1,
+   "isDirect": false
+  },
+  {
+   "name": "scheduler",
+   "version": "0.27.0",
+   "production": true,
+   "rank": 169,
+   "score": 0.035,
+   "direct": 1,
+   "dependents": 1,
+   "dependentsRank": 540,
+   "prodRank": 35,
+   "prodDependents": 1,
+   "prodReachRank": 123,
+   "roots": [
+    "react-dom"
+   ],
+   "directDependents": [
+    "react-dom"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "inherits",
+   "version": "2.0.4",
+   "production": true,
+   "rank": 172,
+   "score": 0.034616,
+   "direct": 3,
+   "dependents": 26,
+   "dependentsRank": 59,
+   "prodRank": 42,
+   "prodDependents": 9,
+   "prodReachRank": 14,
+   "roots": [
+    "express",
+    "jest",
+    "winston"
+   ],
+   "directDependents": [
+    "glob",
+    "http-errors",
+    "readable-stream"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "react-is",
+   "version": "18.3.1",
+   "production": false,
+   "rank": 177,
+   "score": 0.033919,
+   "direct": 1,
+   "dependents": 28,
+   "dependentsRank": 52,
+   "prodRank": null,
+   "prodDependents": null,
+   "prodReachRank": null,
+   "roots": [
+    "jest"
+   ],
+   "directDependents": [
+    "pretty-format"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "ansi-styles",
+   "version": "5.2.0",
+   "production": false,
+   "rank": 177,
+   "score": 0.033919,
+   "direct": 1,
+   "dependents": 28,
+   "dependentsRank": 52,
+   "prodRank": null,
+   "prodDependents": null,
+   "prodReachRank": null,
+   "roots": [
+    "jest"
+   ],
+   "directDependents": [
+    "pretty-format"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "escalade",
+   "version": "3.2.0",
+   "production": false,
+   "rank": 181,
+   "score": 0.033078,
+   "direct": 2,
+   "dependents": 31,
+   "dependentsRank": 40,
+   "prodRank": null,
+   "prodDependents": null,
+   "prodReachRank": null,
+   "roots": [
+    "@babel/core",
+    "@babel/preset-env",
+    "jest",
+    "webpack"
+   ],
+   "directDependents": [
+    "update-browserslist-db",
+    "yargs"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "es-define-property",
+   "version": "1.0.1",
+   "production": true,
+   "rank": 182,
+   "score": 0.033003,
+   "direct": 2,
+   "dependents": 13,
+   "dependentsRank": 167,
+   "prodRank": 37,
+   "prodDependents": 11,
+   "prodReachRank": 9,
+   "roots": [
+    "axios",
+    "express",
+    "supertest"
+   ],
+   "directDependents": [
+    "get-intrinsic",
+    "qs"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "braces",
+   "version": "3.0.3",
+   "production": false,
+   "rank": 183,
+   "score": 0.03285,
+   "direct": 2,
+   "dependents": 28,
+   "dependentsRank": 52,
+   "prodRank": null,
+   "prodDependents": null,
+   "prodReachRank": null,
+   "roots": [
+    "jest",
+    "nodemon"
+   ],
+   "directDependents": [
+    "chokidar",
+    "micromatch"
+   ],
+   "dependsOn": [
+    "fill-range"
+   ],
+   "dependsOnCount": 1,
+   "isDirect": false
+  },
+  {
+   "name": "@jest/pattern",
+   "version": "30.0.1",
+   "production": false,
+   "rank": 184,
+   "score": 0.03276,
+   "direct": 3,
+   "dependents": 33,
+   "dependentsRank": 36,
+   "prodRank": null,
+   "prodDependents": null,
+   "prodReachRank": null,
+   "roots": [
+    "jest"
+   ],
+   "directDependents": [
+    "@jest/core",
+    "@jest/types",
+    "jest-config"
+   ],
+   "dependsOn": [
+    "@types/node",
+    "jest-regex-util"
+   ],
+   "dependsOnCount": 2,
+   "isDirect": false
+  },
+  {
+   "name": "es-object-atoms",
+   "version": "1.1.2",
+   "production": true,
+   "rank": 186,
+   "score": 0.032553,
+   "direct": 2,
+   "dependents": 14,
+   "dependentsRank": 143,
+   "prodRank": 36,
+   "prodDependents": 12,
+   "prodReachRank": 5,
+   "roots": [
+    "axios",
+    "express",
+    "supertest"
+   ],
+   "directDependents": [
+    "get-intrinsic",
+    "get-proto"
+   ],
+   "dependsOn": [
+    "es-errors"
+   ],
+   "dependsOnCount": 1,
+   "isDirect": false
+  },
+  {
+   "name": "@babel/compat-data",
+   "version": "7.29.17",
+   "production": false,
+   "rank": 189,
+   "score": 0.031433,
+   "direct": 3,
+   "dependents": 26,
+   "dependentsRank": 59,
+   "prodRank": null,
+   "prodDependents": null,
+   "prodReachRank": null,
+   "roots": [
+    "@babel/core",
+    "@babel/preset-env",
+    "jest"
+   ],
+   "directDependents": [
+    "@babel/helper-compilation-targets",
+    "@babel/preset-env",
+    "babel-plugin-polyfill-corejs2"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "color-convert",
+   "version": "3.1.3",
+   "production": true,
+   "rank": 190,
+   "score": 0.031419,
+   "direct": 1,
+   "dependents": 4,
+   "dependentsRank": 352,
+   "prodRank": 39,
+   "prodDependents": 4,
+   "prodReachRank": 32,
+   "roots": [
+    "winston"
+   ],
+   "directDependents": [
+    "color"
+   ],
+   "dependsOn": [
+    "color-name"
+   ],
+   "dependsOnCount": 1,
+   "isDirect": false
+  },
+  {
+   "name": "color-string",
+   "version": "2.1.4",
+   "production": true,
+   "rank": 190,
+   "score": 0.031419,
+   "direct": 1,
+   "dependents": 4,
+   "dependentsRank": 352,
+   "prodRank": 39,
+   "prodDependents": 4,
+   "prodReachRank": 32,
+   "roots": [
+    "winston"
+   ],
+   "directDependents": [
+    "color"
+   ],
+   "dependsOn": [
+    "color-name"
+   ],
+   "dependsOnCount": 1,
+   "isDirect": false
+  },
+  {
+   "name": "@types/yargs",
+   "version": "17.0.35",
+   "production": false,
+   "rank": 193,
+   "score": 0.031238,
+   "direct": 1,
+   "dependents": 33,
+   "dependentsRank": 36,
+   "prodRank": null,
+   "prodDependents": null,
+   "prodReachRank": null,
+   "roots": [
+    "jest"
+   ],
+   "directDependents": [
+    "@jest/types"
+   ],
+   "dependsOn": [
+    "@types/yargs-parser"
+   ],
+   "dependsOnCount": 1,
+   "isDirect": false
+  },
+  {
+   "name": "@types/istanbul-reports",
+   "version": "3.0.4",
+   "production": false,
+   "rank": 193,
+   "score": 0.031238,
+   "direct": 1,
+   "dependents": 33,
+   "dependentsRank": 36,
+   "prodRank": null,
+   "prodDependents": null,
+   "prodReachRank": null,
+   "roots": [
+    "jest"
+   ],
+   "directDependents": [
+    "@jest/types"
+   ],
+   "dependsOn": [
+    "@types/istanbul-lib-report"
+   ],
+   "dependsOnCount": 1,
+   "isDirect": false
+  },
+  {
+   "name": "ci-info",
+   "version": "4.5.0",
+   "production": false,
+   "rank": 197,
+   "score": 0.030999,
+   "direct": 3,
+   "dependents": 29,
+   "dependentsRank": 46,
+   "prodRank": null,
+   "prodDependents": null,
+   "prodReachRank": null,
+   "roots": [
+    "jest"
+   ],
+   "directDependents": [
+    "@jest/core",
+    "jest-config",
+    "jest-util"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "gopd",
+   "version": "1.2.0",
+   "production": true,
+   "rank": 198,
+   "score": 0.030955,
+   "direct": 2,
+   "dependents": 15,
+   "dependentsRank": 133,
+   "prodRank": 43,
+   "prodDependents": 13,
+   "prodReachRank": 3,
+   "roots": [
+    "axios",
+    "express",
+    "supertest"
+   ],
+   "directDependents": [
+    "dunder-proto",
+    "get-intrinsic"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "triple-beam",
+   "version": "1.4.1",
+   "production": true,
+   "rank": 208,
+   "score": 0.02986,
+   "direct": 3,
+   "dependents": 3,
+   "dependentsRank": 390,
+   "prodRank": 44,
+   "prodDependents": 3,
+   "prodReachRank": 40,
+   "roots": [
+    "winston"
+   ],
+   "directDependents": [
+    "logform",
+    "winston",
+    "winston-transport"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "parseurl",
+   "version": "1.3.3",
+   "production": true,
+   "rank": 210,
+   "score": 0.029743,
+   "direct": 4,
+   "dependents": 4,
+   "dependentsRank": 352,
+   "prodRank": 45,
+   "prodDependents": 4,
+   "prodReachRank": 32,
+   "roots": [
+    "express"
+   ],
+   "directDependents": [
+    "express",
+    "finalhandler",
+    "router",
+    "serve-static"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "picomatch",
+   "version": "4.0.7",
+   "production": false,
+   "rank": 215,
+   "score": 0.029478,
+   "direct": 1,
+   "dependents": 29,
+   "dependentsRank": 46,
+   "prodRank": null,
+   "prodDependents": null,
+   "prodReachRank": null,
+   "roots": [
+    "jest"
+   ],
+   "directDependents": [
+    "jest-util"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "color",
+   "version": "5.0.3",
+   "production": true,
+   "rank": 216,
+   "score": 0.029413,
+   "direct": 1,
+   "dependents": 3,
+   "dependentsRank": 390,
+   "prodRank": 46,
+   "prodDependents": 3,
+   "prodReachRank": 40,
+   "roots": [
+    "winston"
+   ],
+   "directDependents": [
+    "@so-ric/colorspace"
+   ],
+   "dependsOn": [
+    "color-convert",
+    "color-string"
+   ],
+   "dependsOnCount": 2,
+   "isDirect": false
+  },
+  {
+   "name": "text-hex",
+   "version": "1.0.0",
+   "production": true,
+   "rank": 216,
+   "score": 0.029413,
+   "direct": 1,
+   "dependents": 3,
+   "dependentsRank": 390,
+   "prodRank": 46,
+   "prodDependents": 3,
+   "prodReachRank": 40,
+   "roots": [
+    "winston"
+   ],
+   "directDependents": [
+    "@so-ric/colorspace"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "side-channel",
+   "version": "1.1.1",
+   "production": true,
+   "rank": 221,
+   "score": 0.029078,
+   "direct": 1,
+   "dependents": 5,
+   "dependentsRank": 316,
+   "prodRank": 53,
+   "prodDependents": 3,
+   "prodReachRank": 40,
+   "roots": [
+    "express",
+    "supertest"
+   ],
+   "directDependents": [
+    "qs"
+   ],
+   "dependsOn": [
+    "es-errors",
+    "object-inspect",
+    "side-channel-list",
+    "side-channel-map",
+    "side-channel-weakmap"
+   ],
+   "dependsOnCount": 5,
+   "isDirect": false
+  },
+  {
+   "name": "call-bound",
+   "version": "1.0.4",
+   "production": true,
+   "rank": 222,
+   "score": 0.028908,
+   "direct": 2,
+   "dependents": 8,
+   "dependentsRank": 259,
+   "prodRank": 48,
+   "prodDependents": 6,
+   "prodReachRank": 21,
+   "roots": [
+    "express",
+    "supertest"
+   ],
+   "directDependents": [
+    "side-channel-map",
+    "side-channel-weakmap"
+   ],
+   "dependsOn": [
+    "call-bind-apply-helpers",
+    "get-intrinsic"
+   ],
+   "dependsOnCount": 2,
+   "isDirect": false
+  },
+  {
+   "name": "statuses",
+   "version": "2.0.2",
+   "production": true,
+   "rank": 223,
+   "score": 0.028799,
+   "direct": 4,
+   "dependents": 7,
+   "dependentsRank": 275,
+   "prodRank": 49,
+   "prodDependents": 7,
+   "prodReachRank": 16,
+   "roots": [
+    "express"
+   ],
+   "directDependents": [
+    "express",
+    "finalhandler",
+    "http-errors",
+    "send"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "dunder-proto",
+   "version": "1.0.1",
+   "production": true,
+   "rank": 224,
+   "score": 0.028627,
+   "direct": 1,
+   "dependents": 14,
+   "dependentsRank": 143,
+   "prodRank": 50,
+   "prodDependents": 12,
+   "prodReachRank": 5,
+   "roots": [
+    "axios",
+    "express",
+    "supertest"
+   ],
+   "directDependents": [
+    "get-proto"
+   ],
+   "dependsOn": [
+    "call-bind-apply-helpers",
+    "es-errors",
+    "gopd"
+   ],
+   "dependsOnCount": 3,
+   "isDirect": false
+  },
+  {
+   "name": "caniuse-lite",
+   "version": "1.0.30001835",
+   "production": true,
+   "rank": 227,
+   "score": 0.028425,
+   "direct": 2,
+   "dependents": 30,
+   "dependentsRank": 42,
+   "prodRank": 139,
+   "prodDependents": 1,
+   "prodReachRank": 123,
+   "roots": [
+    "@babel/core",
+    "@babel/preset-env",
+    "jest",
+    "next",
+    "webpack"
+   ],
+   "directDependents": [
+    "browserslist",
+    "next"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "baseline-browser-mapping",
+   "version": "2.11.46",
+   "production": true,
+   "rank": 227,
+   "score": 0.028425,
+   "direct": 2,
+   "dependents": 30,
+   "dependentsRank": 42,
+   "prodRank": 139,
+   "prodDependents": 1,
+   "prodReachRank": 123,
+   "roots": [
+    "@babel/core",
+    "@babel/preset-env",
+    "jest",
+    "next",
+    "webpack"
+   ],
+   "directDependents": [
+    "browserslist",
+    "next"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "encodeurl",
+   "version": "2.0.3",
+   "production": true,
+   "rank": 235,
+   "score": 0.028254,
+   "direct": 4,
+   "dependents": 4,
+   "dependentsRank": 352,
+   "prodRank": 51,
+   "prodDependents": 4,
+   "prodReachRank": 32,
+   "roots": [
+    "express"
+   ],
+   "directDependents": [
+    "express",
+    "finalhandler",
+    "send",
+    "serve-static"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "escape-html",
+   "version": "1.0.3",
+   "production": true,
+   "rank": 235,
+   "score": 0.028254,
+   "direct": 4,
+   "dependents": 4,
+   "dependentsRank": 352,
+   "prodRank": 51,
+   "prodDependents": 4,
+   "prodReachRank": 32,
+   "roots": [
+    "express"
+   ],
+   "directDependents": [
+    "express",
+    "finalhandler",
+    "send",
+    "serve-static"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "side-channel-map",
+   "version": "1.0.1",
+   "production": true,
+   "rank": 248,
+   "score": 0.027918,
+   "direct": 2,
+   "dependents": 7,
+   "dependentsRank": 275,
+   "prodRank": 54,
+   "prodDependents": 5,
+   "prodReachRank": 27,
+   "roots": [
+    "express",
+    "supertest"
+   ],
+   "directDependents": [
+    "side-channel",
+    "side-channel-weakmap"
+   ],
+   "dependsOn": [
+    "call-bound",
+    "es-errors",
+    "get-intrinsic",
+    "object-inspect"
+   ],
+   "dependsOnCount": 4,
+   "isDirect": false
+  },
+  {
+   "name": "jwa",
+   "version": "1.4.2",
+   "production": true,
+   "rank": 257,
+   "score": 0.027643,
+   "direct": 1,
+   "dependents": 2,
+   "dependentsRank": 457,
+   "prodRank": 55,
+   "prodDependents": 2,
+   "prodReachRank": 75,
+   "roots": [
+    "jsonwebtoken"
+   ],
+   "directDependents": [
+    "jws"
+   ],
+   "dependsOn": [
+    "buffer-equal-constant-time",
+    "ecdsa-sig-formatter",
+    "safe-buffer"
+   ],
+   "dependsOnCount": 3,
+   "isDirect": false
+  },
+  {
+   "name": "http-errors",
+   "version": "2.0.1",
+   "production": true,
+   "rank": 258,
+   "score": 0.027597,
+   "direct": 4,
+   "dependents": 5,
+   "dependentsRank": 316,
+   "prodRank": 56,
+   "prodDependents": 5,
+   "prodReachRank": 27,
+   "roots": [
+    "express"
+   ],
+   "directDependents": [
+    "body-parser",
+    "express",
+    "raw-body",
+    "send"
+   ],
+   "dependsOn": [
+    "depd",
+    "inherits",
+    "setprototypeof",
+    "statuses",
+    "toidentifier"
+   ],
+   "dependsOnCount": 5,
+   "isDirect": false
+  },
+  {
+   "name": "electron-to-chromium",
+   "version": "1.5.515",
+   "production": false,
+   "rank": 261,
+   "score": 0.027353,
+   "direct": 1,
+   "dependents": 29,
+   "dependentsRank": 46,
+   "prodRank": null,
+   "prodDependents": null,
+   "prodReachRank": null,
+   "roots": [
+    "@babel/core",
+    "@babel/preset-env",
+    "jest",
+    "webpack"
+   ],
+   "directDependents": [
+    "browserslist"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "update-browserslist-db",
+   "version": "1.4.1",
+   "production": false,
+   "rank": 261,
+   "score": 0.027353,
+   "direct": 1,
+   "dependents": 29,
+   "dependentsRank": 46,
+   "prodRank": null,
+   "prodDependents": null,
+   "prodReachRank": null,
+   "roots": [
+    "@babel/core",
+    "@babel/preset-env",
+    "jest",
+    "webpack"
+   ],
+   "directDependents": [
+    "browserslist"
+   ],
+   "dependsOn": [
+    "escalade",
+    "picocolors"
+   ],
+   "dependsOnCount": 2,
+   "isDirect": false
+  },
+  {
+   "name": "node-releases",
+   "version": "2.0.71",
+   "production": false,
+   "rank": 261,
+   "score": 0.027353,
+   "direct": 1,
+   "dependents": 29,
+   "dependentsRank": 46,
+   "prodRank": null,
+   "prodDependents": null,
+   "prodReachRank": null,
+   "roots": [
+    "@babel/core",
+    "@babel/preset-env",
+    "jest",
+    "webpack"
+   ],
+   "directDependents": [
+    "browserslist"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "forwarded",
+   "version": "0.2.0",
+   "production": true,
+   "rank": 271,
+   "score": 0.027212,
+   "direct": 1,
+   "dependents": 2,
+   "dependentsRank": 457,
+   "prodRank": 57,
+   "prodDependents": 2,
+   "prodReachRank": 75,
+   "roots": [
+    "express"
+   ],
+   "directDependents": [
+    "proxy-addr"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "negotiator",
+   "version": "1.1.0",
+   "production": true,
+   "rank": 271,
+   "score": 0.027212,
+   "direct": 1,
+   "dependents": 2,
+   "dependentsRank": 457,
+   "prodRank": 57,
+   "prodDependents": 2,
+   "prodReachRank": 75,
+   "roots": [
+    "express"
+   ],
+   "directDependents": [
+    "accepts"
+   ],
+   "dependsOn": [
+    "content-type"
+   ],
+   "dependsOnCount": 1,
+   "isDirect": false
+  },
+  {
+   "name": "ipaddr.js",
+   "version": "1.9.1",
+   "production": true,
+   "rank": 271,
+   "score": 0.027212,
+   "direct": 1,
+   "dependents": 2,
+   "dependentsRank": 457,
+   "prodRank": 57,
+   "prodDependents": 2,
+   "prodReachRank": 75,
+   "roots": [
+    "express"
+   ],
+   "directDependents": [
+    "proxy-addr"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "depd",
+   "version": "2.0.0",
+   "production": true,
+   "rank": 277,
+   "score": 0.026928,
+   "direct": 2,
+   "dependents": 7,
+   "dependentsRank": 275,
+   "prodRank": 60,
+   "prodDependents": 7,
+   "prodReachRank": 16,
+   "roots": [
+    "express"
+   ],
+   "directDependents": [
+    "http-errors",
+    "router"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "@babel/core",
+   "version": "7.28.4",
+   "production": false,
+   "rank": 280,
+   "score": 0.026771,
+   "direct": 4,
+   "dependents": 16,
+   "dependentsRank": 123,
+   "prodRank": null,
+   "prodDependents": null,
+   "prodReachRank": null,
+   "roots": [
+    "@babel/core",
+    "jest"
+   ],
+   "directDependents": [
+    "@jest/transform",
+    "istanbul-lib-instrument",
+    "jest-config",
+    "jest-snapshot"
+   ],
+   "dependsOn": [
+    "@babel/code-frame",
+    "@babel/generator",
+    "@babel/helper-compilation-targets",
+    "@babel/helper-module-transforms",
+    "@babel/helpers",
+    "@babel/parser",
+    "@babel/template",
+    "@babel/traverse",
+    "@babel/types",
+    "@jridgewell/remapping",
+    "convert-source-map",
+    "debug"
+   ],
+   "dependsOnCount": 15,
+   "isDirect": true
+  },
+  {
+   "name": "ecdsa-sig-formatter",
+   "version": "1.0.11",
+   "production": true,
+   "rank": 281,
+   "score": 0.026751,
+   "direct": 1,
+   "dependents": 3,
+   "dependentsRank": 390,
+   "prodRank": 61,
+   "prodDependents": 3,
+   "prodReachRank": 40,
+   "roots": [
+    "jsonwebtoken"
+   ],
+   "directDependents": [
+    "jwa"
+   ],
+   "dependsOn": [
+    "safe-buffer"
+   ],
+   "dependsOnCount": 1,
+   "isDirect": false
+  },
+  {
+   "name": "buffer-equal-constant-time",
+   "version": "1.0.1",
+   "production": true,
+   "rank": 281,
+   "score": 0.026751,
+   "direct": 1,
+   "dependents": 3,
+   "dependentsRank": 390,
+   "prodRank": 61,
+   "prodDependents": 3,
+   "prodReachRank": 40,
+   "roots": [
+    "jsonwebtoken"
+   ],
+   "directDependents": [
+    "jwa"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "string_decoder",
+   "version": "1.4.0",
+   "production": true,
+   "rank": 286,
+   "score": 0.026329,
+   "direct": 1,
+   "dependents": 3,
+   "dependentsRank": 390,
+   "prodRank": 63,
+   "prodDependents": 3,
+   "prodReachRank": 40,
+   "roots": [
+    "winston"
+   ],
+   "directDependents": [
+    "readable-stream"
+   ],
+   "dependsOn": [
+    "safe-buffer"
+   ],
+   "dependsOnCount": 1,
+   "isDirect": false
+  },
+  {
+   "name": "util-deprecate",
+   "version": "1.0.2",
+   "production": true,
+   "rank": 286,
+   "score": 0.026329,
+   "direct": 1,
+   "dependents": 3,
+   "dependentsRank": 390,
+   "prodRank": 63,
+   "prodDependents": 3,
+   "prodReachRank": 40,
+   "roots": [
+    "winston"
+   ],
+   "directDependents": [
+    "readable-stream"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "@babel/helper-validator-option",
+   "version": "7.29.17",
+   "production": false,
+   "rank": 293,
+   "score": 0.026008,
+   "direct": 2,
+   "dependents": 26,
+   "dependentsRank": 59,
+   "prodRank": null,
+   "prodDependents": null,
+   "prodReachRank": null,
+   "roots": [
+    "@babel/core",
+    "@babel/preset-env",
+    "jest"
+   ],
+   "directDependents": [
+    "@babel/helper-compilation-targets",
+    "@babel/preset-env"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "on-finished",
+   "version": "2.4.2",
+   "production": true,
+   "rank": 295,
+   "score": 0.02595,
+   "direct": 4,
+   "dependents": 5,
+   "dependentsRank": 316,
+   "prodRank": 67,
+   "prodDependents": 5,
+   "prodReachRank": 27,
+   "roots": [
+    "express"
+   ],
+   "directDependents": [
+    "body-parser",
+    "express",
+    "finalhandler",
+    "send"
+   ],
+   "dependsOn": [
+    "ee-first"
+   ],
+   "dependsOnCount": 1,
+   "isDirect": false
+  },
+  {
+   "name": "lru-cache",
+   "version": "5.1.1",
+   "production": false,
+   "rank": 298,
+   "score": 0.025778,
+   "direct": 1,
+   "dependents": 26,
+   "dependentsRank": 59,
+   "prodRank": null,
+   "prodDependents": null,
+   "prodReachRank": null,
+   "roots": [
+    "@babel/core",
+    "@babel/preset-env",
+    "jest"
+   ],
+   "directDependents": [
+    "@babel/helper-compilation-targets"
+   ],
+   "dependsOn": [
+    "yallist"
+   ],
+   "dependsOnCount": 1,
+   "isDirect": false
+  },
+  {
+   "name": "bytes",
+   "version": "3.1.2",
+   "production": true,
+   "rank": 303,
+   "score": 0.025174,
+   "direct": 2,
+   "dependents": 3,
+   "dependentsRank": 390,
+   "prodRank": 68,
+   "prodDependents": 3,
+   "prodReachRank": 40,
+   "roots": [
+    "express"
+   ],
+   "directDependents": [
+    "body-parser",
+    "raw-body"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "iconv-lite",
+   "version": "0.7.3",
+   "production": true,
+   "rank": 303,
+   "score": 0.025174,
+   "direct": 2,
+   "dependents": 3,
+   "dependentsRank": 390,
+   "prodRank": 68,
+   "prodDependents": 3,
+   "prodReachRank": 40,
+   "roots": [
+    "express"
+   ],
+   "directDependents": [
+    "body-parser",
+    "raw-body"
+   ],
+   "dependsOn": [
+    "safer-buffer"
+   ],
+   "dependsOnCount": 1,
+   "isDirect": false
+  },
+  {
+   "name": "media-typer",
+   "version": "1.1.1",
+   "production": true,
+   "rank": 311,
+   "score": 0.02497,
+   "direct": 1,
+   "dependents": 3,
+   "dependentsRank": 390,
+   "prodRank": 70,
+   "prodDependents": 3,
+   "prodReachRank": 40,
+   "roots": [
+    "express"
+   ],
+   "directDependents": [
+    "type-is"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "safe-stable-stringify",
+   "version": "2.5.0",
+   "production": true,
+   "rank": 334,
+   "score": 0.024086,
+   "direct": 2,
+   "dependents": 3,
+   "dependentsRank": 390,
+   "prodRank": 80,
+   "prodDependents": 3,
+   "prodReachRank": 40,
+   "roots": [
+    "winston"
+   ],
+   "directDependents": [
+    "logform",
+    "winston"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "has-tostringtag",
+   "version": "1.0.2",
+   "production": true,
+   "rank": 338,
+   "score": 0.023908,
+   "direct": 1,
+   "dependents": 5,
+   "dependentsRank": 316,
+   "prodRank": 81,
+   "prodDependents": 3,
+   "prodReachRank": 40,
+   "roots": [
+    "axios",
+    "supertest"
+   ],
+   "directDependents": [
+    "es-set-tostringtag"
+   ],
+   "dependsOn": [
+    "has-symbols"
+   ],
+   "dependsOnCount": 1,
+   "isDirect": false
+  },
+  {
+   "name": "side-channel-weakmap",
+   "version": "1.0.2",
+   "production": true,
+   "rank": 340,
+   "score": 0.023862,
+   "direct": 1,
+   "dependents": 6,
+   "dependentsRank": 290,
+   "prodRank": 82,
+   "prodDependents": 4,
+   "prodReachRank": 32,
+   "roots": [
+    "express",
+    "supertest"
+   ],
+   "directDependents": [
+    "side-channel"
+   ],
+   "dependsOn": [
+    "call-bound",
+    "es-errors",
+    "get-intrinsic",
+    "object-inspect",
+    "side-channel-map"
+   ],
+   "dependsOnCount": 5,
+   "isDirect": false
+  },
+  {
+   "name": "side-channel-list",
+   "version": "1.0.1",
+   "production": true,
+   "rank": 340,
+   "score": 0.023862,
+   "direct": 1,
+   "dependents": 6,
+   "dependentsRank": 290,
+   "prodRank": 82,
+   "prodDependents": 4,
+   "prodReachRank": 32,
+   "roots": [
+    "express",
+    "supertest"
+   ],
+   "directDependents": [
+    "side-channel"
+   ],
+   "dependsOn": [
+    "es-errors",
+    "object-inspect"
+   ],
+   "dependsOnCount": 2,
+   "isDirect": false
+  },
+  {
+   "name": "setprototypeof",
+   "version": "1.2.0",
+   "production": true,
+   "rank": 349,
+   "score": 0.02361,
+   "direct": 1,
+   "dependents": 6,
+   "dependentsRank": 290,
+   "prodRank": 85,
+   "prodDependents": 6,
+   "prodReachRank": 21,
+   "roots": [
+    "express"
+   ],
+   "directDependents": [
+    "http-errors"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "toidentifier",
+   "version": "1.0.1",
+   "production": true,
+   "rank": 349,
+   "score": 0.02361,
+   "direct": 1,
+   "dependents": 6,
+   "dependentsRank": 290,
+   "prodRank": 85,
+   "prodDependents": 6,
+   "prodReachRank": 21,
+   "roots": [
+    "express"
+   ],
+   "directDependents": [
+    "http-errors"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "unpipe",
+   "version": "1.0.0",
+   "production": true,
+   "rank": 359,
+   "score": 0.023331,
+   "direct": 1,
+   "dependents": 3,
+   "dependentsRank": 390,
+   "prodRank": 87,
+   "prodDependents": 3,
+   "prodReachRank": 40,
+   "roots": [
+    "express"
+   ],
+   "directDependents": [
+    "raw-body"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "math-intrinsics",
+   "version": "1.1.0",
+   "production": true,
+   "rank": 372,
+   "score": 0.022844,
+   "direct": 1,
+   "dependents": 13,
+   "dependentsRank": 167,
+   "prodRank": 92,
+   "prodDependents": 11,
+   "prodReachRank": 9,
+   "roots": [
+    "axios",
+    "express",
+    "supertest"
+   ],
+   "directDependents": [
+    "get-intrinsic"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "get-proto",
+   "version": "1.0.1",
+   "production": true,
+   "rank": 372,
+   "score": 0.022844,
+   "direct": 1,
+   "dependents": 13,
+   "dependentsRank": 167,
+   "prodRank": 92,
+   "prodDependents": 11,
+   "prodReachRank": 9,
+   "roots": [
+    "axios",
+    "express",
+    "supertest"
+   ],
+   "directDependents": [
+    "get-intrinsic"
+   ],
+   "dependsOn": [
+    "dunder-proto",
+    "es-object-atoms"
+   ],
+   "dependsOnCount": 2,
+   "isDirect": false
+  },
+  {
+   "name": "fecha",
+   "version": "4.2.3",
+   "production": true,
+   "rank": 385,
+   "score": 0.022624,
+   "direct": 1,
+   "dependents": 3,
+   "dependentsRank": 390,
+   "prodRank": 94,
+   "prodDependents": 3,
+   "prodReachRank": 40,
+   "roots": [
+    "winston"
+   ],
+   "directDependents": [
+    "logform"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "@types/triple-beam",
+   "version": "1.3.5",
+   "production": true,
+   "rank": 385,
+   "score": 0.022624,
+   "direct": 1,
+   "dependents": 3,
+   "dependentsRank": 390,
+   "prodRank": 94,
+   "prodDependents": 3,
+   "prodReachRank": 40,
+   "roots": [
+    "winston"
+   ],
+   "directDependents": [
+    "logform"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "@colors/colors",
+   "version": "1.6.0",
+   "production": true,
+   "rank": 385,
+   "score": 0.022624,
+   "direct": 1,
+   "dependents": 3,
+   "dependentsRank": 390,
+   "prodRank": 94,
+   "prodDependents": 3,
+   "prodReachRank": 40,
+   "roots": [
+    "winston"
+   ],
+   "directDependents": [
+    "logform"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "range-parser",
+   "version": "1.3.0",
+   "production": true,
+   "rank": 431,
+   "score": 0.021343,
+   "direct": 2,
+   "dependents": 3,
+   "dependentsRank": 390,
+   "prodRank": 112,
+   "prodDependents": 3,
+   "prodReachRank": 40,
+   "roots": [
+    "express"
+   ],
+   "directDependents": [
+    "express",
+    "send"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "etag",
+   "version": "1.8.1",
+   "production": true,
+   "rank": 431,
+   "score": 0.021343,
+   "direct": 2,
+   "dependents": 3,
+   "dependentsRank": 390,
+   "prodRank": 112,
+   "prodDependents": 3,
+   "prodReachRank": 40,
+   "roots": [
+    "express"
+   ],
+   "directDependents": [
+    "express",
+    "send"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "fresh",
+   "version": "2.0.0",
+   "production": true,
+   "rank": 431,
+   "score": 0.021343,
+   "direct": 2,
+   "dependents": 3,
+   "dependentsRank": 390,
+   "prodRank": 112,
+   "prodDependents": 3,
+   "prodReachRank": 40,
+   "roots": [
+    "express"
+   ],
+   "directDependents": [
+    "express",
+    "send"
+   ],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": false
+  },
+  {
+   "name": "webpack-cli",
+   "version": "6.0.1",
+   "production": false,
+   "rank": 707,
+   "score": 0.018919,
+   "direct": 0,
+   "dependents": 0,
+   "dependentsRank": 707,
+   "prodRank": null,
+   "prodDependents": null,
+   "prodReachRank": null,
+   "roots": [
+    "webpack-cli"
+   ],
+   "directDependents": [],
+   "dependsOn": [
+    "@discoveryjs/json-ext",
+    "@webpack-cli/configtest",
+    "@webpack-cli/info",
+    "@webpack-cli/serve",
+    "colorette",
+    "commander",
+    "cross-spawn",
+    "envinfo",
+    "fastest-levenshtein",
+    "import-local",
+    "interpret",
+    "rechoir"
+   ],
+   "dependsOnCount": 13,
+   "isDirect": true
+  },
+  {
+   "name": "winston",
+   "version": "3.18.3",
+   "production": true,
+   "rank": 707,
+   "score": 0.018919,
+   "direct": 0,
+   "dependents": 0,
+   "dependentsRank": 707,
+   "prodRank": 183,
+   "prodDependents": 0,
+   "prodReachRank": 183,
+   "roots": [
+    "winston"
+   ],
+   "directDependents": [],
+   "dependsOn": [
+    "@colors/colors",
+    "@dabh/diagnostics",
+    "async",
+    "is-stream",
+    "logform",
+    "one-time",
+    "readable-stream",
+    "safe-stable-stringify",
+    "stack-trace",
+    "triple-beam",
+    "winston-transport"
+   ],
+   "dependsOnCount": 11,
+   "isDirect": true
+  },
+  {
+   "name": "webpack",
+   "version": "5.102.1",
+   "production": false,
+   "rank": 707,
+   "score": 0.018919,
+   "direct": 0,
+   "dependents": 0,
+   "dependentsRank": 707,
+   "prodRank": null,
+   "prodDependents": null,
+   "prodReachRank": null,
+   "roots": [
+    "webpack"
+   ],
+   "directDependents": [],
+   "dependsOn": [
+    "@types/eslint-scope",
+    "@types/estree",
+    "@types/json-schema",
+    "@webassemblyjs/ast",
+    "@webassemblyjs/wasm-edit",
+    "@webassemblyjs/wasm-parser",
+    "acorn",
+    "acorn-import-phases",
+    "browserslist",
+    "chrome-trace-event",
+    "enhanced-resolve",
+    "es-module-lexer"
+   ],
+   "dependsOnCount": 25,
+   "isDirect": true
+  },
+  {
+   "name": "@babel/preset-env",
+   "version": "7.28.3",
+   "production": false,
+   "rank": 707,
+   "score": 0.018919,
+   "direct": 0,
+   "dependents": 0,
+   "dependentsRank": 707,
+   "prodRank": null,
+   "prodDependents": null,
+   "prodReachRank": null,
+   "roots": [
+    "@babel/preset-env"
+   ],
+   "directDependents": [],
+   "dependsOn": [
+    "@babel/compat-data",
+    "@babel/helper-compilation-targets",
+    "@babel/helper-plugin-utils",
+    "@babel/helper-validator-option",
+    "@babel/plugin-bugfix-firefox-class-in-computed-class-key",
+    "@babel/plugin-bugfix-safari-class-field-initializer-scope",
+    "@babel/plugin-bugfix-safari-id-destructuring-collision-in-function-expression",
+    "@babel/plugin-bugfix-v8-spread-parameters-in-optional-chaining",
+    "@babel/plugin-bugfix-v8-static-class-fields-redefine-readonly",
+    "@babel/plugin-proposal-private-property-in-object",
+    "@babel/plugin-syntax-import-assertions",
+    "@babel/plugin-syntax-import-attributes"
+   ],
+   "dependsOnCount": 70,
+   "isDirect": true
+  },
+  {
+   "name": "typescript",
+   "version": "5.9.3",
+   "production": false,
+   "rank": 707,
+   "score": 0.018919,
+   "direct": 0,
+   "dependents": 0,
+   "dependentsRank": 707,
+   "prodRank": null,
+   "prodDependents": null,
+   "prodReachRank": null,
+   "roots": [
+    "typescript"
+   ],
+   "directDependents": [],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": true
+  },
+  {
+   "name": "pg",
+   "version": "8.16.3",
+   "production": true,
+   "rank": 707,
+   "score": 0.018919,
+   "direct": 0,
+   "dependents": 0,
+   "dependentsRank": 707,
+   "prodRank": 183,
+   "prodDependents": 0,
+   "prodReachRank": 183,
+   "roots": [
+    "pg"
+   ],
+   "directDependents": [],
+   "dependsOn": [
+    "pg-cloudflare",
+    "pg-connection-string",
+    "pg-pool",
+    "pg-protocol",
+    "pg-types",
+    "pgpass"
+   ],
+   "dependsOnCount": 6,
+   "isDirect": true
+  },
+  {
+   "name": "react",
+   "version": "19.2.0",
+   "production": true,
+   "rank": 707,
+   "score": 0.018919,
+   "direct": 0,
+   "dependents": 0,
+   "dependentsRank": 707,
+   "prodRank": 183,
+   "prodDependents": 0,
+   "prodReachRank": 183,
+   "roots": [
+    "react"
+   ],
+   "directDependents": [],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": true
+  },
+  {
+   "name": "express",
+   "version": "5.1.0",
+   "production": true,
+   "rank": 707,
+   "score": 0.018919,
+   "direct": 0,
+   "dependents": 0,
+   "dependentsRank": 707,
+   "prodRank": 183,
+   "prodDependents": 0,
+   "prodReachRank": 183,
+   "roots": [
+    "express"
+   ],
+   "directDependents": [],
+   "dependsOn": [
+    "accepts",
+    "body-parser",
+    "content-disposition",
+    "content-type",
+    "cookie",
+    "cookie-signature",
+    "debug",
+    "encodeurl",
+    "escape-html",
+    "etag",
+    "finalhandler",
+    "fresh"
+   ],
+   "dependsOnCount": 27,
+   "isDirect": true
+  },
+  {
+   "name": "eslint",
+   "version": "9.38.0",
+   "production": false,
+   "rank": 707,
+   "score": 0.018919,
+   "direct": 0,
+   "dependents": 0,
+   "dependentsRank": 707,
+   "prodRank": null,
+   "prodDependents": null,
+   "prodReachRank": null,
+   "roots": [
+    "eslint"
+   ],
+   "directDependents": [],
+   "dependsOn": [
+    "@eslint-community/eslint-utils",
+    "@eslint-community/regexpp",
+    "@eslint/config-array",
+    "@eslint/config-helpers",
+    "@eslint/core",
+    "@eslint/eslintrc",
+    "@eslint/js",
+    "@eslint/plugin-kit",
+    "@humanfs/node",
+    "@humanwhocodes/module-importer",
+    "@humanwhocodes/retry",
+    "@types/estree"
+   ],
+   "dependsOnCount": 34,
+   "isDirect": true
+  },
+  {
+   "name": "ioredis",
+   "version": "5.8.1",
+   "production": true,
+   "rank": 707,
+   "score": 0.018919,
+   "direct": 0,
+   "dependents": 0,
+   "dependentsRank": 707,
+   "prodRank": 183,
+   "prodDependents": 0,
+   "prodReachRank": 183,
+   "roots": [
+    "ioredis"
+   ],
+   "directDependents": [],
+   "dependsOn": [
+    "@ioredis/commands",
+    "cluster-key-slot",
+    "debug",
+    "denque",
+    "lodash.defaults",
+    "lodash.isarguments",
+    "redis-errors",
+    "redis-parser",
+    "standard-as-callback"
+   ],
+   "dependsOnCount": 9,
+   "isDirect": true
+  },
+  {
+   "name": "jest",
+   "version": "30.2.0",
+   "production": false,
+   "rank": 707,
+   "score": 0.018919,
+   "direct": 0,
+   "dependents": 0,
+   "dependentsRank": 707,
+   "prodRank": null,
+   "prodDependents": null,
+   "prodReachRank": null,
+   "roots": [
+    "jest"
+   ],
+   "directDependents": [],
+   "dependsOn": [
+    "@jest/core",
+    "@jest/types",
+    "import-local",
+    "jest-cli"
+   ],
+   "dependsOnCount": 4,
+   "isDirect": true
+  },
+  {
+   "name": "dotenv",
+   "version": "17.2.3",
+   "production": true,
+   "rank": 707,
+   "score": 0.018919,
+   "direct": 0,
+   "dependents": 0,
+   "dependentsRank": 707,
+   "prodRank": 183,
+   "prodDependents": 0,
+   "prodReachRank": 183,
+   "roots": [
+    "dotenv"
+   ],
+   "directDependents": [],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": true
+  },
+  {
+   "name": "jsonwebtoken",
+   "version": "9.0.2",
+   "production": true,
+   "rank": 707,
+   "score": 0.018919,
+   "direct": 0,
+   "dependents": 0,
+   "dependentsRank": 707,
+   "prodRank": 183,
+   "prodDependents": 0,
+   "prodReachRank": 183,
+   "roots": [
+    "jsonwebtoken"
+   ],
+   "directDependents": [],
+   "dependsOn": [
+    "jws",
+    "lodash.includes",
+    "lodash.isboolean",
+    "lodash.isinteger",
+    "lodash.isnumber",
+    "lodash.isplainobject",
+    "lodash.isstring",
+    "lodash.once",
+    "ms",
+    "semver"
+   ],
+   "dependsOnCount": 10,
+   "isDirect": true
+  },
+  {
+   "name": "supertest",
+   "version": "7.1.4",
+   "production": false,
+   "rank": 707,
+   "score": 0.018919,
+   "direct": 0,
+   "dependents": 0,
+   "dependentsRank": 707,
+   "prodRank": null,
+   "prodDependents": null,
+   "prodReachRank": null,
+   "roots": [
+    "supertest"
+   ],
+   "directDependents": [],
+   "dependsOn": [
+    "methods",
+    "superagent"
+   ],
+   "dependsOnCount": 2,
+   "isDirect": true
+  },
+  {
+   "name": "lodash",
+   "version": "4.17.21",
+   "production": true,
+   "rank": 707,
+   "score": 0.018919,
+   "direct": 0,
+   "dependents": 0,
+   "dependentsRank": 707,
+   "prodRank": 183,
+   "prodDependents": 0,
+   "prodReachRank": 183,
+   "roots": [
+    "lodash"
+   ],
+   "directDependents": [],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": true
+  },
+  {
+   "name": "nodemailer",
+   "version": "7.0.9",
+   "production": true,
+   "rank": 707,
+   "score": 0.018919,
+   "direct": 0,
+   "dependents": 0,
+   "dependentsRank": 707,
+   "prodRank": 183,
+   "prodDependents": 0,
+   "prodReachRank": 183,
+   "roots": [
+    "nodemailer"
+   ],
+   "directDependents": [],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": true
+  },
+  {
+   "name": "nodemon",
+   "version": "3.1.10",
+   "production": false,
+   "rank": 707,
+   "score": 0.018919,
+   "direct": 0,
+   "dependents": 0,
+   "dependentsRank": 707,
+   "prodRank": null,
+   "prodDependents": null,
+   "prodReachRank": null,
+   "roots": [
+    "nodemon"
+   ],
+   "directDependents": [],
+   "dependsOn": [
+    "chokidar",
+    "debug",
+    "ignore-by-default",
+    "minimatch",
+    "pstree.remy",
+    "semver",
+    "simple-update-notifier",
+    "supports-color",
+    "touch",
+    "undefsafe"
+   ],
+   "dependsOnCount": 10,
+   "isDirect": true
+  },
+  {
+   "name": "babel-loader",
+   "version": "10.0.0",
+   "production": false,
+   "rank": 707,
+   "score": 0.018919,
+   "direct": 0,
+   "dependents": 0,
+   "dependentsRank": 707,
+   "prodRank": null,
+   "prodDependents": null,
+   "prodReachRank": null,
+   "roots": [
+    "babel-loader"
+   ],
+   "directDependents": [],
+   "dependsOn": [
+    "find-up"
+   ],
+   "dependsOnCount": 1,
+   "isDirect": true
+  },
+  {
+   "name": "axios",
+   "version": "1.12.2",
+   "production": true,
+   "rank": 707,
+   "score": 0.018919,
+   "direct": 0,
+   "dependents": 0,
+   "dependentsRank": 707,
+   "prodRank": 183,
+   "prodDependents": 0,
+   "prodReachRank": 183,
+   "roots": [
+    "axios"
+   ],
+   "directDependents": [],
+   "dependsOn": [
+    "follow-redirects",
+    "form-data",
+    "proxy-from-env"
+   ],
+   "dependsOnCount": 3,
+   "isDirect": true
+  },
+  {
+   "name": "prettier",
+   "version": "3.6.2",
+   "production": false,
+   "rank": 707,
+   "score": 0.018919,
+   "direct": 0,
+   "dependents": 0,
+   "dependentsRank": 707,
+   "prodRank": null,
+   "prodDependents": null,
+   "prodReachRank": null,
+   "roots": [
+    "prettier"
+   ],
+   "directDependents": [],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": true
+  },
+  {
+   "name": "react-dom",
+   "version": "19.2.0",
+   "production": true,
+   "rank": 707,
+   "score": 0.018919,
+   "direct": 0,
+   "dependents": 0,
+   "dependentsRank": 707,
+   "prodRank": 183,
+   "prodDependents": 0,
+   "prodReachRank": 183,
+   "roots": [
+    "react-dom"
+   ],
+   "directDependents": [],
+   "dependsOn": [
+    "scheduler"
+   ],
+   "dependsOnCount": 1,
+   "isDirect": true
+  },
+  {
+   "name": "next",
+   "version": "16.1.6",
+   "production": true,
+   "rank": 707,
+   "score": 0.018919,
+   "direct": 0,
+   "dependents": 0,
+   "dependentsRank": 707,
+   "prodRank": 183,
+   "prodDependents": 0,
+   "prodReachRank": 183,
+   "roots": [
+    "next"
+   ],
+   "directDependents": [],
+   "dependsOn": [
+    "@next/env",
+    "@next/swc-darwin-arm64",
+    "@next/swc-darwin-x64",
+    "@next/swc-linux-arm64-gnu",
+    "@next/swc-linux-arm64-musl",
+    "@next/swc-linux-x64-gnu",
+    "@next/swc-linux-x64-musl",
+    "@next/swc-win32-arm64-msvc",
+    "@next/swc-win32-x64-msvc",
+    "@swc/helpers",
+    "baseline-browser-mapping",
+    "caniuse-lite"
+   ],
+   "dependsOnCount": 15,
+   "isDirect": true
+  },
+  {
+   "name": "zod",
+   "version": "4.1.12",
+   "production": true,
+   "rank": 707,
+   "score": 0.018919,
+   "direct": 0,
+   "dependents": 0,
+   "dependentsRank": 707,
+   "prodRank": 183,
+   "prodDependents": 0,
+   "prodReachRank": 183,
+   "roots": [
+    "zod"
+   ],
+   "directDependents": [],
+   "dependsOn": [],
+   "dependsOnCount": 0,
+   "isDirect": true
+  }
+ ]
+}

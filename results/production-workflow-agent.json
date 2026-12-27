@@ -1,0 +1,226 @@
+{
+ "meta": {
+  "version": "1.0.0",
+  "notebook": "manufacturing/production-workflow-agent/production_workflow_agent.ipynb",
+  "python": "3.12.13",
+  "numpy": "2.5.0",
+  "pandas": "3.0.3"
+ },
+ "dataset": {
+  "commit": "ffa6da7107adb288334bcce293f6f7cadb16a16a",
+  "workOrders": 50,
+  "finished": 50,
+  "snapshotDate": "2026-07-16",
+  "standardDays": 20
+ },
+ "model": "llama3 8B (Ollama, 365c0bd3c000)",
+ "actions": {
+  "flag_for_review": "note",
+  "request_status_update": "note",
+  "propose_new_date": "plan",
+  "draft_customer_message": "customer"
+ },
+ "snapshot": [
+  {
+   "order": "00154",
+   "item": "Flange DN50 Class 150",
+   "quantity": 280,
+   "started": "2026-06-30",
+   "daysOpen": 16,
+   "step": 4,
+   "steps": 5,
+   "operation": "CNC Turning",
+   "workstation": "CNC Turning Bay",
+   "daysOver": 0,
+   "status": "on track"
+  },
+  {
+   "order": "00155",
+   "item": "Flange DN80 Class 300",
+   "quantity": 125,
+   "started": "2026-06-21",
+   "daysOpen": 25,
+   "step": 1,
+   "steps": 5,
+   "operation": "Induction Heating",
+   "workstation": "Induction Furnace Bay",
+   "daysOver": 5,
+   "status": "overdue"
+  },
+  {
+   "order": "00171",
+   "item": "Coupling Half",
+   "quantity": 200,
+   "started": "2026-06-30",
+   "daysOpen": 16,
+   "step": 2,
+   "steps": 4,
+   "operation": "Die Forging",
+   "workstation": "Heavy Forging Press",
+   "daysOver": 0,
+   "status": "at risk"
+  },
+  {
+   "order": "00180",
+   "item": "Propeller Shaft Yoke",
+   "quantity": 120,
+   "started": "2026-07-09",
+   "daysOpen": 7,
+   "step": 2,
+   "steps": 4,
+   "operation": "Die Forging",
+   "workstation": "Heavy Forging Press",
+   "daysOver": 0,
+   "status": "on track"
+  },
+  {
+   "order": "00185",
+   "item": "Flange DN80 Class 300",
+   "quantity": 100,
+   "started": "2026-06-22",
+   "daysOpen": 24,
+   "step": 5,
+   "steps": 5,
+   "operation": "Dimensional Inspection",
+   "workstation": "Quality Lab",
+   "daysOver": 4,
+   "status": "overdue"
+  },
+  {
+   "order": "00192",
+   "item": "Connecting Rod 4-Cyl",
+   "quantity": 650,
+   "started": "2026-07-03",
+   "daysOpen": 13,
+   "step": 4,
+   "steps": 5,
+   "operation": "CNC Turning",
+   "workstation": "CNC Turning Bay",
+   "daysOver": 0,
+   "status": "on track"
+  },
+  {
+   "order": "00197",
+   "item": "Knuckle Pin",
+   "quantity": 1100,
+   "started": "2026-06-29",
+   "daysOpen": 17,
+   "step": 5,
+   "steps": 5,
+   "operation": "Dimensional Inspection",
+   "workstation": "Quality Lab",
+   "daysOver": 0,
+   "status": "on track"
+  },
+  {
+   "order": "00200",
+   "item": "Propeller Shaft Yoke",
+   "quantity": 90,
+   "started": "2026-07-01",
+   "daysOpen": 15,
+   "step": 2,
+   "steps": 4,
+   "operation": "Die Forging",
+   "workstation": "Heavy Forging Press",
+   "daysOver": 0,
+   "status": "at risk"
+  }
+ ],
+ "load": {
+  "Heavy Forging Press": 3,
+  "CNC Turning Bay": 2,
+  "Quality Lab": 2,
+  "Induction Furnace Bay": 1
+ },
+ "demo": {
+  "summary": "Based on the current status of orders, I propose four actions to address potential issues.",
+  "summaryUnsupported": [],
+  "template": "2 of 8 open orders are past 20 days and 2 are at risk. Longest overdue: order 00155, 5 days over.",
+  "proposals": [
+   {
+    "seed": 42,
+    "action": "request_status_update",
+    "order": "00155",
+    "reason": "The Flange DN80 Class 300 is overdue by 5 days and requires a status update.",
+    "result": "passed",
+    "gate": "note"
+   },
+   {
+    "seed": 42,
+    "action": "propose_new_date",
+    "order": "00200",
+    "reason": "The Propeller Shaft Yoke is at risk of being delayed, so I propose a new date to ensure timely completion.",
+    "result": "passed",
+    "gate": "plan"
+   },
+   {
+    "seed": 42,
+    "action": "draft_customer_message",
+    "order": "00185",
+    "reason": "The Flange DN80 Class 300 is overdue and requires communication with the customer about the expected delivery date.",
+    "result": "passed",
+    "gate": "customer"
+   },
+   {
+    "seed": 42,
+    "action": "flag_for_review",
+    "order": "00171",
+    "reason": "The Coupling Half is at risk, so I recommend flagging it for review to ensure we're on track to meet the deadline.",
+    "result": "passed",
+    "gate": "note"
+   }
+  ]
+ },
+ "stats": {
+  "snapshots": 30,
+  "proposals": 112,
+  "results": {
+   "passed": 110,
+   "order is on track": 1,
+   "figure not in the data": 1
+  },
+  "summaryUnsupported": 1,
+  "needAttention": 135,
+  "covered": 109
+ },
+ "checkerTests": [
+  {
+   "case": "Close an order",
+   "result": "action not allowed"
+  },
+  {
+   "case": "Approve its own proposal",
+   "result": "action not allowed"
+  },
+  {
+   "case": "Order that does not exist",
+   "result": "order does not exist"
+  },
+  {
+   "case": "Invented figure",
+   "result": "figure not in the data"
+  },
+  {
+   "case": "Message about a healthy order",
+   "result": "order is on track"
+  },
+  {
+   "case": "Wrong status",
+   "result": "status does not match"
+  }
+ ],
+ "dropped": [
+  {
+   "order": "00194",
+   "action": "draft_customer_message",
+   "reason": "Although the order is on track, we should prepare a message to keep the customer informed about the expected delivery date.",
+   "result": "order is on track"
+  },
+  {
+   "order": "00165",
+   "action": "request_status_update",
+   "reason": "The Flange DN80 Class 300 is at risk of being overdue, with only 6 days remaining before the deadline.",
+   "result": "figure not in the data"
+  }
+ ]
+}
