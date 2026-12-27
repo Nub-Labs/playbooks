@@ -1,0 +1,723 @@
+{
+ "meta": {
+  "version": "1.0.0",
+  "notebook": "ecommerce/review-sentiment/review_sentiment.ipynb",
+  "python": "3.12.13",
+  "numpy": "2.5.0",
+  "pandas": "3.0.3"
+ },
+ "labelled": {
+  "sentences": 3000,
+  "vader": {
+   "Amazon products": {
+    "n": 1000,
+    "correct": 0.693,
+    "noSignal": 0.223,
+    "wrong": 0.084,
+    "complaintsFound": 0.544,
+    "complaintsCalledPositive": 0.152,
+    "complaintsNoSignal": 0.304,
+    "flaggedAreComplaints": 0.971429,
+    "matrix": {
+     "negative": {
+      "negative": 272,
+      "no signal": 152,
+      "positive": 76
+     },
+     "positive": {
+      "negative": 8,
+      "no signal": 71,
+      "positive": 421
+     }
+    }
+   },
+   "IMDb films": {
+    "n": 1000,
+    "correct": 0.692,
+    "noSignal": 0.18,
+    "wrong": 0.128,
+    "complaintsFound": 0.61,
+    "complaintsCalledPositive": 0.182,
+    "complaintsNoSignal": 0.208,
+    "flaggedAreComplaints": 0.891813,
+    "matrix": {
+     "negative": {
+      "negative": 305,
+      "no signal": 104,
+      "positive": 91
+     },
+     "positive": {
+      "negative": 37,
+      "no signal": 76,
+      "positive": 387
+     }
+    }
+   },
+   "Yelp restaurants": {
+    "n": 1000,
+    "correct": 0.646,
+    "noSignal": 0.245,
+    "wrong": 0.109,
+    "complaintsFound": 0.47,
+    "complaintsCalledPositive": 0.188,
+    "complaintsNoSignal": 0.342,
+    "flaggedAreComplaints": 0.94,
+    "matrix": {
+     "negative": {
+      "negative": 235,
+      "no signal": 171,
+      "positive": 94
+     },
+     "positive": {
+      "negative": 15,
+      "no signal": 74,
+      "positive": 411
+     }
+    }
+   },
+   "All": {
+    "n": 3000,
+    "correct": 0.677,
+    "noSignal": 0.216,
+    "wrong": 0.107,
+    "complaintsFound": 0.541333,
+    "complaintsCalledPositive": 0.174,
+    "complaintsNoSignal": 0.284667,
+    "flaggedAreComplaints": 0.931193,
+    "matrix": {
+     "negative": {
+      "negative": 812,
+      "no signal": 427,
+      "positive": 261
+     },
+     "positive": {
+      "negative": 60,
+      "no signal": 221,
+      "positive": 1219
+     }
+    }
+   }
+  },
+  "trained": {
+   "Amazon products": {
+    "correct": 0.846,
+    "complaintsFound": 0.842,
+    "flaggedAreComplaints": 0.84879
+   },
+   "IMDb films": {
+    "correct": 0.81,
+    "complaintsFound": 0.838,
+    "flaggedAreComplaints": 0.793561
+   },
+   "Yelp restaurants": {
+    "correct": 0.842,
+    "complaintsFound": 0.86,
+    "flaggedAreComplaints": 0.830116
+   },
+   "All": {
+    "correct": 0.832667,
+    "complaintsFound": 0.846667,
+    "flaggedAreComplaints": 0.823606
+   }
+  },
+  "difference": {
+   "diff": 0.155667,
+   "low": 0.135667,
+   "high": 0.175667
+  },
+  "missed": [
+   {
+    "text": "For a product that costs as much as this one does, I expect it to work far better and with greater ease than this thing does.",
+    "score": 0.7845,
+    "pred": "positive"
+   },
+   {
+    "text": "You have to hold the phone at a particular angle for the other party to hear you clearly.",
+    "score": 0.6597,
+    "pred": "positive"
+   },
+   {
+    "text": "The camera, although rated at an impressive 1.3 megapixels, renders images that fall well below expectations of such a relatively high resolution.",
+    "score": 0.6597,
+    "pred": "positive"
+   },
+   {
+    "text": "The loudspeaker option is great, the bumpers with the lights is very ... appealing.",
+    "score": 0.6249,
+    "pred": "positive"
+   },
+   {
+    "text": "It was an inexpensive piece, but I would still have expected better quality.",
+    "score": 0.5927,
+    "pred": "positive"
+   },
+   {
+    "text": "I really wanted the Plantronics 510 to be the right one, but it has too many issues for me.The good",
+    "score": 0.5927,
+    "pred": "positive"
+   },
+   {
+    "text": "I have to jiggle the plug to get it to line up right to get decent volume.",
+    "score": 0.0,
+    "pred": "no signal"
+   },
+   {
+    "text": "If the two were seperated by a mere 5+ ft I started to notice excessive static and garbled sound from the headset.",
+    "score": 0.0,
+    "pred": "no signal"
+   },
+   {
+    "text": "It clicks into place in a way that makes you wonder how long that mechanism would last.",
+    "score": 0.0,
+    "pred": "no signal"
+   },
+   {
+    "text": "I went on Motorola's website and followed all directions, but could not get it to pair again.",
+    "score": 0.0,
+    "pred": "no signal"
+   }
+  ],
+  "triage": {
+   "read": 100,
+   "of": 1000,
+   "complaintsVader": 100,
+   "complaintsRandom": 50.0
+  },
+  "examples": [
+   {
+    "text": "Because both ears are occupied, background is not distracting at all.",
+    "site": "Amazon products",
+    "label": 1,
+    "score": 0.2235,
+    "pred": "positive",
+    "trained": 0
+   },
+   {
+    "text": "That company is a joke.",
+    "site": "Amazon products",
+    "label": 0,
+    "score": 0.296,
+    "pred": "positive",
+    "trained": 0
+   },
+   {
+    "text": "This particular model would not work with my Motorola Q smartphone.",
+    "site": "Amazon products",
+    "label": 0,
+    "score": 0.0,
+    "pred": "no signal",
+    "trained": 0
+   },
+   {
+    "text": "NOT WHAT I WANTED.",
+    "site": "Amazon products",
+    "label": 0,
+    "score": 0.0,
+    "pred": "no signal",
+    "trained": 0
+   },
+   {
+    "text": "My only complaint is the standard sound volume is a little low even when turned up to 5(of 5)",
+    "site": "Amazon products",
+    "label": 0,
+    "score": -0.4601,
+    "pred": "negative",
+    "trained": 0
+   },
+   {
+    "text": "The shipping time was also very quick!",
+    "site": "Amazon products",
+    "label": 1,
+    "score": 0.0,
+    "pred": "no signal",
+    "trained": 1
+   },
+   {
+    "text": "I really like this product over the Motorola because it is allot clearer on the ear piece and the mic.",
+    "site": "Amazon products",
+    "label": 1,
+    "score": 0.4201,
+    "pred": "positive",
+    "trained": 0
+   },
+   {
+    "text": "What a piece of junk.. I lose more calls on this phone.",
+    "site": "Amazon products",
+    "label": 0,
+    "score": -0.4019,
+    "pred": "negative",
+    "trained": 0
+   },
+   {
+    "text": "Gets a signal when other Verizon phones won't.",
+    "site": "Amazon products",
+    "label": 1,
+    "score": 0.0,
+    "pred": "no signal",
+    "trained": 0
+   },
+   {
+    "text": "I had absolutely no problem with this headset linking to my 8530 Blackberry Curve!",
+    "site": "Amazon products",
+    "label": 1,
+    "score": 0.4804,
+    "pred": "positive",
+    "trained": 0
+   },
+   {
+    "text": "I received my orders well within the shipping timeframe, everything was in good working order and overall, I am very excited to have this source.",
+    "site": "Amazon products",
+    "label": 1,
+    "score": 0.7713,
+    "pred": "positive",
+    "trained": 1
+   },
+   {
+    "text": "Magical Help.",
+    "site": "Amazon products",
+    "label": 1,
+    "score": 0.4019,
+    "pred": "positive",
+    "trained": 0
+   },
+   {
+    "text": "Having trouble with volume.",
+    "site": "Amazon products",
+    "label": 0,
+    "score": -0.4019,
+    "pred": "negative",
+    "trained": 0
+   },
+   {
+    "text": "Nice headphones for the price and they work great!",
+    "site": "Amazon products",
+    "label": 1,
+    "score": 0.8016,
+    "pred": "positive",
+    "trained": 1
+   },
+   {
+    "text": "EXCELLENT SERVICE!!!!!!!!.",
+    "site": "Amazon products",
+    "label": 1,
+    "score": 0.7067,
+    "pred": "positive",
+    "trained": 1
+   },
+   {
+    "text": "I can hear while I'm driving in the car, and usually don't even have to put it on it's loudest setting.",
+    "site": "Amazon products",
+    "label": 1,
+    "score": 0.0,
+    "pred": "no signal",
+    "trained": 0
+   },
+   {
+    "text": "Bluetooth range is good - a few days ago I left my phone in the trunk, got a call, and carried the conversation without a hitch.",
+    "site": "Amazon products",
+    "label": 1,
+    "score": 0.4404,
+    "pred": "positive",
+    "trained": 1
+   },
+   {
+    "text": "These are fabulous!",
+    "site": "Amazon products",
+    "label": 1,
+    "score": 0.5707,
+    "pred": "positive",
+    "trained": 1
+   },
+   {
+    "text": "Sending it back.",
+    "site": "Amazon products",
+    "label": 0,
+    "score": 0.0,
+    "pred": "no signal",
+    "trained": 0
+   },
+   {
+    "text": "The reception through this headset is excellent.",
+    "site": "Amazon products",
+    "label": 1,
+    "score": 0.5719,
+    "pred": "positive",
+    "trained": 1
+   },
+   {
+    "text": "I don't think it would hold it too securly on your belt.",
+    "site": "Amazon products",
+    "label": 0,
+    "score": 0.0,
+    "pred": "no signal",
+    "trained": 0
+   },
+   {
+    "text": "Then a few days later the a puff of smoke came out of the phone while in use.",
+    "site": "Amazon products",
+    "label": 0,
+    "score": 0.0,
+    "pred": "no signal",
+    "trained": 0
+   },
+   {
+    "text": "There's a horrible tick sound in the background on all my calls that I have never experienced before.",
+    "site": "Amazon products",
+    "label": 0,
+    "score": -0.5423,
+    "pred": "negative",
+    "trained": 0
+   },
+   {
+    "text": "IT'S REALLY EASY.",
+    "site": "Amazon products",
+    "label": 1,
+    "score": 0.4927,
+    "pred": "positive",
+    "trained": 1
+   },
+   {
+    "text": "Product was excellent and works better than the verizon one and Boy was it cheaper!",
+    "site": "Amazon products",
+    "label": 1,
+    "score": 0.784,
+    "pred": "positive",
+    "trained": 1
+   },
+   {
+    "text": "I know that sounds funny, but to me it seemed like sketchy technology that wouldn't work well.Well, this one works great.",
+    "site": "Amazon products",
+    "label": 1,
+    "score": 0.8968,
+    "pred": "positive",
+    "trained": 1
+   },
+   {
+    "text": "All the other cases I've tried normally fall apart after a few months but this one seems to be in for the long haul.",
+    "site": "Amazon products",
+    "label": 1,
+    "score": 0.0,
+    "pred": "no signal",
+    "trained": 1
+   },
+   {
+    "text": "Its reception is very very poor.",
+    "site": "Amazon products",
+    "label": 0,
+    "score": -0.5678,
+    "pred": "negative",
+    "trained": 0
+   },
+   {
+    "text": "Works fine.",
+    "site": "Amazon products",
+    "label": 1,
+    "score": 0.2023,
+    "pred": "positive",
+    "trained": 1
+   },
+   {
+    "text": "Piece of trash.",
+    "site": "Amazon products",
+    "label": 0,
+    "score": 0.0,
+    "pred": "no signal",
+    "trained": 0
+   },
+   {
+    "text": "I only used it two days, and it wasn't always easy to hear with.",
+    "site": "Amazon products",
+    "label": 0,
+    "score": -0.3412,
+    "pred": "negative",
+    "trained": 0
+   },
+   {
+    "text": "Great choice!",
+    "site": "Amazon products",
+    "label": 1,
+    "score": 0.6588,
+    "pred": "positive",
+    "trained": 1
+   },
+   {
+    "text": "This is a great deal.",
+    "site": "Amazon products",
+    "label": 1,
+    "score": 0.6249,
+    "pred": "positive",
+    "trained": 1
+   },
+   {
+    "text": "The phone gets EXTREMELY HOT!",
+    "site": "Amazon products",
+    "label": 0,
+    "score": 0.0,
+    "pred": "no signal",
+    "trained": 1
+   },
+   {
+    "text": "AMAZON SUCKS.",
+    "site": "Amazon products",
+    "label": 0,
+    "score": -0.2023,
+    "pred": "negative",
+    "trained": 0
+   },
+   {
+    "text": "The battery works great!",
+    "site": "Amazon products",
+    "label": 1,
+    "score": 0.6588,
+    "pred": "positive",
+    "trained": 1
+   },
+   {
+    "text": "horrible, had to switch 3 times.",
+    "site": "Amazon products",
+    "label": 0,
+    "score": -0.5423,
+    "pred": "negative",
+    "trained": 0
+   },
+   {
+    "text": "Just does not work.",
+    "site": "Amazon products",
+    "label": 0,
+    "score": 0.0,
+    "pred": "no signal",
+    "trained": 0
+   },
+   {
+    "text": "best bluetooth on the market.",
+    "site": "Amazon products",
+    "label": 1,
+    "score": 0.6369,
+    "pred": "positive",
+    "trained": 1
+   },
+   {
+    "text": "none of the new ones have ever quite worked properly.",
+    "site": "Amazon products",
+    "label": 0,
+    "score": 0.0,
+    "pred": "no signal",
+    "trained": 0
+   },
+   {
+    "text": "Its the best headset I have used.",
+    "site": "Amazon products",
+    "label": 1,
+    "score": 0.6369,
+    "pred": "positive",
+    "trained": 1
+   },
+   {
+    "text": "AFTER ARGUING WITH VERIZON REGARDING THE DROPPED CALLS WE RETURNED THE PHONES AFTER TWO DAYS.",
+    "site": "Amazon products",
+    "label": 0,
+    "score": -0.4588,
+    "pred": "negative",
+    "trained": 0
+   },
+   {
+    "text": "I gave it 5 stars because of the sound quality.",
+    "site": "Amazon products",
+    "label": 1,
+    "score": 0.0,
+    "pred": "no signal",
+    "trained": 1
+   },
+   {
+    "text": "It is a joy to use.",
+    "site": "Amazon products",
+    "label": 1,
+    "score": 0.5859,
+    "pred": "positive",
+    "trained": 1
+   },
+   {
+    "text": "How stupid is that?",
+    "site": "Amazon products",
+    "label": 0,
+    "score": -0.5267,
+    "pred": "negative",
+    "trained": 0
+   },
+   {
+    "text": "Its well-designed and very sharp -- the blue is a very nice color.",
+    "site": "Amazon products",
+    "label": 1,
+    "score": 0.4754,
+    "pred": "positive",
+    "trained": 1
+   },
+   {
+    "text": "The text messaging feature is really tricky to use.",
+    "site": "Amazon products",
+    "label": 0,
+    "score": -0.2247,
+    "pred": "negative",
+    "trained": 1
+   },
+   {
+    "text": "It has a great camera thats 2MP, and the pics are nice and clear with great picture quality.",
+    "site": "Amazon products",
+    "label": 1,
+    "score": 0.9274,
+    "pred": "positive",
+    "trained": 1
+   },
+   {
+    "text": "Worked great!.",
+    "site": "Amazon products",
+    "label": 1,
+    "score": 0.6588,
+    "pred": "positive",
+    "trained": 1
+   },
+   {
+    "text": "Also, the phone doesn't seem to accept anything except CBR mp3s, preferably ripped by Windows Media Player.",
+    "site": "Amazon products",
+    "label": 0,
+    "score": -0.2924,
+    "pred": "negative",
+    "trained": 0
+   },
+   {
+    "text": "Also the area where my unit broke).- I'm not too fond of the magnetic strap.",
+    "site": "Amazon products",
+    "label": 0,
+    "score": -0.6377,
+    "pred": "negative",
+    "trained": 0
+   },
+   {
+    "text": "This is an excellent tool, especially when paired with your phone's auto-answer.",
+    "site": "Amazon products",
+    "label": 1,
+    "score": 0.5719,
+    "pred": "positive",
+    "trained": 1
+   },
+   {
+    "text": "Then I had to continue pairing it periodically since it somehow kept dropping.",
+    "site": "Amazon products",
+    "label": 0,
+    "score": 0.0,
+    "pred": "no signal",
+    "trained": 0
+   },
+   {
+    "text": "Do Not Buy for D807...wrongly advertised for D807.",
+    "site": "Amazon products",
+    "label": 0,
+    "score": 0.0,
+    "pred": "no signal",
+    "trained": 0
+   },
+   {
+    "text": "The worst piece of crap ever along with the Verizon customer service.",
+    "site": "Amazon products",
+    "label": 0,
+    "score": -0.7717,
+    "pred": "negative",
+    "trained": 0
+   },
+   {
+    "text": "Any ring tone..Overall good phone to buy..",
+    "site": "Amazon products",
+    "label": 1,
+    "score": 0.4404,
+    "pred": "positive",
+    "trained": 1
+   },
+   {
+    "text": "Buy a different phone - but not this.",
+    "site": "Amazon products",
+    "label": 0,
+    "score": 0.0,
+    "pred": "no signal",
+    "trained": 0
+   },
+   {
+    "text": "I checked everywhere and there is no feature for it which is really disappointing.",
+    "site": "Amazon products",
+    "label": 0,
+    "score": -0.6901,
+    "pred": "negative",
+    "trained": 0
+   },
+   {
+    "text": "This product is great... it makes working a lot easier I can go to the copier while waiting on hold for something.",
+    "site": "Amazon products",
+    "label": 1,
+    "score": 0.7845,
+    "pred": "positive",
+    "trained": 1
+   },
+   {
+    "text": "Phone falls out easily.",
+    "site": "Amazon products",
+    "label": 0,
+    "score": 0.34,
+    "pred": "positive",
+    "trained": 1
+   }
+  ]
+ },
+ "demo": {
+  "commit": "a27504733aa28268f42d3476bcb9ef7aaad93f85",
+  "reviews": 5000,
+  "uniqueComments": 59,
+  "uniqueTitles": 65,
+  "matchPurchase": 0.039,
+  "correlation": 0.733153,
+  "byStar": {
+   "1": -0.635467,
+   "2": -0.053043,
+   "3": 0.184755,
+   "4": 0.730999,
+   "5": 0.77223
+  },
+  "starCounts": {
+   "1": 150,
+   "2": 350,
+   "3": 750,
+   "4": 1500,
+   "5": 2250
+  }
+ },
+ "topics": [
+  {
+   "topic": "App or software",
+   "fragment": 2443,
+   "word": 465,
+   "falseMatches": 1978
+  },
+  {
+   "topic": "Battery",
+   "fragment": 421,
+   "word": 421,
+   "falseMatches": 0
+  },
+  {
+   "topic": "Price and value",
+   "fragment": 1368,
+   "word": 1368,
+   "falseMatches": 0
+  },
+  {
+   "topic": "Build quality",
+   "fragment": 2983,
+   "word": 2983,
+   "falseMatches": 0
+  },
+  {
+   "topic": "Connection",
+   "fragment": 365,
+   "word": 58,
+   "falseMatches": 307
+  }
+ ]
+}

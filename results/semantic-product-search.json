@@ -1,0 +1,5388 @@
+{
+ "meta": {
+  "version": "1.0.0",
+  "notebook": "ecommerce/semantic-product-search/semantic_product_search.ipynb",
+  "python": "3.12.13",
+  "numpy": "2.5.0",
+  "pandas": "3.0.3"
+ },
+ "catalogue": {
+  "commit": "a27504733aa28268f42d3476bcb9ef7aaad93f85",
+  "products": 291,
+  "categories": 15
+ },
+ "model": "all-MiniLM-L6-v2",
+ "judgements": {
+  "version": "1.0.0",
+  "judge": "Drafted with AI assistance from the product specifications, before any ranking was run. Not yet reviewed by an independent person.",
+  "rule": "Binary relevance. Each query states the rule used to decide which products count."
+ },
+ "counts": {
+  "intent": 24,
+  "attribute": 10,
+  "lookup": 8,
+  "none": 8
+ },
+ "overall": [
+  {
+   "system": "Keyword (TF-IDF)",
+   "ndcg": 0.544793,
+   "rr": 0.594643,
+   "top1": 0.5,
+   "recall": 0.615627
+  },
+  {
+   "system": "Keyword (BM25)",
+   "ndcg": 0.55109,
+   "rr": 0.588095,
+   "top1": 0.5,
+   "recall": 0.625151
+  },
+  {
+   "system": "Embeddings",
+   "ndcg": 0.731108,
+   "rr": 0.841695,
+   "top1": 0.738095,
+   "recall": 0.794463
+  },
+  {
+   "system": "Combined",
+   "ndcg": 0.675988,
+   "rr": 0.762594,
+   "top1": 0.690476,
+   "recall": 0.739418
+  }
+ ],
+ "byType": [
+  {
+   "system": "Keyword (TF-IDF)",
+   "intent": 0.29797,
+   "attribute": 0.823003,
+   "lookup": 0.9375
+  },
+  {
+   "system": "Keyword (BM25)",
+   "intent": 0.295114,
+   "attribute": 0.856305,
+   "lookup": 0.9375
+  },
+  {
+   "system": "Embeddings",
+   "intent": 0.691898,
+   "attribute": 0.683912,
+   "lookup": 0.907732
+  },
+  {
+   "system": "Combined",
+   "intent": 0.52277,
+   "attribute": 0.821408,
+   "lookup": 0.953866
+  }
+ ],
+ "differences": [
+  {
+   "type": "all",
+   "a": "Embeddings",
+   "b": "Keyword (BM25)",
+   "n": 42,
+   "diff": 0.180018,
+   "low": 0.066879,
+   "high": 0.293174
+  },
+  {
+   "type": "all",
+   "a": "Combined",
+   "b": "Keyword (BM25)",
+   "n": 42,
+   "diff": 0.124898,
+   "low": 0.06304,
+   "high": 0.188309
+  },
+  {
+   "type": "all",
+   "a": "Combined",
+   "b": "Embeddings",
+   "n": 42,
+   "diff": -0.05512,
+   "low": -0.138081,
+   "high": 0.021691
+  },
+  {
+   "type": "intent",
+   "a": "Embeddings",
+   "b": "Keyword (BM25)",
+   "n": 24,
+   "diff": 0.396785,
+   "low": 0.290196,
+   "high": 0.510328
+  },
+  {
+   "type": "intent",
+   "a": "Combined",
+   "b": "Keyword (BM25)",
+   "n": 24,
+   "diff": 0.227656,
+   "low": 0.153928,
+   "high": 0.311399
+  },
+  {
+   "type": "intent",
+   "a": "Combined",
+   "b": "Embeddings",
+   "n": 24,
+   "diff": -0.169128,
+   "low": -0.28011,
+   "high": -0.068645
+  },
+  {
+   "type": "attribute",
+   "a": "Embeddings",
+   "b": "Keyword (BM25)",
+   "n": 10,
+   "diff": -0.172393,
+   "low": -0.346321,
+   "high": -0.011518
+  },
+  {
+   "type": "attribute",
+   "a": "Combined",
+   "b": "Keyword (BM25)",
+   "n": 10,
+   "diff": -0.034897,
+   "low": -0.146126,
+   "high": 0.059367
+  },
+  {
+   "type": "attribute",
+   "a": "Combined",
+   "b": "Embeddings",
+   "n": 10,
+   "diff": 0.137496,
+   "low": 0.060167,
+   "high": 0.222627
+  },
+  {
+   "type": "lookup",
+   "a": "Embeddings",
+   "b": "Keyword (BM25)",
+   "n": 8,
+   "diff": -0.029768,
+   "low": -0.184535,
+   "high": 0.141366
+  },
+  {
+   "type": "lookup",
+   "a": "Combined",
+   "b": "Keyword (BM25)",
+   "n": 8,
+   "diff": 0.016366,
+   "low": 0.0,
+   "high": 0.049099
+  },
+  {
+   "type": "lookup",
+   "a": "Combined",
+   "b": "Embeddings",
+   "n": 8,
+   "diff": 0.046134,
+   "low": -0.092268,
+   "high": 0.184535
+  }
+ ],
+ "original": {
+  "Keyword (TF-IDF)": {
+   "category": 5,
+   "relevantProduct": 3
+  },
+  "Keyword (BM25)": {
+   "category": 4,
+   "relevantProduct": 2
+  },
+  "Embeddings": {
+   "category": 10,
+   "relevantProduct": 9
+  },
+  "Combined": {
+   "category": 9,
+   "relevantProduct": 7
+  }
+ },
+ "negatives": {
+  "auc": 0.916667,
+  "lowestAnswerable": 0.253325,
+  "highestUnanswerable": 0.485285,
+  "answerableBelowHighestUnanswerable": 20,
+  "answerable": 42,
+  "keywordReturnedSomething": 6
+ },
+ "queries": [
+  {
+   "query": "headphones for a noisy open office",
+   "type": "intent",
+   "rule": "Over-ear or headset with active noise cancellation",
+   "relevantCount": 5,
+   "results": {
+    "Keyword (BM25)": [
+     {
+      "name": "Sennheiser HD 660S2 Open-Back Headphones",
+      "category": "Audio",
+      "score": 12.60117,
+      "relevant": false
+     },
+     {
+      "name": "APC UPS 600VA Surge Protector Battery Backup",
+      "category": "Accessories",
+      "score": 8.615104,
+      "relevant": false
+     },
+     {
+      "name": "Bose QuietComfort Ultra Headphones",
+      "category": "Audio",
+      "score": 5.654647,
+      "relevant": true
+     },
+     {
+      "name": "Sony WH-CH720N Lightweight ANC Headphones",
+      "category": "Audio",
+      "score": 5.654647,
+      "relevant": true
+     },
+     {
+      "name": "Sony WH-1000XM5 Wireless Headphones",
+      "category": "Audio",
+      "score": 5.636622,
+      "relevant": true
+     }
+    ],
+    "Embeddings": [
+     {
+      "name": "Sony WH-1000XM5 Wireless Headphones",
+      "category": "Audio",
+      "score": 0.502565,
+      "relevant": true
+     },
+     {
+      "name": "Sennheiser HD 660S2 Open-Back Headphones",
+      "category": "Audio",
+      "score": 0.451807,
+      "relevant": false
+     },
+     {
+      "name": "Sony WH-CH720N Lightweight ANC Headphones",
+      "category": "Audio",
+      "score": 0.449422,
+      "relevant": true
+     },
+     {
+      "name": "Bose QuietComfort Ultra Headphones",
+      "category": "Audio",
+      "score": 0.447632,
+      "relevant": true
+     },
+     {
+      "name": "Bose QuietComfort Earbuds II",
+      "category": "Audio",
+      "score": 0.445955,
+      "relevant": false
+     }
+    ],
+    "Combined": [
+     {
+      "name": "Sennheiser HD 660S2 Open-Back Headphones",
+      "category": "Audio",
+      "score": 0.032522,
+      "relevant": false
+     },
+     {
+      "name": "Sony WH-1000XM5 Wireless Headphones",
+      "category": "Audio",
+      "score": 0.031778,
+      "relevant": true
+     },
+     {
+      "name": "Bose QuietComfort Ultra Headphones",
+      "category": "Audio",
+      "score": 0.031498,
+      "relevant": true
+     },
+     {
+      "name": "Sony WH-CH720N Lightweight ANC Headphones",
+      "category": "Audio",
+      "score": 0.031498,
+      "relevant": true
+     },
+     {
+      "name": "BenQ GW2785TC 27\" FHD IPS USB-C",
+      "category": "Monitors",
+      "score": 0.028139,
+      "relevant": false
+     }
+    ]
+   },
+   "ndcg": {
+    "Keyword (BM25)": 0.553847,
+    "Embeddings": 0.752848,
+    "Combined": 0.650446
+   }
+  },
+  {
+   "query": "silent keyboard for an open plan office",
+   "type": "intent",
+   "rule": "Membrane, scissor or quiet-switch keyboards",
+   "relevantCount": 5,
+   "results": {
+    "Keyword (BM25)": [
+     {
+      "name": "Razer Pro Click Mini Wireless Mouse",
+      "category": "Mice",
+      "score": 10.011411,
+      "relevant": false
+     },
+     {
+      "name": "Logitech Lift Vertical Ergonomic Mouse",
+      "category": "Mice",
+      "score": 9.312105,
+      "relevant": false
+     },
+     {
+      "name": "TP-Link TL-SG108 8-Port Gigabit Switch",
+      "category": "Networking",
+      "score": 9.107582,
+      "relevant": false
+     },
+     {
+      "name": "APC UPS 600VA Surge Protector Battery Backup",
+      "category": "Accessories",
+      "score": 8.615104,
+      "relevant": false
+     },
+     {
+      "name": "Keychron C3 Pro TKL Wired Keyboard",
+      "category": "Keyboards",
+      "score": 7.66509,
+      "relevant": false
+     }
+    ],
+    "Embeddings": [
+     {
+      "name": "Microsoft Sculpt Ergonomic Desktop Keyboard",
+      "category": "Keyboards",
+      "score": 0.402544,
+      "relevant": true
+     },
+     {
+      "name": "Keychron Q1 Pro 75% QMK Keyboard",
+      "category": "Keyboards",
+      "score": 0.388345,
+      "relevant": false
+     },
+     {
+      "name": "Microsoft Surface Laptop 5 15\" (i7-1265U)",
+      "category": "Laptops",
+      "score": 0.359053,
+      "relevant": false
+     },
+     {
+      "name": "SteelSeries Apex Pro TKL Gen 3 Wireless",
+      "category": "Keyboards",
+      "score": 0.357892,
+      "relevant": false
+     },
+     {
+      "name": "Logitech MX Mechanical Full-Size",
+      "category": "Keyboards",
+      "score": 0.357809,
+      "relevant": true
+     }
+    ],
+    "Combined": [
+     {
+      "name": "Microsoft Sculpt Ergonomic Desktop Keyboard",
+      "category": "Keyboards",
+      "score": 0.031545,
+      "relevant": true
+     },
+     {
+      "name": "Razer Pro Click Mini Wireless Mouse",
+      "category": "Mice",
+      "score": 0.029052,
+      "relevant": false
+     },
+     {
+      "name": "Keychron C3 Pro TKL Wired Keyboard",
+      "category": "Keyboards",
+      "score": 0.028898,
+      "relevant": false
+     },
+     {
+      "name": "Lenovo ThinkPad E14 Gen 5 (Ryzen 5 7530U)",
+      "category": "Laptops",
+      "score": 0.028595,
+      "relevant": false
+     },
+     {
+      "name": "Logitech Lift Vertical Ergonomic Mouse",
+      "category": "Mice",
+      "score": 0.028177,
+      "relevant": false
+     }
+    ]
+   },
+   "ndcg": {
+    "Keyword (BM25)": 0.120811,
+    "Embeddings": 0.583419,
+    "Combined": 0.539297
+   }
+  },
+  {
+   "query": "mouse that reduces strain on the hand",
+   "type": "intent",
+   "rule": "Sold for wrist comfort or an upright or sculpted grip; gaming mice excluded",
+   "relevantCount": 5,
+   "results": {
+    "Keyword (BM25)": [
+     {
+      "name": "Microsoft Sculpt Ergonomic Desktop Keyboard",
+      "category": "Keyboards",
+      "score": 12.170634,
+      "relevant": false
+     },
+     {
+      "name": "Logitech Lift Vertical Ergonomic Mouse",
+      "category": "Mice",
+      "score": 11.122961,
+      "relevant": true
+     },
+     {
+      "name": "Razer DeathAdder V3 HyperSpeed Wireless",
+      "category": "Mice",
+      "score": 7.838268,
+      "relevant": false
+     },
+     {
+      "name": "Logitech MX Ergo Plus Wireless Trackball",
+      "category": "Mice",
+      "score": 7.380101,
+      "relevant": true
+     },
+     {
+      "name": "Corsair Scimitar Elite RGB Wireless MMO Mouse",
+      "category": "Mice",
+      "score": 6.474411,
+      "relevant": false
+     }
+    ],
+    "Embeddings": [
+     {
+      "name": "Logitech Lift Vertical Ergonomic Mouse",
+      "category": "Mice",
+      "score": 0.596044,
+      "relevant": true
+     },
+     {
+      "name": "Logitech MX Ergo Plus Wireless Trackball",
+      "category": "Mice",
+      "score": 0.53779,
+      "relevant": true
+     },
+     {
+      "name": "Microsoft Arc Mouse Bluetooth Foldable",
+      "category": "Mice",
+      "score": 0.460726,
+      "relevant": true
+     },
+     {
+      "name": "Razer DeathAdder V3 HyperSpeed Wireless",
+      "category": "Mice",
+      "score": 0.454894,
+      "relevant": false
+     },
+     {
+      "name": "Logitech MX Master 3S Wireless Mouse",
+      "category": "Mice",
+      "score": 0.45161,
+      "relevant": true
+     }
+    ],
+    "Combined": [
+     {
+      "name": "Logitech Lift Vertical Ergonomic Mouse",
+      "category": "Mice",
+      "score": 0.032522,
+      "relevant": true
+     },
+     {
+      "name": "Logitech MX Ergo Plus Wireless Trackball",
+      "category": "Mice",
+      "score": 0.031754,
+      "relevant": true
+     },
+     {
+      "name": "Razer DeathAdder V3 HyperSpeed Wireless",
+      "category": "Mice",
+      "score": 0.031498,
+      "relevant": false
+     },
+     {
+      "name": "Microsoft Sculpt Ergonomic Desktop Keyboard",
+      "category": "Keyboards",
+      "score": 0.030679,
+      "relevant": false
+     },
+     {
+      "name": "Microsoft Arc Mouse Bluetooth Foldable",
+      "category": "Mice",
+      "score": 0.030579,
+      "relevant": true
+     }
+    ]
+   },
+   "ndcg": {
+    "Keyword (BM25)": 0.467048,
+    "Embeddings": 0.853932,
+    "Combined": 0.786449
+   }
+  },
+  {
+   "query": "camera for recording YouTube tutorials",
+   "type": "intent",
+   "rule": "Creator cameras and 4K webcams",
+   "relevantCount": 6,
+   "results": {
+    "Keyword (BM25)": [
+     {
+      "name": "Arlo Pro 5S 2K Outdoor Camera (2-Pack)",
+      "category": "Smart Home",
+      "score": 7.322449,
+      "relevant": false
+     },
+     {
+      "name": "WD Red Pro 8TB NAS Hard Drive",
+      "category": "Drives & Storage",
+      "score": 6.31831,
+      "relevant": false
+     },
+     {
+      "name": "Canon EOS R50 Content Creator Kit",
+      "category": "Cameras",
+      "score": 4.837865,
+      "relevant": true
+     },
+     {
+      "name": "Razer BlackShark V2 Pro (2023) Wireless",
+      "category": "Audio",
+      "score": 4.405355,
+      "relevant": false
+     },
+     {
+      "name": "Google Nest Hub Max (2nd Gen)",
+      "category": "Smart Home",
+      "score": 4.234387,
+      "relevant": false
+     }
+    ],
+    "Embeddings": [
+     {
+      "name": "Elgato Facecam Pro 4K Streaming Webcam",
+      "category": "Cameras",
+      "score": 0.430468,
+      "relevant": true
+     },
+     {
+      "name": "Sony ZV-E1 Full-Frame Vlogging Camera",
+      "category": "Cameras",
+      "score": 0.419936,
+      "relevant": true
+     },
+     {
+      "name": "Logitech C922 Pro Stream 1080p Webcam",
+      "category": "Cameras",
+      "score": 0.415411,
+      "relevant": false
+     },
+     {
+      "name": "GoPro HERO12 Black",
+      "category": "Cameras",
+      "score": 0.388278,
+      "relevant": false
+     },
+     {
+      "name": "Canon EOS R50 Content Creator Kit",
+      "category": "Cameras",
+      "score": 0.384903,
+      "relevant": true
+     }
+    ],
+    "Combined": [
+     {
+      "name": "Canon EOS R50 Content Creator Kit",
+      "category": "Cameras",
+      "score": 0.031258,
+      "relevant": true
+     },
+     {
+      "name": "Arlo Pro 5S 2K Outdoor Camera (2-Pack)",
+      "category": "Smart Home",
+      "score": 0.030679,
+      "relevant": false
+     },
+     {
+      "name": "GoPro HERO12 Black",
+      "category": "Cameras",
+      "score": 0.030331,
+      "relevant": false
+     },
+     {
+      "name": "Sony ZV-E1 Full-Frame Vlogging Camera",
+      "category": "Cameras",
+      "score": 0.030018,
+      "relevant": true
+     },
+     {
+      "name": "Elgato Facecam Pro 4K Streaming Webcam",
+      "category": "Cameras",
+      "score": 0.02938,
+      "relevant": true
+     }
+    ]
+   },
+   "ndcg": {
+    "Keyword (BM25)": 0.151301,
+    "Embeddings": 0.711453,
+    "Combined": 0.549989
+   }
+  },
+  {
+   "query": "laptop with all-day battery for students",
+   "type": "intent",
+   "rule": "12 hours or more, under 1,350 dollars",
+   "relevantCount": 7,
+   "results": {
+    "Keyword (BM25)": [
+     {
+      "name": "HP M32f 32\" FHD IPS",
+      "category": "Monitors",
+      "score": 11.296695,
+      "relevant": false
+     },
+     {
+      "name": "Microsoft Surface Laptop 5 15\" (i7-1265U)",
+      "category": "Laptops",
+      "score": 9.425738,
+      "relevant": false
+     },
+     {
+      "name": "GoPro HERO12 Black + Volta Battery Grip Bundle",
+      "category": "Cameras",
+      "score": 8.720944,
+      "relevant": false
+     },
+     {
+      "name": "HP Envy x360 14\" (Ryzen 7 7730U)",
+      "category": "Laptops",
+      "score": 8.12737,
+      "relevant": true
+     },
+     {
+      "name": "LG Gram 14 (i7-1360P)",
+      "category": "Laptops",
+      "score": 8.123499,
+      "relevant": true
+     }
+    ],
+    "Embeddings": [
+     {
+      "name": "Lenovo IdeaPad Slim 5 (i5-12450H)",
+      "category": "Laptops",
+      "score": 0.50244,
+      "relevant": true
+     },
+     {
+      "name": "Lenovo ThinkPad X1 Carbon Gen 12 (i7-1365U)",
+      "category": "Laptops",
+      "score": 0.48306,
+      "relevant": false
+     },
+     {
+      "name": "ASUS VivoBook 15 (Ryzen 7 7730U)",
+      "category": "Laptops",
+      "score": 0.478094,
+      "relevant": false
+     },
+     {
+      "name": "LG Gram 14 (i7-1360P)",
+      "category": "Laptops",
+      "score": 0.454923,
+      "relevant": true
+     },
+     {
+      "name": "Apple MacBook Air 13\" M3",
+      "category": "Laptops",
+      "score": 0.453375,
+      "relevant": true
+     }
+    ],
+    "Combined": [
+     {
+      "name": "Lenovo IdeaPad Slim 5 (i5-12450H)",
+      "category": "Laptops",
+      "score": 0.031545,
+      "relevant": true
+     },
+     {
+      "name": "Lenovo ThinkPad X1 Carbon Gen 12 (i7-1365U)",
+      "category": "Laptops",
+      "score": 0.031054,
+      "relevant": false
+     },
+     {
+      "name": "LG Gram 14 (i7-1360P)",
+      "category": "Laptops",
+      "score": 0.03101,
+      "relevant": true
+     },
+     {
+      "name": "HP Envy x360 14\" (Ryzen 7 7730U)",
+      "category": "Laptops",
+      "score": 0.029911,
+      "relevant": true
+     },
+     {
+      "name": "HP Pavilion 15 (i5-1335U)",
+      "category": "Laptops",
+      "score": 0.02885,
+      "relevant": false
+     }
+    ]
+   },
+   "ndcg": {
+    "Keyword (BM25)": 0.322632,
+    "Embeddings": 0.579053,
+    "Combined": 0.622323
+   }
+  },
+  {
+   "query": "webcam that makes you look good on Zoom",
+   "type": "intent",
+   "rule": "All webcams",
+   "relevantCount": 5,
+   "results": {
+    "Keyword (BM25)": [
+     {
+      "name": "Logitech C922 Pro Stream 1080p Webcam",
+      "category": "Cameras",
+      "score": 9.568054,
+      "relevant": true
+     },
+     {
+      "name": "Logitech Brio 500 1080p Webcam",
+      "category": "Cameras",
+      "score": 9.348767,
+      "relevant": true
+     },
+     {
+      "name": "Logitech MX Brio 4K Ultra HD Webcam",
+      "category": "Cameras",
+      "score": 8.940026,
+      "relevant": true
+     },
+     {
+      "name": "Samsung ViewFinity S9 27\" 5K IPS",
+      "category": "Monitors",
+      "score": 5.96599,
+      "relevant": false
+     },
+     {
+      "name": "Jabra Evolve2 Buds UC Wireless Earbuds",
+      "category": "Audio",
+      "score": 5.399558,
+      "relevant": false
+     }
+    ],
+    "Embeddings": [
+     {
+      "name": "Elgato Facecam Pro 4K Streaming Webcam",
+      "category": "Cameras",
+      "score": 0.548239,
+      "relevant": true
+     },
+     {
+      "name": "Logitech C922 Pro Stream 1080p Webcam",
+      "category": "Cameras",
+      "score": 0.537576,
+      "relevant": true
+     },
+     {
+      "name": "Logitech Brio 500 1080p Webcam",
+      "category": "Cameras",
+      "score": 0.520198,
+      "relevant": true
+     },
+     {
+      "name": "Samsung ViewFinity S9 27\" 5K IPS",
+      "category": "Monitors",
+      "score": 0.490889,
+      "relevant": false
+     },
+     {
+      "name": "Logitech MX Brio 4K Ultra HD Webcam",
+      "category": "Cameras",
+      "score": 0.478371,
+      "relevant": true
+     }
+    ],
+    "Combined": [
+     {
+      "name": "Logitech C922 Pro Stream 1080p Webcam",
+      "category": "Cameras",
+      "score": 0.032522,
+      "relevant": true
+     },
+     {
+      "name": "Logitech Brio 500 1080p Webcam",
+      "category": "Cameras",
+      "score": 0.032002,
+      "relevant": true
+     },
+     {
+      "name": "Logitech MX Brio 4K Ultra HD Webcam",
+      "category": "Cameras",
+      "score": 0.031258,
+      "relevant": true
+     },
+     {
+      "name": "Samsung ViewFinity S9 27\" 5K IPS",
+      "category": "Monitors",
+      "score": 0.03125,
+      "relevant": false
+     },
+     {
+      "name": "Elgato Facecam Pro 4K Streaming Webcam",
+      "category": "Cameras",
+      "score": 0.030478,
+      "relevant": true
+     }
+    ]
+   },
+   "ndcg": {
+    "Keyword (BM25)": 0.722727,
+    "Embeddings": 0.974743,
+    "Combined": 0.966985
+   }
+  },
+  {
+   "query": "keyboard that is good for people with arthritis",
+   "type": "intent",
+   "rule": "The only ergonomic split keyboard",
+   "relevantCount": 1,
+   "results": {
+    "Keyword (BM25)": [
+     {
+      "name": "Lenovo ThinkPad T14s Gen 4 AMD (Ryzen 7 PRO 7840U)",
+      "category": "Laptops",
+      "score": 7.887089,
+      "relevant": false
+     },
+     {
+      "name": "Bellroy Classic Backpack Compact (20L)",
+      "category": "Accessories",
+      "score": 5.105885,
+      "relevant": false
+     },
+     {
+      "name": "BenQ MOBIUZ EX270QM 27\" QHD 240Hz",
+      "category": "Monitors",
+      "score": 4.804897,
+      "relevant": false
+     },
+     {
+      "name": "3M Anti-Glare Privacy Filter 27\" (16:9)",
+      "category": "Accessories",
+      "score": 4.74041,
+      "relevant": false
+     },
+     {
+      "name": "Microsoft Sculpt Ergonomic Desktop Keyboard",
+      "category": "Keyboards",
+      "score": 4.273808,
+      "relevant": true
+     }
+    ],
+    "Embeddings": [
+     {
+      "name": "Microsoft Sculpt Ergonomic Desktop Keyboard",
+      "category": "Keyboards",
+      "score": 0.558781,
+      "relevant": true
+     },
+     {
+      "name": "Logitech K850 Multi-Device Wireless Keyboard",
+      "category": "Keyboards",
+      "score": 0.506394,
+      "relevant": false
+     },
+     {
+      "name": "Keychron C3 Pro TKL Wired Keyboard",
+      "category": "Keyboards",
+      "score": 0.452773,
+      "relevant": false
+     },
+     {
+      "name": "Keychron Q1 Pro 75% QMK Keyboard",
+      "category": "Keyboards",
+      "score": 0.448475,
+      "relevant": false
+     },
+     {
+      "name": "Keychron Q3 Max QMK TKL Keyboard",
+      "category": "Keyboards",
+      "score": 0.444093,
+      "relevant": false
+     }
+    ],
+    "Combined": [
+     {
+      "name": "Microsoft Sculpt Ergonomic Desktop Keyboard",
+      "category": "Keyboards",
+      "score": 0.031778,
+      "relevant": true
+     },
+     {
+      "name": "Logitech K850 Multi-Device Wireless Keyboard",
+      "category": "Keyboards",
+      "score": 0.031054,
+      "relevant": false
+     },
+     {
+      "name": "Keychron C3 Pro TKL Wired Keyboard",
+      "category": "Keyboards",
+      "score": 0.031025,
+      "relevant": false
+     },
+     {
+      "name": "Logitech G915 TKL LIGHTSPEED Wireless",
+      "category": "Keyboards",
+      "score": 0.028986,
+      "relevant": false
+     },
+     {
+      "name": "Lenovo ThinkPad T14s Gen 4 AMD (Ryzen 7 PRO 7840U)",
+      "category": "Laptops",
+      "score": 0.028893,
+      "relevant": false
+     }
+    ]
+   },
+   "ndcg": {
+    "Keyword (BM25)": 0.386853,
+    "Embeddings": 1.0,
+    "Combined": 1.0
+   }
+  },
+  {
+   "query": "laptop for a long flight",
+   "type": "intent",
+   "rule": "14 inches or smaller and 12 hours or more",
+   "relevantCount": 10,
+   "results": {
+    "Keyword (BM25)": [
+     {
+      "name": "Logitech K850 Multi-Device Wireless Keyboard",
+      "category": "Keyboards",
+      "score": 6.444371,
+      "relevant": false
+     },
+     {
+      "name": "Logitech G535 Lightspeed Wireless Headset",
+      "category": "Audio",
+      "score": 4.722244,
+      "relevant": false
+     },
+     {
+      "name": "Razer DeathAdder V3 HyperSpeed Wireless",
+      "category": "Mice",
+      "score": 4.655271,
+      "relevant": false
+     },
+     {
+      "name": "Waterfield Designs CitySlicker 14\" Laptop Sleeve",
+      "category": "Accessories",
+      "score": 3.195086,
+      "relevant": false
+     },
+     {
+      "name": "Bellroy Classic Backpack Compact (20L)",
+      "category": "Accessories",
+      "score": 3.163826,
+      "relevant": false
+     }
+    ],
+    "Embeddings": [
+     {
+      "name": "Apple MacBook Air 13\" M3",
+      "category": "Laptops",
+      "score": 0.484442,
+      "relevant": true
+     },
+     {
+      "name": "Lenovo IdeaPad Slim 5 (i5-12450H)",
+      "category": "Laptops",
+      "score": 0.462985,
+      "relevant": false
+     },
+     {
+      "name": "Lenovo ThinkPad X1 Carbon Gen 12 (i7-1365U)",
+      "category": "Laptops",
+      "score": 0.451971,
+      "relevant": true
+     },
+     {
+      "name": "Dell Latitude 5540 (i5-1345U)",
+      "category": "Laptops",
+      "score": 0.445446,
+      "relevant": false
+     },
+     {
+      "name": "Apple MacBook Air 15\" M3",
+      "category": "Laptops",
+      "score": 0.436241,
+      "relevant": false
+     }
+    ],
+    "Combined": [
+     {
+      "name": "Bellroy Classic Backpack Compact (20L)",
+      "category": "Accessories",
+      "score": 0.030536,
+      "relevant": false
+     },
+     {
+      "name": "Microsoft Surface Laptop 5 15\" (i7-1265U)",
+      "category": "Laptops",
+      "score": 0.028439,
+      "relevant": false
+     },
+     {
+      "name": "Targus CitySmart 15.6\" Laptop Backpack",
+      "category": "Accessories",
+      "score": 0.028309,
+      "relevant": false
+     },
+     {
+      "name": "Lenovo IdeaPad Slim 5 (i5-12450H)",
+      "category": "Laptops",
+      "score": 0.027365,
+      "relevant": false
+     },
+     {
+      "name": "Dell Latitude 5540 (i5-1345U)",
+      "category": "Laptops",
+      "score": 0.027253,
+      "relevant": false
+     }
+    ]
+   },
+   "ndcg": {
+    "Keyword (BM25)": 0.0,
+    "Embeddings": 0.460013,
+    "Combined": 0.066254
+   }
+  },
+  {
+   "query": "storage drive for a video editing workstation",
+   "type": "intent",
+   "rule": "Internal NVMe drives",
+   "relevantCount": 5,
+   "results": {
+    "Keyword (BM25)": [
+     {
+      "name": "Seagate Expansion Desktop 8TB External HDD",
+      "category": "Drives & Storage",
+      "score": 7.39004,
+      "relevant": false
+     },
+     {
+      "name": "WD Blue 2TB 2.5\" Laptop HDD",
+      "category": "Drives & Storage",
+      "score": 7.323745,
+      "relevant": false
+     },
+     {
+      "name": "Apple MacBook Pro 14\" M4",
+      "category": "Laptops",
+      "score": 7.270355,
+      "relevant": false
+     },
+     {
+      "name": "NVIDIA GeForce RTX 4060 Ti 16GB",
+      "category": "Components",
+      "score": 6.967664,
+      "relevant": false
+     },
+     {
+      "name": "Apple MacBook Pro 16\" M4 Max",
+      "category": "Laptops",
+      "score": 6.654186,
+      "relevant": false
+     }
+    ],
+    "Embeddings": [
+     {
+      "name": "WD Red Pro 8TB NAS Hard Drive",
+      "category": "Drives & Storage",
+      "score": 0.495676,
+      "relevant": false
+     },
+     {
+      "name": "Seagate FireCuda 530 4TB NVMe SSD",
+      "category": "Drives & Storage",
+      "score": 0.494021,
+      "relevant": true
+     },
+     {
+      "name": "WD Blue 2TB 2.5\" Laptop HDD",
+      "category": "Drives & Storage",
+      "score": 0.48668,
+      "relevant": false
+     },
+     {
+      "name": "Seagate Expansion Desktop 8TB External HDD",
+      "category": "Drives & Storage",
+      "score": 0.482357,
+      "relevant": false
+     },
+     {
+      "name": "WD Elements Desktop 12TB External HDD",
+      "category": "Drives & Storage",
+      "score": 0.46191,
+      "relevant": false
+     }
+    ],
+    "Combined": [
+     {
+      "name": "Seagate Expansion Desktop 8TB External HDD",
+      "category": "Drives & Storage",
+      "score": 0.032018,
+      "relevant": false
+     },
+     {
+      "name": "WD Blue 2TB 2.5\" Laptop HDD",
+      "category": "Drives & Storage",
+      "score": 0.032002,
+      "relevant": false
+     },
+     {
+      "name": "WD Red Pro 8TB NAS Hard Drive",
+      "category": "Drives & Storage",
+      "score": 0.031545,
+      "relevant": false
+     },
+     {
+      "name": "Seagate Barracuda 4TB 3.5\" HDD",
+      "category": "Drives & Storage",
+      "score": 0.029857,
+      "relevant": false
+     },
+     {
+      "name": "WD Elements Desktop 12TB External HDD",
+      "category": "Drives & Storage",
+      "score": 0.02967,
+      "relevant": false
+     }
+    ]
+   },
+   "ndcg": {
+    "Keyword (BM25)": 0.0,
+    "Embeddings": 0.316084,
+    "Combined": 0.113053
+   }
+  },
+  {
+   "query": "headphones that block out background noise",
+   "type": "intent",
+   "rule": "Headphones with active noise cancellation",
+   "relevantCount": 6,
+   "results": {
+    "Keyword (BM25)": [
+     {
+      "name": "Sony WH-1000XM5 Wireless Headphones",
+      "category": "Audio",
+      "score": 15.323704,
+      "relevant": true
+     },
+     {
+      "name": "Jabra Evolve2 85 UC Wireless Headset",
+      "category": "Audio",
+      "score": 9.588971,
+      "relevant": true
+     },
+     {
+      "name": "SteelSeries Arctis Nova 1 Wired Gaming Headset",
+      "category": "Audio",
+      "score": 9.166962,
+      "relevant": false
+     },
+     {
+      "name": "Sony WH-CH720N Lightweight ANC Headphones",
+      "category": "Audio",
+      "score": 8.744046,
+      "relevant": true
+     },
+     {
+      "name": "Apple AirPods Max (USB-C)",
+      "category": "Audio",
+      "score": 7.33844,
+      "relevant": true
+     }
+    ],
+    "Embeddings": [
+     {
+      "name": "Sony WH-1000XM5 Wireless Headphones",
+      "category": "Audio",
+      "score": 0.45744,
+      "relevant": true
+     },
+     {
+      "name": "Sennheiser HD 660S2 Open-Back Headphones",
+      "category": "Audio",
+      "score": 0.450434,
+      "relevant": false
+     },
+     {
+      "name": "Bose QuietComfort Ultra Headphones",
+      "category": "Audio",
+      "score": 0.400919,
+      "relevant": true
+     },
+     {
+      "name": "Bose QuietComfort Earbuds II",
+      "category": "Audio",
+      "score": 0.380909,
+      "relevant": false
+     },
+     {
+      "name": "Sony WH-CH720N Lightweight ANC Headphones",
+      "category": "Audio",
+      "score": 0.367478,
+      "relevant": true
+     }
+    ],
+    "Combined": [
+     {
+      "name": "Sony WH-1000XM5 Wireless Headphones",
+      "category": "Audio",
+      "score": 0.032787,
+      "relevant": true
+     },
+     {
+      "name": "Sennheiser HD 660S2 Open-Back Headphones",
+      "category": "Audio",
+      "score": 0.031054,
+      "relevant": false
+     },
+     {
+      "name": "SteelSeries Arctis Nova 1 Wired Gaming Headset",
+      "category": "Audio",
+      "score": 0.031025,
+      "relevant": false
+     },
+     {
+      "name": "Sony WH-CH720N Lightweight ANC Headphones",
+      "category": "Audio",
+      "score": 0.03101,
+      "relevant": true
+     },
+     {
+      "name": "Jabra Evolve2 85 UC Wireless Headset",
+      "category": "Audio",
+      "score": 0.030415,
+      "relevant": true
+     }
+    ]
+   },
+   "ndcg": {
+    "Keyword (BM25)": 0.832002,
+    "Embeddings": 0.658438,
+    "Combined": 0.84071
+   }
+  },
+  {
+   "query": "something to carry my laptop to work",
+   "type": "intent",
+   "rule": "Bags, sleeves and briefcases",
+   "relevantCount": 5,
+   "results": {
+    "Keyword (BM25)": [
+     {
+      "name": "Bellroy Classic Backpack Compact (20L)",
+      "category": "Accessories",
+      "score": 10.028755,
+      "relevant": true
+     },
+     {
+      "name": "Knomo Beauchamp 15.6\" Laptop Briefcase",
+      "category": "Accessories",
+      "score": 9.302953,
+      "relevant": true
+     },
+     {
+      "name": "Logitech K850 Multi-Device Wireless Keyboard",
+      "category": "Keyboards",
+      "score": 5.30978,
+      "relevant": false
+     },
+     {
+      "name": "BenQ GW2785TC 27\" FHD IPS USB-C",
+      "category": "Monitors",
+      "score": 5.142752,
+      "relevant": false
+     },
+     {
+      "name": "Sony WH-1000XM5 Wireless Headphones",
+      "category": "Audio",
+      "score": 3.48276,
+      "relevant": false
+     }
+    ],
+    "Embeddings": [
+     {
+      "name": "Knomo Beauchamp 15.6\" Laptop Briefcase",
+      "category": "Accessories",
+      "score": 0.511566,
+      "relevant": true
+     },
+     {
+      "name": "Targus CitySmart 15.6\" Laptop Backpack",
+      "category": "Accessories",
+      "score": 0.496881,
+      "relevant": true
+     },
+     {
+      "name": "Bellroy Classic Backpack Compact (20L)",
+      "category": "Accessories",
+      "score": 0.485631,
+      "relevant": true
+     },
+     {
+      "name": "Lenovo IdeaPad Slim 5 (i5-12450H)",
+      "category": "Laptops",
+      "score": 0.455849,
+      "relevant": false
+     },
+     {
+      "name": "Belkin Connect Pro 12-in-1 USB-C Hub",
+      "category": "Accessories",
+      "score": 0.433075,
+      "relevant": false
+     }
+    ],
+    "Combined": [
+     {
+      "name": "Knomo Beauchamp 15.6\" Laptop Briefcase",
+      "category": "Accessories",
+      "score": 0.032522,
+      "relevant": true
+     },
+     {
+      "name": "Bellroy Classic Backpack Compact (20L)",
+      "category": "Accessories",
+      "score": 0.032266,
+      "relevant": true
+     },
+     {
+      "name": "Targus CitySmart 15.6\" Laptop Backpack",
+      "category": "Accessories",
+      "score": 0.029643,
+      "relevant": true
+     },
+     {
+      "name": "BenQ GW2785TC 27\" FHD IPS USB-C",
+      "category": "Monitors",
+      "score": 0.028958,
+      "relevant": false
+     },
+     {
+      "name": "Microsoft Surface Laptop 5 15\" (i7-1265U)",
+      "category": "Laptops",
+      "score": 0.027826,
+      "relevant": false
+     }
+    ]
+   },
+   "ndcg": {
+    "Keyword (BM25)": 0.651186,
+    "Embeddings": 0.843538,
+    "Combined": 0.950531
+   }
+  },
+  {
+   "query": "keep my computer running during a power cut",
+   "type": "intent",
+   "rule": "Uninterruptible power supplies",
+   "relevantCount": 3,
+   "results": {
+    "Keyword (BM25)": [
+     {
+      "name": "Crucial MX500 1TB SATA SSD",
+      "category": "Drives & Storage",
+      "score": 8.324706,
+      "relevant": false
+     },
+     {
+      "name": "Logitech MX Master 3S Wireless Mouse",
+      "category": "Mice",
+      "score": 6.481688,
+      "relevant": false
+     },
+     {
+      "name": "Garmin Forerunner 265 Music Running Watch",
+      "category": "Wearables",
+      "score": 6.285374,
+      "relevant": false
+     },
+     {
+      "name": "APC Back-UPS Pro 1500VA 900W Tower UPS",
+      "category": "Accessories",
+      "score": 6.264437,
+      "relevant": true
+     },
+     {
+      "name": "Apple Watch Ultra 2 (49mm, GPS + Cellular)",
+      "category": "Wearables",
+      "score": 5.583234,
+      "relevant": false
+     }
+    ],
+    "Embeddings": [
+     {
+      "name": "APC Back-UPS Pro 1500VA 900W Tower UPS",
+      "category": "Accessories",
+      "score": 0.425566,
+      "relevant": true
+     },
+     {
+      "name": "APC UPS 600VA Surge Protector Battery Backup",
+      "category": "Accessories",
+      "score": 0.397706,
+      "relevant": true
+     },
+     {
+      "name": "APC Smart-UPS 1500VA 1000W Rack/Tower LCD",
+      "category": "Accessories",
+      "score": 0.216618,
+      "relevant": true
+     },
+     {
+      "name": "Lenovo ThinkPad X1 Carbon Gen 12 (i7-1365U)",
+      "category": "Laptops",
+      "score": 0.207368,
+      "relevant": false
+     },
+     {
+      "name": "Dell XPS 15 9530 (i9-13900H, RTX 4060)",
+      "category": "Laptops",
+      "score": 0.204784,
+      "relevant": false
+     }
+    ],
+    "Combined": [
+     {
+      "name": "APC Back-UPS Pro 1500VA 900W Tower UPS",
+      "category": "Accessories",
+      "score": 0.032018,
+      "relevant": true
+     },
+     {
+      "name": "Anker 747 GaN Prime 150W Desktop Charger",
+      "category": "Mobile Accessories",
+      "score": 0.028382,
+      "relevant": false
+     },
+     {
+      "name": "APC Smart-UPS 1500VA 1000W Rack/Tower LCD",
+      "category": "Accessories",
+      "score": 0.028219,
+      "relevant": true
+     },
+     {
+      "name": "APC UPS 600VA Surge Protector Battery Backup",
+      "category": "Accessories",
+      "score": 0.02603,
+      "relevant": true
+     },
+     {
+      "name": "Garmin Forerunner 265 Music Running Watch",
+      "category": "Wearables",
+      "score": 0.025219,
+      "relevant": false
+     }
+    ]
+   },
+   "ndcg": {
+    "Keyword (BM25)": 0.202107,
+    "Embeddings": 1.0,
+    "Combined": 0.906025
+   }
+  },
+  {
+   "query": "charge my phone, watch and earbuds at the same time",
+   "type": "intent",
+   "rule": "The only three-device charger",
+   "relevantCount": 1,
+   "results": {
+    "Keyword (BM25)": [
+     {
+      "name": "Belkin Boost Charge Pro Case with MagSafe Stand iPhone 15",
+      "category": "Mobile Accessories",
+      "score": 12.430627,
+      "relevant": false
+     },
+     {
+      "name": "Fitbit Charge 6",
+      "category": "Wearables",
+      "score": 9.490578,
+      "relevant": false
+     },
+     {
+      "name": "Bose QuietComfort Earbuds II",
+      "category": "Audio",
+      "score": 9.279047,
+      "relevant": false
+     },
+     {
+      "name": "Anker 3-in-1 MagSafe Cube Wireless Charger",
+      "category": "Mobile Accessories",
+      "score": 8.699045,
+      "relevant": true
+     },
+     {
+      "name": "Apple AirPods Pro (2nd Gen) USB-C",
+      "category": "Audio",
+      "score": 8.049034,
+      "relevant": false
+     }
+    ],
+    "Embeddings": [
+     {
+      "name": "Anker 3-in-1 MagSafe Cube Wireless Charger",
+      "category": "Mobile Accessories",
+      "score": 0.431811,
+      "relevant": true
+     },
+     {
+      "name": "Jabra Evolve2 Buds UC Wireless Earbuds",
+      "category": "Audio",
+      "score": 0.3822,
+      "relevant": false
+     },
+     {
+      "name": "Apple AirPods Pro (2nd Gen) USB-C",
+      "category": "Audio",
+      "score": 0.361587,
+      "relevant": false
+     },
+     {
+      "name": "Fitbit Charge 6",
+      "category": "Wearables",
+      "score": 0.346516,
+      "relevant": false
+     },
+     {
+      "name": "Belkin 15W Qi2 Wireless Charging Pad",
+      "category": "Mobile Accessories",
+      "score": 0.320207,
+      "relevant": false
+     }
+    ],
+    "Combined": [
+     {
+      "name": "Anker 3-in-1 MagSafe Cube Wireless Charger",
+      "category": "Mobile Accessories",
+      "score": 0.032018,
+      "relevant": true
+     },
+     {
+      "name": "Fitbit Charge 6",
+      "category": "Wearables",
+      "score": 0.031754,
+      "relevant": false
+     },
+     {
+      "name": "Belkin Boost Charge Pro Case with MagSafe Stand iPhone 15",
+      "category": "Mobile Accessories",
+      "score": 0.031319,
+      "relevant": false
+     },
+     {
+      "name": "Apple AirPods Pro (2nd Gen) USB-C",
+      "category": "Audio",
+      "score": 0.031258,
+      "relevant": false
+     },
+     {
+      "name": "Bose QuietComfort Earbuds II",
+      "category": "Audio",
+      "score": 0.031025,
+      "relevant": false
+     }
+    ]
+   },
+   "ndcg": {
+    "Keyword (BM25)": 0.430677,
+    "Embeddings": 1.0,
+    "Combined": 1.0
+   }
+  },
+  {
+   "query": "see who is at the front door when I am out",
+   "type": "intent",
+   "rule": "The only doorbell camera",
+   "relevantCount": 1,
+   "results": {
+    "Keyword (BM25)": [],
+    "Embeddings": [
+     {
+      "name": "Ring Video Doorbell 4",
+      "category": "Smart Home",
+      "score": 0.253325,
+      "relevant": true
+     },
+     {
+      "name": "Arlo Essential Indoor 2K Camera",
+      "category": "Smart Home",
+      "score": 0.203296,
+      "relevant": false
+     },
+     {
+      "name": "Apple HomePod (2nd Gen)",
+      "category": "Smart Home",
+      "score": 0.197071,
+      "relevant": false
+     },
+     {
+      "name": "Google Nest Hub Max (2nd Gen)",
+      "category": "Smart Home",
+      "score": 0.189268,
+      "relevant": false
+     },
+     {
+      "name": "Apple HomePod Mini",
+      "category": "Smart Home",
+      "score": 0.189188,
+      "relevant": false
+     }
+    ],
+    "Combined": [
+     {
+      "name": "Apple MacBook Pro 14\" M4",
+      "category": "Laptops",
+      "score": 0.025894,
+      "relevant": false
+     },
+     {
+      "name": "ASUS ROG Zephyrus G14 2024 (Ryzen 9 8945HS, RTX 4060)",
+      "category": "Laptops",
+      "score": 0.025333,
+      "relevant": false
+     },
+     {
+      "name": "Apple MacBook Air 13\" M3",
+      "category": "Laptops",
+      "score": 0.024727,
+      "relevant": false
+     },
+     {
+      "name": "Lenovo Yoga 9i 14\" OLED (i7-1355U)",
+      "category": "Laptops",
+      "score": 0.024387,
+      "relevant": false
+     },
+     {
+      "name": "HP Spectre x360 14\" OLED (i7-1355U)",
+      "category": "Laptops",
+      "score": 0.023438,
+      "relevant": false
+     }
+    ]
+   },
+   "ndcg": {
+    "Keyword (BM25)": 0.0,
+    "Embeddings": 1.0,
+    "Combined": 0.0
+   }
+  },
+  {
+   "query": "fix weak wifi in the upstairs bedrooms",
+   "type": "intent",
+   "rule": "Mesh systems",
+   "relevantCount": 5,
+   "results": {
+    "Keyword (BM25)": [],
+    "Embeddings": [
+     {
+      "name": "TP-Link Deco XE75 Pro Wi-Fi 6E Mesh 3-Pack",
+      "category": "Networking",
+      "score": 0.441641,
+      "relevant": true
+     },
+     {
+      "name": "TP-Link Deco BE65 Wi-Fi 7 Mesh 3-Pack",
+      "category": "Networking",
+      "score": 0.439409,
+      "relevant": true
+     },
+     {
+      "name": "Netgear Orbi RBK863S Wi-Fi 6E Mesh 3-Pack",
+      "category": "Networking",
+      "score": 0.414689,
+      "relevant": true
+     },
+     {
+      "name": "TP-Link Archer AXE300 Wi-Fi 6E Router",
+      "category": "Networking",
+      "score": 0.414116,
+      "relevant": false
+     },
+     {
+      "name": "TP-Link Archer AX73 Wi-Fi 6 Router",
+      "category": "Networking",
+      "score": 0.412068,
+      "relevant": false
+     }
+    ],
+    "Combined": [
+     {
+      "name": "Apple MacBook Air 13\" M3",
+      "category": "Laptops",
+      "score": 0.02681,
+      "relevant": false
+     },
+     {
+      "name": "Lenovo ThinkPad X1 Carbon Gen 12 (i7-1365U)",
+      "category": "Laptops",
+      "score": 0.022684,
+      "relevant": false
+     },
+     {
+      "name": "Apple MacBook Air 15\" M3",
+      "category": "Laptops",
+      "score": 0.022623,
+      "relevant": false
+     },
+     {
+      "name": "TP-Link Deco XE75 Pro Wi-Fi 6E Mesh 3-Pack",
+      "category": "Networking",
+      "score": 0.022075,
+      "relevant": true
+     },
+     {
+      "name": "Samsung Galaxy Book3 Pro 14\" (i7-1360P)",
+      "category": "Laptops",
+      "score": 0.021955,
+      "relevant": false
+     }
+    ]
+   },
+   "ndcg": {
+    "Keyword (BM25)": 0.0,
+    "Embeddings": 0.956591,
+    "Combined": 0.366115
+   }
+  },
+  {
+   "query": "plug two screens and a keyboard into one laptop port",
+   "type": "intent",
+   "rule": "Docks and hubs with display outputs",
+   "relevantCount": 5,
+   "results": {
+    "Keyword (BM25)": [
+     {
+      "name": "Anker Nano II 65W GaN USB-C Charger",
+      "category": "Mobile Accessories",
+      "score": 9.654397,
+      "relevant": false
+     },
+     {
+      "name": "TP-Link TL-SG108 8-Port Gigabit Switch",
+      "category": "Networking",
+      "score": 8.625045,
+      "relevant": false
+     },
+     {
+      "name": "Logitech MX Keys S Full-Size Wireless",
+      "category": "Keyboards",
+      "score": 8.197671,
+      "relevant": false
+     },
+     {
+      "name": "Targus CitySmart 15.6\" Laptop Backpack",
+      "category": "Accessories",
+      "score": 6.458234,
+      "relevant": false
+     },
+     {
+      "name": "Dell Latitude 5540 (i5-1345U)",
+      "category": "Laptops",
+      "score": 6.304719,
+      "relevant": false
+     }
+    ],
+    "Embeddings": [
+     {
+      "name": "Belkin Connect Pro 12-in-1 USB-C Hub",
+      "category": "Accessories",
+      "score": 0.457616,
+      "relevant": true
+     },
+     {
+      "name": "Logitech K850 Multi-Device Wireless Keyboard",
+      "category": "Keyboards",
+      "score": 0.415108,
+      "relevant": false
+     },
+     {
+      "name": "Microsoft Surface Laptop 5 15\" (i7-1265U)",
+      "category": "Laptops",
+      "score": 0.390852,
+      "relevant": false
+     },
+     {
+      "name": "Anker 552 USB-C Hub (9-in-1)",
+      "category": "Accessories",
+      "score": 0.390447,
+      "relevant": false
+     },
+     {
+      "name": "BenQ GW2785TC 27\" FHD IPS USB-C",
+      "category": "Monitors",
+      "score": 0.352909,
+      "relevant": false
+     }
+    ],
+    "Combined": [
+     {
+      "name": "Logitech K850 Multi-Device Wireless Keyboard",
+      "category": "Keyboards",
+      "score": 0.031054,
+      "relevant": false
+     },
+     {
+      "name": "Microsoft Surface Laptop 5 15\" (i7-1265U)",
+      "category": "Laptops",
+      "score": 0.031025,
+      "relevant": false
+     },
+     {
+      "name": "Dell Latitude 5540 (i5-1345U)",
+      "category": "Laptops",
+      "score": 0.030536,
+      "relevant": false
+     },
+     {
+      "name": "Anker Nano II 65W GaN USB-C Charger",
+      "category": "Mobile Accessories",
+      "score": 0.027888,
+      "relevant": false
+     },
+     {
+      "name": "Anker 747 GaN Prime 150W Desktop Charger",
+      "category": "Mobile Accessories",
+      "score": 0.026671,
+      "relevant": false
+     }
+    ]
+   },
+   "ndcg": {
+    "Keyword (BM25)": 0.0,
+    "Embeddings": 0.554311,
+    "Combined": 0.106993
+   }
+  },
+  {
+   "query": "stop people next to me reading my screen",
+   "type": "intent",
+   "rule": "Privacy filters",
+   "relevantCount": 2,
+   "results": {
+    "Keyword (BM25)": [
+     {
+      "name": "3M Anti-Glare Privacy Filter 27\" (16:9)",
+      "category": "Accessories",
+      "score": 9.312187,
+      "relevant": true
+     },
+     {
+      "name": "Crucial 8GB DDR4-2666 SO-DIMM Single",
+      "category": "Memory",
+      "score": 5.681152,
+      "relevant": false
+     },
+     {
+      "name": "Bellroy Classic Backpack Compact (20L)",
+      "category": "Accessories",
+      "score": 5.105885,
+      "relevant": false
+     },
+     {
+      "name": "Anker Privacy Screen Protector iPhone 15 Plus",
+      "category": "Mobile Accessories",
+      "score": 4.687393,
+      "relevant": true
+     },
+     {
+      "name": "Samsung Galaxy S24 Ultra Screen Protector (2-Pack)",
+      "category": "Mobile Accessories",
+      "score": 4.377025,
+      "relevant": false
+     }
+    ],
+    "Embeddings": [
+     {
+      "name": "3M Anti-Glare Privacy Filter 27\" (16:9)",
+      "category": "Accessories",
+      "score": 0.361404,
+      "relevant": true
+     },
+     {
+      "name": "Anker Privacy Screen Protector iPhone 15 Plus",
+      "category": "Mobile Accessories",
+      "score": 0.269973,
+      "relevant": true
+     },
+     {
+      "name": "Arlo Essential Indoor 2K Camera",
+      "category": "Smart Home",
+      "score": 0.198382,
+      "relevant": false
+     },
+     {
+      "name": "HP EliteBook 840 G10 (i7-1365U)",
+      "category": "Laptops",
+      "score": 0.192829,
+      "relevant": false
+     },
+     {
+      "name": "Amazon Echo Show 10 (3rd Gen)",
+      "category": "Smart Home",
+      "score": 0.190321,
+      "relevant": false
+     }
+    ],
+    "Combined": [
+     {
+      "name": "3M Anti-Glare Privacy Filter 27\" (16:9)",
+      "category": "Accessories",
+      "score": 0.032787,
+      "relevant": true
+     },
+     {
+      "name": "Anker Privacy Screen Protector iPhone 15 Plus",
+      "category": "Mobile Accessories",
+      "score": 0.031754,
+      "relevant": true
+     },
+     {
+      "name": "HP EliteBook 840 G10 (i7-1365U)",
+      "category": "Laptops",
+      "score": 0.030118,
+      "relevant": false
+     },
+     {
+      "name": "Belkin TemperedCurve iPad Pro 12.9\" Screen Protector",
+      "category": "Mobile Accessories",
+      "score": 0.02901,
+      "relevant": false
+     },
+     {
+      "name": "Belkin UltraGlass Screen Protector iPhone 15 Pro Max",
+      "category": "Mobile Accessories",
+      "score": 0.028992,
+      "relevant": false
+     }
+    ]
+   },
+   "ndcg": {
+    "Keyword (BM25)": 0.877215,
+    "Embeddings": 1.0,
+    "Combined": 1.0
+   }
+  },
+  {
+   "query": "somewhere to back up family photos",
+   "type": "intent",
+   "rule": "External drives",
+   "relevantCount": 7,
+   "results": {
+    "Keyword (BM25)": [
+     {
+      "name": "Apple Watch SE (2nd Gen, 40mm, GPS)",
+      "category": "Wearables",
+      "score": 7.155022,
+      "relevant": false
+     },
+     {
+      "name": "Canon PIXMA MG3620 Wireless All-in-One",
+      "category": "Printers",
+      "score": 5.130608,
+      "relevant": false
+     },
+     {
+      "name": "Google Nest Hub Max (2nd Gen)",
+      "category": "Smart Home",
+      "score": 4.526866,
+      "relevant": false
+     },
+     {
+      "name": "Epson SureColor P700 13\" Photo Printer",
+      "category": "Printers",
+      "score": 4.518073,
+      "relevant": false
+     },
+     {
+      "name": "SteelSeries Apex 9 Mini 60% Gaming Keyboard",
+      "category": "Keyboards",
+      "score": 4.405355,
+      "relevant": false
+     }
+    ],
+    "Embeddings": [
+     {
+      "name": "Google Nest Hub Max (2nd Gen)",
+      "category": "Smart Home",
+      "score": 0.308635,
+      "relevant": false
+     },
+     {
+      "name": "Arlo Essential Indoor 2K Camera",
+      "category": "Smart Home",
+      "score": 0.300085,
+      "relevant": false
+     },
+     {
+      "name": "Arlo Ultra 2 4K Outdoor Security Camera",
+      "category": "Smart Home",
+      "score": 0.247795,
+      "relevant": false
+     },
+     {
+      "name": "APC UPS 600VA Surge Protector Battery Backup",
+      "category": "Accessories",
+      "score": 0.24617,
+      "relevant": false
+     },
+     {
+      "name": "Arlo Pro 5S 2K Outdoor Camera (2-Pack)",
+      "category": "Smart Home",
+      "score": 0.235163,
+      "relevant": false
+     }
+    ],
+    "Combined": [
+     {
+      "name": "Google Nest Hub Max (2nd Gen)",
+      "category": "Smart Home",
+      "score": 0.032266,
+      "relevant": false
+     },
+     {
+      "name": "Epson SureColor P700 13\" Photo Printer",
+      "category": "Printers",
+      "score": 0.030777,
+      "relevant": false
+     },
+     {
+      "name": "Canon PIXMA MG3620 Wireless All-in-One",
+      "category": "Printers",
+      "score": 0.030622,
+      "relevant": false
+     },
+     {
+      "name": "Apple Watch SE (2nd Gen, 40mm, GPS)",
+      "category": "Wearables",
+      "score": 0.022174,
+      "relevant": false
+     },
+     {
+      "name": "Seagate Expansion Desktop 8TB External HDD",
+      "category": "Drives & Storage",
+      "score": 0.021295,
+      "relevant": true
+     }
+    ]
+   },
+   "ndcg": {
+    "Keyword (BM25)": 0.0,
+    "Embeddings": 0.178339,
+    "Combined": 0.20425
+   }
+  },
+  {
+   "query": "print holiday photos at home",
+   "type": "intent",
+   "rule": "Printers sold for photo output",
+   "relevantCount": 2,
+   "results": {
+    "Keyword (BM25)": [
+     {
+      "name": "Canon PIXMA MG3620 Wireless All-in-One",
+      "category": "Printers",
+      "score": 13.531414,
+      "relevant": false
+     },
+     {
+      "name": "Epson SureColor P700 13\" Photo Printer",
+      "category": "Printers",
+      "score": 9.334338,
+      "relevant": true
+     },
+     {
+      "name": "HP LaserJet MFP M236sdw All-in-One Laser",
+      "category": "Printers",
+      "score": 6.821536,
+      "relevant": false
+     },
+     {
+      "name": "Epson EcoTank ET-4850 All-in-One Ink Tank",
+      "category": "Printers",
+      "score": 6.744648,
+      "relevant": false
+     },
+     {
+      "name": "Brother MFC-L8900CDW Colour Laser All-in-One",
+      "category": "Printers",
+      "score": 5.520637,
+      "relevant": false
+     }
+    ],
+    "Embeddings": [
+     {
+      "name": "Canon PIXMA MG3620 Wireless All-in-One",
+      "category": "Printers",
+      "score": 0.463365,
+      "relevant": false
+     },
+     {
+      "name": "Epson WorkForce WF-7840 Wide-Format All-in-One",
+      "category": "Printers",
+      "score": 0.392394,
+      "relevant": false
+     },
+     {
+      "name": "Brother HL-L8360CDW Colour Laser Printer",
+      "category": "Printers",
+      "score": 0.367117,
+      "relevant": false
+     },
+     {
+      "name": "Epson SureColor P700 13\" Photo Printer",
+      "category": "Printers",
+      "score": 0.359176,
+      "relevant": true
+     },
+     {
+      "name": "HP LaserJet MFP M236sdw All-in-One Laser",
+      "category": "Printers",
+      "score": 0.356193,
+      "relevant": false
+     }
+    ],
+    "Combined": [
+     {
+      "name": "Canon PIXMA MG3620 Wireless All-in-One",
+      "category": "Printers",
+      "score": 0.032787,
+      "relevant": false
+     },
+     {
+      "name": "Epson SureColor P700 13\" Photo Printer",
+      "category": "Printers",
+      "score": 0.031754,
+      "relevant": true
+     },
+     {
+      "name": "HP LaserJet MFP M236sdw All-in-One Laser",
+      "category": "Printers",
+      "score": 0.031258,
+      "relevant": false
+     },
+     {
+      "name": "Brother HL-L8360CDW Colour Laser Printer",
+      "category": "Printers",
+      "score": 0.031025,
+      "relevant": false
+     },
+     {
+      "name": "Epson WorkForce WF-7840 Wide-Format All-in-One",
+      "category": "Printers",
+      "score": 0.030835,
+      "relevant": false
+     }
+    ]
+   },
+   "ndcg": {
+    "Keyword (BM25)": 0.591235,
+    "Embeddings": 0.457495,
+    "Combined": 0.580279
+   }
+  },
+  {
+   "query": "track the pace and route of my runs",
+   "type": "intent",
+   "rule": "Watches and bands with built-in GPS",
+   "relevantCount": 10,
+   "results": {
+    "Keyword (BM25)": [
+     {
+      "name": "Samsung Galaxy Fit3",
+      "category": "Wearables",
+      "score": 4.985763,
+      "relevant": false
+     },
+     {
+      "name": "HP EliteBook 840 G10 (i7-1365U)",
+      "category": "Laptops",
+      "score": 4.918993,
+      "relevant": false
+     },
+     {
+      "name": "Sony Alpha 7 IV (Body Only)",
+      "category": "Cameras",
+      "score": 4.163058,
+      "relevant": false
+     }
+    ],
+    "Embeddings": [
+     {
+      "name": "Garmin Forerunner 265 Music Running Watch",
+      "category": "Wearables",
+      "score": 0.500542,
+      "relevant": true
+     },
+     {
+      "name": "Garmin Vivosmart 5",
+      "category": "Wearables",
+      "score": 0.341766,
+      "relevant": false
+     },
+     {
+      "name": "Garmin Fenix 7X Solar Sapphire (51mm)",
+      "category": "Wearables",
+      "score": 0.308618,
+      "relevant": true
+     },
+     {
+      "name": "Garmin Lily 2 Sport",
+      "category": "Wearables",
+      "score": 0.293259,
+      "relevant": true
+     },
+     {
+      "name": "Fitbit Inspire 3",
+      "category": "Wearables",
+      "score": 0.29245,
+      "relevant": false
+     }
+    ],
+    "Combined": [
+     {
+      "name": "Samsung Galaxy Fit3",
+      "category": "Wearables",
+      "score": 0.031319,
+      "relevant": false
+     },
+     {
+      "name": "Sony Alpha 7 IV (Body Only)",
+      "category": "Cameras",
+      "score": 0.026626,
+      "relevant": false
+     },
+     {
+      "name": "Acer Predator Helios Neo 16 (i7-13700HX, RTX 4060)",
+      "category": "Laptops",
+      "score": 0.023489,
+      "relevant": false
+     },
+     {
+      "name": "HP Envy x360 14\" (Ryzen 7 7730U)",
+      "category": "Laptops",
+      "score": 0.023135,
+      "relevant": false
+     },
+     {
+      "name": "HP Spectre x360 14\" OLED (i7-1355U)",
+      "category": "Laptops",
+      "score": 0.022172,
+      "relevant": false
+     }
+    ]
+   },
+   "ndcg": {
+    "Keyword (BM25)": 0.0,
+    "Embeddings": 0.572756,
+    "Combined": 0.0
+   }
+  },
+  {
+   "query": "portable computer for 3D rendering",
+   "type": "intent",
+   "rule": "Workstation-class or RTX 4090 laptops",
+   "relevantCount": 8,
+   "results": {
+    "Keyword (BM25)": [
+     {
+      "name": "AMD Ryzen 9 7950X (16-core, 5.7 GHz)",
+      "category": "Components",
+      "score": 7.145057,
+      "relevant": false
+     },
+     {
+      "name": "Kingston Fury Beast DDR5-5600 64GB (2\u00d732GB)",
+      "category": "Memory",
+      "score": 7.019445,
+      "relevant": false
+     },
+     {
+      "name": "NVIDIA GeForce RTX 4090 24GB Founders Edition",
+      "category": "Components",
+      "score": 6.928097,
+      "relevant": false
+     },
+     {
+      "name": "Apple MacBook Pro 14\" M4",
+      "category": "Laptops",
+      "score": 6.723926,
+      "relevant": false
+     },
+     {
+      "name": "Logitech MX Master 3S Wireless Mouse",
+      "category": "Mice",
+      "score": 6.481688,
+      "relevant": false
+     }
+    ],
+    "Embeddings": [
+     {
+      "name": "Dell XPS 15 9530 (i9-13900H, RTX 4060)",
+      "category": "Laptops",
+      "score": 0.517646,
+      "relevant": false
+     },
+     {
+      "name": "Microsoft Surface Laptop 5 15\" (i7-1265U)",
+      "category": "Laptops",
+      "score": 0.506076,
+      "relevant": false
+     },
+     {
+      "name": "MSI Creator Z16P B12UHST (i7-12700H, RTX 3080 Ti)",
+      "category": "Laptops",
+      "score": 0.487623,
+      "relevant": true
+     },
+     {
+      "name": "MSI Titan GT77 HX (i9-13980HX, RTX 4090)",
+      "category": "Laptops",
+      "score": 0.470622,
+      "relevant": true
+     },
+     {
+      "name": "Dell XPS 13 9315 (i5-1230U)",
+      "category": "Laptops",
+      "score": 0.46113,
+      "relevant": false
+     }
+    ],
+    "Combined": [
+     {
+      "name": "Dell XPS 15 9530 (i9-13900H, RTX 4060)",
+      "category": "Laptops",
+      "score": 0.028021,
+      "relevant": false
+     },
+     {
+      "name": "ASUS ROG Zephyrus G14 2024 (Ryzen 9 8945HS, RTX 4060)",
+      "category": "Laptops",
+      "score": 0.027212,
+      "relevant": false
+     },
+     {
+      "name": "Apple MacBook Pro 14\" M4",
+      "category": "Laptops",
+      "score": 0.026378,
+      "relevant": false
+     },
+     {
+      "name": "Dell XPS 13 Plus 9320 (i7-1360P)",
+      "category": "Laptops",
+      "score": 0.025575,
+      "relevant": false
+     },
+     {
+      "name": "MSI Creator Z16P B12UHST (i7-12700H, RTX 3080 Ti)",
+      "category": "Laptops",
+      "score": 0.025488,
+      "relevant": true
+     }
+    ]
+   },
+   "ndcg": {
+    "Keyword (BM25)": 0.0,
+    "Embeddings": 0.409822,
+    "Combined": 0.170968
+   }
+  },
+  {
+   "query": "make my old laptop faster without replacing it",
+   "type": "intent",
+   "rule": "SATA drives and laptop memory",
+   "relevantCount": 12,
+   "results": {
+    "Keyword (BM25)": [
+     {
+      "name": "Samsung 870 EVO 2TB SATA SSD",
+      "category": "Drives & Storage",
+      "score": 7.707854,
+      "relevant": true
+     },
+     {
+      "name": "Anker Nano II 65W GaN USB-C Charger",
+      "category": "Mobile Accessories",
+      "score": 6.041783,
+      "relevant": false
+     },
+     {
+      "name": "BenQ GW2785TC 27\" FHD IPS USB-C",
+      "category": "Monitors",
+      "score": 5.242862,
+      "relevant": false
+     },
+     {
+      "name": "Corsair Vengeance DDR5-5600 32GB SO-DIMM (2\u00d716GB)",
+      "category": "Memory",
+      "score": 5.189393,
+      "relevant": true
+     },
+     {
+      "name": "NVIDIA GeForce RTX 4070 Super 12GB",
+      "category": "Components",
+      "score": 3.621662,
+      "relevant": false
+     }
+    ],
+    "Embeddings": [
+     {
+      "name": "Crucial 8GB DDR4-2666 SO-DIMM Single",
+      "category": "Memory",
+      "score": 0.466964,
+      "relevant": true
+     },
+     {
+      "name": "Crucial 32GB DDR4-3200 SO-DIMM (2\u00d716GB)",
+      "category": "Memory",
+      "score": 0.430945,
+      "relevant": true
+     },
+     {
+      "name": "Corsair Vengeance DDR5-5600 32GB SO-DIMM (2\u00d716GB)",
+      "category": "Memory",
+      "score": 0.428392,
+      "relevant": true
+     },
+     {
+      "name": "Kingston 16GB DDR5-5600 SO-DIMM Single",
+      "category": "Memory",
+      "score": 0.421387,
+      "relevant": true
+     },
+     {
+      "name": "Corsair 32GB DDR4-3200 SO-DIMM Single",
+      "category": "Memory",
+      "score": 0.397483,
+      "relevant": true
+     }
+    ],
+    "Combined": [
+     {
+      "name": "Corsair Vengeance DDR5-5600 32GB SO-DIMM (2\u00d716GB)",
+      "category": "Memory",
+      "score": 0.031498,
+      "relevant": true
+     },
+     {
+      "name": "Crucial 32GB DDR4-3200 SO-DIMM (2\u00d716GB)",
+      "category": "Memory",
+      "score": 0.02724,
+      "relevant": true
+     },
+     {
+      "name": "Lenovo IdeaPad Gaming 3 (Ryzen 5 7535HS, RTX 3050)",
+      "category": "Laptops",
+      "score": 0.025579,
+      "relevant": false
+     },
+     {
+      "name": "Samsung 870 EVO 2TB SATA SSD",
+      "category": "Drives & Storage",
+      "score": 0.024797,
+      "relevant": true
+     },
+     {
+      "name": "Lenovo IdeaPad Slim 5 (i5-12450H)",
+      "category": "Laptops",
+      "score": 0.02381,
+      "relevant": false
+     }
+    ]
+   },
+   "ndcg": {
+    "Keyword (BM25)": 0.31488,
+    "Embeddings": 0.715186,
+    "Combined": 0.519997
+   }
+  },
+  {
+   "query": "screen that will not tire my eyes",
+   "type": "intent",
+   "rule": "Monitors listing an eye-care feature",
+   "relevantCount": 7,
+   "results": {
+    "Keyword (BM25)": [
+     {
+      "name": "Canon EOS R50 Content Creator Kit",
+      "category": "Cameras",
+      "score": 7.321679,
+      "relevant": false
+     },
+     {
+      "name": "Anker Privacy Screen Protector iPhone 15 Plus",
+      "category": "Mobile Accessories",
+      "score": 4.687393,
+      "relevant": false
+     },
+     {
+      "name": "3M Anti-Glare Privacy Filter 27\" (16:9)",
+      "category": "Accessories",
+      "score": 4.571777,
+      "relevant": false
+     },
+     {
+      "name": "Samsung Galaxy S24 Ultra Screen Protector (2-Pack)",
+      "category": "Mobile Accessories",
+      "score": 4.377025,
+      "relevant": false
+     },
+     {
+      "name": "Logitech G560 LIGHTSYNC RGB PC Speakers",
+      "category": "Audio",
+      "score": 3.980092,
+      "relevant": false
+     }
+    ],
+    "Embeddings": [
+     {
+      "name": "3M Anti-Glare Privacy Filter 27\" (16:9)",
+      "category": "Accessories",
+      "score": 0.463038,
+      "relevant": false
+     },
+     {
+      "name": "ASUS VA27EHF 27\" FHD IPS Eye Care",
+      "category": "Monitors",
+      "score": 0.421677,
+      "relevant": true
+     },
+     {
+      "name": "Samsung Galaxy Watch 6 Classic 47mm",
+      "category": "Wearables",
+      "score": 0.401419,
+      "relevant": false
+     },
+     {
+      "name": "Anker Privacy Screen Protector iPhone 15 Plus",
+      "category": "Mobile Accessories",
+      "score": 0.384217,
+      "relevant": false
+     },
+     {
+      "name": "Samsung ViewFinity S9 27\" 5K IPS",
+      "category": "Monitors",
+      "score": 0.38229,
+      "relevant": true
+     }
+    ],
+    "Combined": [
+     {
+      "name": "3M Anti-Glare Privacy Filter 27\" (16:9)",
+      "category": "Accessories",
+      "score": 0.032266,
+      "relevant": false
+     },
+     {
+      "name": "Anker Privacy Screen Protector iPhone 15 Plus",
+      "category": "Mobile Accessories",
+      "score": 0.031754,
+      "relevant": false
+     },
+     {
+      "name": "Belkin UltraGlass Screen Protector iPhone 15 Pro Max",
+      "category": "Mobile Accessories",
+      "score": 0.028814,
+      "relevant": false
+     },
+     {
+      "name": "Logitech C922 Pro Stream 1080p Webcam",
+      "category": "Cameras",
+      "score": 0.028191,
+      "relevant": false
+     },
+     {
+      "name": "Belkin TemperedCurve iPad Pro 12.9\" Screen Protector",
+      "category": "Mobile Accessories",
+      "score": 0.027799,
+      "relevant": false
+     }
+    ]
+   },
+   "ndcg": {
+    "Keyword (BM25)": 0.0,
+    "Embeddings": 0.441967,
+    "Combined": 0.097913
+   }
+  },
+  {
+   "query": "camera I can take scuba diving",
+   "type": "intent",
+   "rule": "Waterproof action cameras",
+   "relevantCount": 4,
+   "results": {
+    "Keyword (BM25)": [
+     {
+      "name": "Google Nest Hub Max (2nd Gen)",
+      "category": "Smart Home",
+      "score": 4.234387,
+      "relevant": false
+     },
+     {
+      "name": "Anker 360 Case for iPhone 15 Pro Max",
+      "category": "Mobile Accessories",
+      "score": 4.017588,
+      "relevant": false
+     },
+     {
+      "name": "Arlo Ultra 2 4K Outdoor Security Camera",
+      "category": "Smart Home",
+      "score": 3.822686,
+      "relevant": false
+     },
+     {
+      "name": "GoPro HERO12 Black",
+      "category": "Cameras",
+      "score": 3.787686,
+      "relevant": true
+     },
+     {
+      "name": "DJI Action 4 Adventure Combo",
+      "category": "Cameras",
+      "score": 3.585183,
+      "relevant": true
+     }
+    ],
+    "Embeddings": [
+     {
+      "name": "DJI Osmo Action 4",
+      "category": "Cameras",
+      "score": 0.440728,
+      "relevant": true
+     },
+     {
+      "name": "Elgato Facecam Pro 4K Streaming Webcam",
+      "category": "Cameras",
+      "score": 0.406627,
+      "relevant": false
+     },
+     {
+      "name": "GoPro HERO12 Black",
+      "category": "Cameras",
+      "score": 0.399192,
+      "relevant": true
+     },
+     {
+      "name": "Arlo Essential Indoor 2K Camera",
+      "category": "Smart Home",
+      "score": 0.387165,
+      "relevant": false
+     },
+     {
+      "name": "Sony Alpha 6700 APS-C Mirrorless (Body)",
+      "category": "Cameras",
+      "score": 0.375075,
+      "relevant": false
+     }
+    ],
+    "Combined": [
+     {
+      "name": "GoPro HERO12 Black",
+      "category": "Cameras",
+      "score": 0.031498,
+      "relevant": true
+     },
+     {
+      "name": "Arlo Essential Indoor 2K Camera",
+      "category": "Smart Home",
+      "score": 0.03055,
+      "relevant": false
+     },
+     {
+      "name": "Elgato Facecam Pro 4K Streaming Webcam",
+      "category": "Cameras",
+      "score": 0.029643,
+      "relevant": false
+     },
+     {
+      "name": "Arlo Pro 5S 2K Outdoor Camera (2-Pack)",
+      "category": "Smart Home",
+      "score": 0.029631,
+      "relevant": false
+     },
+     {
+      "name": "Sony ZV-E1 Full-Frame Vlogging Camera",
+      "category": "Cameras",
+      "score": 0.029199,
+      "relevant": false
+     }
+    ]
+   },
+   "ndcg": {
+    "Keyword (BM25)": 0.458203,
+    "Embeddings": 0.58557,
+    "Combined": 0.507896
+   }
+  },
+  {
+   "query": "wireless gaming mouse",
+   "type": "attribute",
+   "rule": "Wireless mice sold for gaming",
+   "relevantCount": 8,
+   "results": {
+    "Keyword (BM25)": [
+     {
+      "name": "Logitech G305 Lightspeed Wireless Gaming Mouse",
+      "category": "Mice",
+      "score": 10.031197,
+      "relevant": true
+     },
+     {
+      "name": "Razer Viper Mini Signature Edition Wireless",
+      "category": "Mice",
+      "score": 9.310278,
+      "relevant": true
+     },
+     {
+      "name": "SteelSeries Prime Wireless Gaming Mouse",
+      "category": "Mice",
+      "score": 8.474371,
+      "relevant": true
+     },
+     {
+      "name": "Razer DeathAdder V3 HyperSpeed Wireless",
+      "category": "Mice",
+      "score": 8.20867,
+      "relevant": true
+     },
+     {
+      "name": "Razer Pro Click Mini Wireless Mouse",
+      "category": "Mice",
+      "score": 7.175108,
+      "relevant": false
+     }
+    ],
+    "Embeddings": [
+     {
+      "name": "SteelSeries Prime Wireless Gaming Mouse",
+      "category": "Mice",
+      "score": 0.679638,
+      "relevant": true
+     },
+     {
+      "name": "Razer DeathAdder V3 HyperSpeed Wireless",
+      "category": "Mice",
+      "score": 0.638226,
+      "relevant": true
+     },
+     {
+      "name": "Logitech G305 Lightspeed Wireless Gaming Mouse",
+      "category": "Mice",
+      "score": 0.61242,
+      "relevant": true
+     },
+     {
+      "name": "Razer Viper Mini Signature Edition Wireless",
+      "category": "Mice",
+      "score": 0.588802,
+      "relevant": true
+     },
+     {
+      "name": "Razer Pro Click Mini Wireless Mouse",
+      "category": "Mice",
+      "score": 0.588044,
+      "relevant": false
+     }
+    ],
+    "Combined": [
+     {
+      "name": "Logitech G305 Lightspeed Wireless Gaming Mouse",
+      "category": "Mice",
+      "score": 0.032266,
+      "relevant": true
+     },
+     {
+      "name": "SteelSeries Prime Wireless Gaming Mouse",
+      "category": "Mice",
+      "score": 0.032266,
+      "relevant": true
+     },
+     {
+      "name": "Razer DeathAdder V3 HyperSpeed Wireless",
+      "category": "Mice",
+      "score": 0.031754,
+      "relevant": true
+     },
+     {
+      "name": "Razer Viper Mini Signature Edition Wireless",
+      "category": "Mice",
+      "score": 0.031754,
+      "relevant": true
+     },
+     {
+      "name": "Razer Pro Click Mini Wireless Mouse",
+      "category": "Mice",
+      "score": 0.030769,
+      "relevant": false
+     }
+    ]
+   },
+   "ndcg": {
+    "Keyword (BM25)": 0.64794,
+    "Embeddings": 0.805371,
+    "Combined": 0.7972
+   }
+  },
+  {
+   "query": "4K monitor with USB-C",
+   "type": "attribute",
+   "rule": "4K and USB-C in the name",
+   "relevantCount": 5,
+   "results": {
+    "Keyword (BM25)": [
+     {
+      "name": "Samsung S80PB 32\" 4K IPS USB-C",
+      "category": "Monitors",
+      "score": 13.454928,
+      "relevant": true
+     },
+     {
+      "name": "Anker 552 USB-C Hub (9-in-1)",
+      "category": "Accessories",
+      "score": 12.724431,
+      "relevant": false
+     },
+     {
+      "name": "LG 27UP850N-W 27\" 4K IPS USB-C",
+      "category": "Monitors",
+      "score": 12.336438,
+      "relevant": true
+     },
+     {
+      "name": "BenQ PD3220U 32\" 4K IPS USB-C",
+      "category": "Monitors",
+      "score": 11.945431,
+      "relevant": true
+     },
+     {
+      "name": "Dell UltraSharp U2723D 27\" 4K IPS USB-C",
+      "category": "Monitors",
+      "score": 11.789519,
+      "relevant": true
+     }
+    ],
+    "Embeddings": [
+     {
+      "name": "Samsung S80PB 32\" 4K IPS USB-C",
+      "category": "Monitors",
+      "score": 0.595213,
+      "relevant": true
+     },
+     {
+      "name": "LG 27UP850N-W 27\" 4K IPS USB-C",
+      "category": "Monitors",
+      "score": 0.589835,
+      "relevant": true
+     },
+     {
+      "name": "Anker 552 USB-C Hub (9-in-1)",
+      "category": "Accessories",
+      "score": 0.56354,
+      "relevant": false
+     },
+     {
+      "name": "Cable Matters 10G USB-C Hub with Card Reader",
+      "category": "Accessories",
+      "score": 0.523659,
+      "relevant": false
+     },
+     {
+      "name": "Belkin Connect Pro 12-in-1 USB-C Hub",
+      "category": "Accessories",
+      "score": 0.520149,
+      "relevant": false
+     }
+    ],
+    "Combined": [
+     {
+      "name": "Samsung S80PB 32\" 4K IPS USB-C",
+      "category": "Monitors",
+      "score": 0.032787,
+      "relevant": true
+     },
+     {
+      "name": "LG 27UP850N-W 27\" 4K IPS USB-C",
+      "category": "Monitors",
+      "score": 0.032002,
+      "relevant": true
+     },
+     {
+      "name": "Anker 552 USB-C Hub (9-in-1)",
+      "category": "Accessories",
+      "score": 0.032002,
+      "relevant": false
+     },
+     {
+      "name": "Dell UltraSharp U2723D 27\" 4K IPS USB-C",
+      "category": "Monitors",
+      "score": 0.030536,
+      "relevant": true
+     },
+     {
+      "name": "BenQ PD3220U 32\" 4K IPS USB-C",
+      "category": "Monitors",
+      "score": 0.030331,
+      "relevant": true
+     }
+    ]
+   },
+   "ndcg": {
+    "Keyword (BM25)": 0.884053,
+    "Embeddings": 0.883048,
+    "Combined": 0.937413
+   }
+  },
+  {
+   "query": "noise cancelling wireless earbuds",
+   "type": "attribute",
+   "rule": "In-ear with ANC",
+   "relevantCount": 5,
+   "results": {
+    "Keyword (BM25)": [
+     {
+      "name": "SteelSeries Arctis Nova 1 Wired Gaming Headset",
+      "category": "Audio",
+      "score": 12.671087,
+      "relevant": false
+     },
+     {
+      "name": "Sony WH-1000XM5 Wireless Headphones",
+      "category": "Audio",
+      "score": 10.92947,
+      "relevant": false
+     },
+     {
+      "name": "Bose QuietComfort Earbuds II",
+      "category": "Audio",
+      "score": 10.185338,
+      "relevant": true
+     },
+     {
+      "name": "Jabra Evolve2 Buds UC Wireless Earbuds",
+      "category": "Audio",
+      "score": 8.801341,
+      "relevant": true
+     },
+     {
+      "name": "Sony WF-1000XM5 Wireless Earbuds",
+      "category": "Audio",
+      "score": 7.310211,
+      "relevant": true
+     }
+    ],
+    "Embeddings": [
+     {
+      "name": "Bose QuietComfort Earbuds II",
+      "category": "Audio",
+      "score": 0.526709,
+      "relevant": true
+     },
+     {
+      "name": "Sony WH-1000XM5 Wireless Headphones",
+      "category": "Audio",
+      "score": 0.504591,
+      "relevant": false
+     },
+     {
+      "name": "Sony WF-1000XM5 Wireless Earbuds",
+      "category": "Audio",
+      "score": 0.423261,
+      "relevant": true
+     },
+     {
+      "name": "Jabra Evolve2 Buds UC Wireless Earbuds",
+      "category": "Audio",
+      "score": 0.422742,
+      "relevant": true
+     },
+     {
+      "name": "Sennheiser HD 660S2 Open-Back Headphones",
+      "category": "Audio",
+      "score": 0.41574,
+      "relevant": false
+     }
+    ],
+    "Combined": [
+     {
+      "name": "Bose QuietComfort Earbuds II",
+      "category": "Audio",
+      "score": 0.032266,
+      "relevant": true
+     },
+     {
+      "name": "Sony WH-1000XM5 Wireless Headphones",
+      "category": "Audio",
+      "score": 0.032258,
+      "relevant": false
+     },
+     {
+      "name": "SteelSeries Arctis Nova 1 Wired Gaming Headset",
+      "category": "Audio",
+      "score": 0.031545,
+      "relevant": false
+     },
+     {
+      "name": "Sony WF-1000XM5 Wireless Earbuds",
+      "category": "Audio",
+      "score": 0.031258,
+      "relevant": true
+     },
+     {
+      "name": "Jabra Evolve2 Buds UC Wireless Earbuds",
+      "category": "Audio",
+      "score": 0.03125,
+      "relevant": true
+     }
+    ]
+   },
+   "ndcg": {
+    "Keyword (BM25)": 0.567665,
+    "Embeddings": 0.767862,
+    "Combined": 0.737245
+   }
+  },
+  {
+   "query": "tenkeyless mechanical keyboard",
+   "type": "attribute",
+   "rule": "TKL layout",
+   "relevantCount": 9,
+   "results": {
+    "Keyword (BM25)": [
+     {
+      "name": "Keychron K8 Pro QMK TKL Keyboard",
+      "category": "Keyboards",
+      "score": 11.138079,
+      "relevant": true
+     },
+     {
+      "name": "Keychron C3 Pro TKL Wired Keyboard",
+      "category": "Keyboards",
+      "score": 8.895715,
+      "relevant": true
+     },
+     {
+      "name": "Keychron K3 Ultra-Slim Low-Profile TKL",
+      "category": "Keyboards",
+      "score": 7.355335,
+      "relevant": true
+     },
+     {
+      "name": "Dell Alienware m18 R2 (i9-14900HX, RTX 4090)",
+      "category": "Laptops",
+      "score": 6.236073,
+      "relevant": false
+     },
+     {
+      "name": "MSI Titan GT77 HX (i9-13980HX, RTX 4090)",
+      "category": "Laptops",
+      "score": 6.123558,
+      "relevant": false
+     }
+    ],
+    "Embeddings": [
+     {
+      "name": "Microsoft Sculpt Ergonomic Desktop Keyboard",
+      "category": "Keyboards",
+      "score": 0.513676,
+      "relevant": false
+     },
+     {
+      "name": "Keychron K3 Ultra-Slim Low-Profile TKL",
+      "category": "Keyboards",
+      "score": 0.507026,
+      "relevant": true
+     },
+     {
+      "name": "Keychron Q3 Max QMK TKL Keyboard",
+      "category": "Keyboards",
+      "score": 0.49146,
+      "relevant": true
+     },
+     {
+      "name": "Keychron Q1 Pro 75% QMK Keyboard",
+      "category": "Keyboards",
+      "score": 0.487429,
+      "relevant": false
+     },
+     {
+      "name": "Keychron K8 Pro QMK TKL Keyboard",
+      "category": "Keyboards",
+      "score": 0.483192,
+      "relevant": true
+     }
+    ],
+    "Combined": [
+     {
+      "name": "Keychron K3 Ultra-Slim Low-Profile TKL",
+      "category": "Keyboards",
+      "score": 0.032002,
+      "relevant": true
+     },
+     {
+      "name": "Keychron K8 Pro QMK TKL Keyboard",
+      "category": "Keyboards",
+      "score": 0.031778,
+      "relevant": true
+     },
+     {
+      "name": "Keychron C3 Pro TKL Wired Keyboard",
+      "category": "Keyboards",
+      "score": 0.031281,
+      "relevant": true
+     },
+     {
+      "name": "Keychron Q3 Max QMK TKL Keyboard",
+      "category": "Keyboards",
+      "score": 0.031025,
+      "relevant": true
+     },
+     {
+      "name": "Microsoft Sculpt Ergonomic Desktop Keyboard",
+      "category": "Keyboards",
+      "score": 0.030679,
+      "relevant": false
+     }
+    ]
+   },
+   "ndcg": {
+    "Keyword (BM25)": 0.58459,
+    "Embeddings": 0.514622,
+    "Combined": 0.676243
+   }
+  },
+  {
+   "query": "colour laser printer",
+   "type": "attribute",
+   "rule": "Colour laser",
+   "relevantCount": 3,
+   "results": {
+    "Keyword (BM25)": [
+     {
+      "name": "Brother HL-L3270CDW Compact Colour Laser",
+      "category": "Printers",
+      "score": 14.65917,
+      "relevant": true
+     },
+     {
+      "name": "Brother HL-L8360CDW Colour Laser Printer",
+      "category": "Printers",
+      "score": 13.260569,
+      "relevant": true
+     },
+     {
+      "name": "Brother MFC-L8900CDW Colour Laser All-in-One",
+      "category": "Printers",
+      "score": 12.555695,
+      "relevant": true
+     },
+     {
+      "name": "HP LaserJet Pro M404dn Monochrome Printer",
+      "category": "Printers",
+      "score": 9.905394,
+      "relevant": false
+     },
+     {
+      "name": "Canon MAXIFY GX6020 MegaTank Business Printer",
+      "category": "Printers",
+      "score": 7.787099,
+      "relevant": false
+     }
+    ],
+    "Embeddings": [
+     {
+      "name": "Brother HL-L8360CDW Colour Laser Printer",
+      "category": "Printers",
+      "score": 0.634878,
+      "relevant": true
+     },
+     {
+      "name": "Canon PIXMA TS8370 All-in-One Inkjet Printer",
+      "category": "Printers",
+      "score": 0.629153,
+      "relevant": false
+     },
+     {
+      "name": "Brother HL-L3270CDW Compact Colour Laser",
+      "category": "Printers",
+      "score": 0.608139,
+      "relevant": true
+     },
+     {
+      "name": "HP LaserJet MFP M236sdw All-in-One Laser",
+      "category": "Printers",
+      "score": 0.565089,
+      "relevant": false
+     },
+     {
+      "name": "Epson SureColor P700 13\" Photo Printer",
+      "category": "Printers",
+      "score": 0.558682,
+      "relevant": false
+     }
+    ],
+    "Combined": [
+     {
+      "name": "Brother HL-L8360CDW Colour Laser Printer",
+      "category": "Printers",
+      "score": 0.032522,
+      "relevant": true
+     },
+     {
+      "name": "Brother HL-L3270CDW Compact Colour Laser",
+      "category": "Printers",
+      "score": 0.032266,
+      "relevant": true
+     },
+     {
+      "name": "Canon PIXMA TS8370 All-in-One Inkjet Printer",
+      "category": "Printers",
+      "score": 0.030835,
+      "relevant": false
+     },
+     {
+      "name": "Brother MFC-L8900CDW Colour Laser All-in-One",
+      "category": "Printers",
+      "score": 0.030798,
+      "relevant": true
+     },
+     {
+      "name": "HP LaserJet Pro M404dn Monochrome Printer",
+      "category": "Printers",
+      "score": 0.030777,
+      "relevant": false
+     }
+    ]
+   },
+   "ndcg": {
+    "Keyword (BM25)": 1.0,
+    "Embeddings": 0.860344,
+    "Combined": 0.967468
+   }
+  },
+  {
+   "query": "34 inch ultrawide monitor",
+   "type": "attribute",
+   "rule": "34 inch, 21:9",
+   "relevantCount": 4,
+   "results": {
+    "Keyword (BM25)": [
+     {
+      "name": "LG 34GP950G-B 34\" WQHD Nano IPS 160Hz",
+      "category": "Monitors",
+      "score": 15.857451,
+      "relevant": true
+     },
+     {
+      "name": "Samsung Odyssey G8 34\" WQHD OLED 175Hz",
+      "category": "Monitors",
+      "score": 14.698409,
+      "relevant": true
+     },
+     {
+      "name": "Dell U3423WE 34\" WQHD IPS USB-C",
+      "category": "Monitors",
+      "score": 14.614156,
+      "relevant": true
+     },
+     {
+      "name": "ASUS ProArt PA34VCNV 34\" WQHD IPS",
+      "category": "Monitors",
+      "score": 11.751018,
+      "relevant": true
+     },
+     {
+      "name": "LG 40WP95C-W 40\" WQHD+ IPS Curved USB-C",
+      "category": "Monitors",
+      "score": 8.620046,
+      "relevant": false
+     }
+    ],
+    "Embeddings": [
+     {
+      "name": "LG 34GP950G-B 34\" WQHD Nano IPS 160Hz",
+      "category": "Monitors",
+      "score": 0.668493,
+      "relevant": true
+     },
+     {
+      "name": "Dell U3423WE 34\" WQHD IPS USB-C",
+      "category": "Monitors",
+      "score": 0.611199,
+      "relevant": true
+     },
+     {
+      "name": "LG 40WP95C-W 40\" WQHD+ IPS Curved USB-C",
+      "category": "Monitors",
+      "score": 0.566083,
+      "relevant": false
+     },
+     {
+      "name": "Samsung Odyssey G8 34\" WQHD OLED 175Hz",
+      "category": "Monitors",
+      "score": 0.55831,
+      "relevant": true
+     },
+     {
+      "name": "ASUS ProArt PA34VCNV 34\" WQHD IPS",
+      "category": "Monitors",
+      "score": 0.508712,
+      "relevant": true
+     }
+    ],
+    "Combined": [
+     {
+      "name": "LG 34GP950G-B 34\" WQHD Nano IPS 160Hz",
+      "category": "Monitors",
+      "score": 0.032787,
+      "relevant": true
+     },
+     {
+      "name": "Dell U3423WE 34\" WQHD IPS USB-C",
+      "category": "Monitors",
+      "score": 0.032002,
+      "relevant": true
+     },
+     {
+      "name": "Samsung Odyssey G8 34\" WQHD OLED 175Hz",
+      "category": "Monitors",
+      "score": 0.031754,
+      "relevant": true
+     },
+     {
+      "name": "LG 40WP95C-W 40\" WQHD+ IPS Curved USB-C",
+      "category": "Monitors",
+      "score": 0.031258,
+      "relevant": false
+     },
+     {
+      "name": "ASUS ProArt PA34VCNV 34\" WQHD IPS",
+      "category": "Monitors",
+      "score": 0.03101,
+      "relevant": true
+     }
+    ]
+   },
+   "ndcg": {
+    "Keyword (BM25)": 1.0,
+    "Embeddings": 0.95583,
+    "Combined": 0.982892
+   }
+  },
+  {
+   "query": "2TB portable SSD",
+   "type": "attribute",
+   "rule": "Portable and 2TB",
+   "relevantCount": 3,
+   "results": {
+    "Keyword (BM25)": [
+     {
+      "name": "Kingston XS2000 2TB Portable SSD",
+      "category": "Drives & Storage",
+      "score": 13.002023,
+      "relevant": true
+     },
+     {
+      "name": "SanDisk Extreme Pro 2TB Portable SSD V2",
+      "category": "Drives & Storage",
+      "score": 11.118786,
+      "relevant": true
+     },
+     {
+      "name": "WD Blue 2TB 2.5\" Laptop HDD",
+      "category": "Drives & Storage",
+      "score": 11.023368,
+      "relevant": false
+     },
+     {
+      "name": "Samsung T7 Shield 2TB Portable SSD",
+      "category": "Drives & Storage",
+      "score": 9.555165,
+      "relevant": true
+     },
+     {
+      "name": "Crucial X9 Pro 1TB Portable SSD",
+      "category": "Drives & Storage",
+      "score": 7.737592,
+      "relevant": false
+     }
+    ],
+    "Embeddings": [
+     {
+      "name": "WD Blue 2TB 2.5\" Laptop HDD",
+      "category": "Drives & Storage",
+      "score": 0.709739,
+      "relevant": false
+     },
+     {
+      "name": "Kingston XS2000 2TB Portable SSD",
+      "category": "Drives & Storage",
+      "score": 0.658541,
+      "relevant": true
+     },
+     {
+      "name": "WD My Passport SSD 4TB Portable",
+      "category": "Drives & Storage",
+      "score": 0.658312,
+      "relevant": false
+     },
+     {
+      "name": "Samsung 870 EVO 2TB SATA SSD",
+      "category": "Drives & Storage",
+      "score": 0.656096,
+      "relevant": false
+     },
+     {
+      "name": "SanDisk Extreme Pro 2TB Portable SSD V2",
+      "category": "Drives & Storage",
+      "score": 0.645689,
+      "relevant": true
+     }
+    ],
+    "Combined": [
+     {
+      "name": "Kingston XS2000 2TB Portable SSD",
+      "category": "Drives & Storage",
+      "score": 0.032522,
+      "relevant": true
+     },
+     {
+      "name": "WD Blue 2TB 2.5\" Laptop HDD",
+      "category": "Drives & Storage",
+      "score": 0.032266,
+      "relevant": false
+     },
+     {
+      "name": "SanDisk Extreme Pro 2TB Portable SSD V2",
+      "category": "Drives & Storage",
+      "score": 0.031514,
+      "relevant": true
+     },
+     {
+      "name": "Samsung 870 EVO 2TB SATA SSD",
+      "category": "Drives & Storage",
+      "score": 0.030777,
+      "relevant": false
+     },
+     {
+      "name": "Crucial X9 Pro 1TB Portable SSD",
+      "category": "Drives & Storage",
+      "score": 0.030536,
+      "relevant": false
+     }
+    ]
+   },
+   "ndcg": {
+    "Keyword (BM25)": 0.967468,
+    "Embeddings": 0.477624,
+    "Combined": 0.845185
+   }
+  },
+  {
+   "query": "laptop with RTX 4090",
+   "type": "attribute",
+   "rule": "RTX 4090 in the specification",
+   "relevantCount": 3,
+   "results": {
+    "Keyword (BM25)": [
+     {
+      "name": "MSI Titan GT77 HX (i9-13980HX, RTX 4090)",
+      "category": "Laptops",
+      "score": 11.990546,
+      "relevant": true
+     },
+     {
+      "name": "Dell Alienware m18 R2 (i9-14900HX, RTX 4090)",
+      "category": "Laptops",
+      "score": 11.354415,
+      "relevant": true
+     },
+     {
+      "name": "NVIDIA GeForce RTX 4090 24GB Founders Edition",
+      "category": "Components",
+      "score": 9.571151,
+      "relevant": false
+     },
+     {
+      "name": "Razer Blade 16 (i9-13950HX, RTX 4090)",
+      "category": "Laptops",
+      "score": 9.483519,
+      "relevant": true
+     },
+     {
+      "name": "NVIDIA GeForce RTX 4080 Super 16GB",
+      "category": "Components",
+      "score": 8.252217,
+      "relevant": false
+     }
+    ],
+    "Embeddings": [
+     {
+      "name": "MSI Titan GT77 HX (i9-13980HX, RTX 4090)",
+      "category": "Laptops",
+      "score": 0.548199,
+      "relevant": true
+     },
+     {
+      "name": "NVIDIA GeForce RTX 4080 Super 16GB",
+      "category": "Components",
+      "score": 0.545065,
+      "relevant": false
+     },
+     {
+      "name": "ASUS ROG Zephyrus G14 2024 (Ryzen 9 8945HS, RTX 4060)",
+      "category": "Laptops",
+      "score": 0.52841,
+      "relevant": false
+     },
+     {
+      "name": "NVIDIA GeForce RTX 4090 24GB Founders Edition",
+      "category": "Components",
+      "score": 0.507309,
+      "relevant": false
+     },
+     {
+      "name": "Lenovo Legion Pro 7i Gen 9 (i9-14900HX, RTX 4080)",
+      "category": "Laptops",
+      "score": 0.47562,
+      "relevant": false
+     }
+    ],
+    "Combined": [
+     {
+      "name": "MSI Titan GT77 HX (i9-13980HX, RTX 4090)",
+      "category": "Laptops",
+      "score": 0.032787,
+      "relevant": true
+     },
+     {
+      "name": "NVIDIA GeForce RTX 4080 Super 16GB",
+      "category": "Components",
+      "score": 0.031514,
+      "relevant": false
+     },
+     {
+      "name": "NVIDIA GeForce RTX 4090 24GB Founders Edition",
+      "category": "Components",
+      "score": 0.031498,
+      "relevant": false
+     },
+     {
+      "name": "Razer Blade 16 (i9-13950HX, RTX 4090)",
+      "category": "Laptops",
+      "score": 0.02971,
+      "relevant": true
+     },
+     {
+      "name": "ASUS ROG Zephyrus G14 2024 (Ryzen 9 8945HS, RTX 4060)",
+      "category": "Laptops",
+      "score": 0.029572,
+      "relevant": false
+     }
+    ]
+   },
+   "ndcg": {
+    "Keyword (BM25)": 0.967468,
+    "Embeddings": 0.469279,
+    "Combined": 0.807038
+   }
+  },
+  {
+   "query": "Wi-Fi 7 router",
+   "type": "attribute",
+   "rule": "Wi-Fi 7 routers and mesh",
+   "relevantCount": 4,
+   "results": {
+    "Keyword (BM25)": [
+     {
+      "name": "Netgear Nighthawk RS700S Wi-Fi 7 Router",
+      "category": "Networking",
+      "score": 20.606874,
+      "relevant": true
+     },
+     {
+      "name": "TP-Link Archer BE800 Wi-Fi 7 Router",
+      "category": "Networking",
+      "score": 19.377007,
+      "relevant": true
+     },
+     {
+      "name": "TP-Link Archer AX73 Wi-Fi 6 Router",
+      "category": "Networking",
+      "score": 19.181929,
+      "relevant": false
+     },
+     {
+      "name": "ASUS ROG Rapture GT-BE98 Wi-Fi 7 Gaming Router",
+      "category": "Networking",
+      "score": 18.550134,
+      "relevant": true
+     },
+     {
+      "name": "TP-Link Archer AXE300 Wi-Fi 6E Router",
+      "category": "Networking",
+      "score": 17.165553,
+      "relevant": false
+     }
+    ],
+    "Embeddings": [
+     {
+      "name": "TP-Link Archer AX73 Wi-Fi 6 Router",
+      "category": "Networking",
+      "score": 0.618738,
+      "relevant": false
+     },
+     {
+      "name": "TP-Link Deco BE65 Wi-Fi 7 Mesh 3-Pack",
+      "category": "Networking",
+      "score": 0.592471,
+      "relevant": true
+     },
+     {
+      "name": "Netgear Nighthawk RS700S Wi-Fi 7 Router",
+      "category": "Networking",
+      "score": 0.573209,
+      "relevant": true
+     },
+     {
+      "name": "TP-Link Archer BE800 Wi-Fi 7 Router",
+      "category": "Networking",
+      "score": 0.50746,
+      "relevant": true
+     },
+     {
+      "name": "TP-Link Archer AXE300 Wi-Fi 6E Router",
+      "category": "Networking",
+      "score": 0.506567,
+      "relevant": false
+     }
+    ],
+    "Combined": [
+     {
+      "name": "Netgear Nighthawk RS700S Wi-Fi 7 Router",
+      "category": "Networking",
+      "score": 0.032266,
+      "relevant": true
+     },
+     {
+      "name": "TP-Link Archer AX73 Wi-Fi 6 Router",
+      "category": "Networking",
+      "score": 0.032266,
+      "relevant": false
+     },
+     {
+      "name": "TP-Link Archer BE800 Wi-Fi 7 Router",
+      "category": "Networking",
+      "score": 0.031754,
+      "relevant": true
+     },
+     {
+      "name": "TP-Link Deco BE65 Wi-Fi 7 Mesh 3-Pack",
+      "category": "Networking",
+      "score": 0.031281,
+      "relevant": true
+     },
+     {
+      "name": "TP-Link Archer AXE300 Wi-Fi 6E Router",
+      "category": "Networking",
+      "score": 0.030769,
+      "relevant": false
+     }
+    ]
+   },
+   "ndcg": {
+    "Keyword (BM25)": 0.943866,
+    "Embeddings": 0.727136,
+    "Combined": 0.892754
+   }
+  },
+  {
+   "query": "32GB DDR5 laptop memory",
+   "type": "attribute",
+   "rule": "DDR5 SO-DIMM, 32GB kit",
+   "relevantCount": 2,
+   "results": {
+    "Keyword (BM25)": [
+     {
+      "name": "Corsair Vengeance DDR5-5600 32GB SO-DIMM (2\u00d716GB)",
+      "category": "Memory",
+      "score": 11.737732,
+      "relevant": true
+     },
+     {
+      "name": "Kingston Fury Impact DDR5-4800 32GB SO-DIMM (2\u00d716GB)",
+      "category": "Memory",
+      "score": 9.986689,
+      "relevant": true
+     },
+     {
+      "name": "Kingston 64GB DDR5-4800 SO-DIMM (2\u00d732GB)",
+      "category": "Memory",
+      "score": 9.254463,
+      "relevant": false
+     },
+     {
+      "name": "Corsair Vengeance DDR5-6000 32GB (2\u00d716GB)",
+      "category": "Memory",
+      "score": 9.182057,
+      "relevant": false
+     },
+     {
+      "name": "Corsair Dominator Titanium DDR5-7200 32GB (2\u00d716GB)",
+      "category": "Memory",
+      "score": 9.035974,
+      "relevant": false
+     }
+    ],
+    "Embeddings": [
+     {
+      "name": "Crucial 32GB DDR4-3200 SO-DIMM (2\u00d716GB)",
+      "category": "Memory",
+      "score": 0.667812,
+      "relevant": false
+     },
+     {
+      "name": "Kingston 64GB DDR5-4800 SO-DIMM (2\u00d732GB)",
+      "category": "Memory",
+      "score": 0.653598,
+      "relevant": false
+     },
+     {
+      "name": "Crucial 8GB DDR4-2666 SO-DIMM Single",
+      "category": "Memory",
+      "score": 0.64288,
+      "relevant": false
+     },
+     {
+      "name": "Kingston 16GB DDR5-5600 SO-DIMM Single",
+      "category": "Memory",
+      "score": 0.638132,
+      "relevant": false
+     },
+     {
+      "name": "Crucial 16GB DDR4-3200 SO-DIMM Single",
+      "category": "Memory",
+      "score": 0.633312,
+      "relevant": false
+     }
+    ],
+    "Combined": [
+     {
+      "name": "Kingston 64GB DDR5-4800 SO-DIMM (2\u00d732GB)",
+      "category": "Memory",
+      "score": 0.032002,
+      "relevant": false
+     },
+     {
+      "name": "Crucial 32GB DDR4-3200 SO-DIMM (2\u00d716GB)",
+      "category": "Memory",
+      "score": 0.031319,
+      "relevant": false
+     },
+     {
+      "name": "Corsair Vengeance DDR5-5600 32GB SO-DIMM (2\u00d716GB)",
+      "category": "Memory",
+      "score": 0.030886,
+      "relevant": true
+     },
+     {
+      "name": "Kingston Fury Impact DDR5-4800 32GB SO-DIMM (2\u00d716GB)",
+      "category": "Memory",
+      "score": 0.030835,
+      "relevant": true
+     },
+     {
+      "name": "Kingston 16GB DDR5-5600 SO-DIMM Single",
+      "category": "Memory",
+      "score": 0.029911,
+      "relevant": false
+     }
+    ]
+   },
+   "ndcg": {
+    "Keyword (BM25)": 1.0,
+    "Embeddings": 0.378002,
+    "Combined": 0.570642
+   }
+  },
+  {
+   "query": "WH-1000XM5",
+   "type": "lookup",
+   "rule": "",
+   "relevantCount": 1,
+   "results": {
+    "Keyword (BM25)": [
+     {
+      "name": "Sony WH-1000XM5 Wireless Headphones",
+      "category": "Audio",
+      "score": 23.808461,
+      "relevant": true
+     },
+     {
+      "name": "Sony WH-CH720N Lightweight ANC Headphones",
+      "category": "Audio",
+      "score": 7.680604,
+      "relevant": false
+     },
+     {
+      "name": "Sony WF-1000XM5 Wireless Earbuds",
+      "category": "Audio",
+      "score": 7.588924,
+      "relevant": false
+     }
+    ],
+    "Embeddings": [
+     {
+      "name": "Sony WH-1000XM5 Wireless Headphones",
+      "category": "Audio",
+      "score": 0.448935,
+      "relevant": true
+     },
+     {
+      "name": "LG 40WP95C-W 40\" WQHD+ IPS Curved USB-C",
+      "category": "Monitors",
+      "score": 0.41892,
+      "relevant": false
+     },
+     {
+      "name": "SteelSeries Aerox 9 Wireless Ultra-Light",
+      "category": "Mice",
+      "score": 0.36476,
+      "relevant": false
+     },
+     {
+      "name": "LG 34GP950G-B 34\" WQHD Nano IPS 160Hz",
+      "category": "Monitors",
+      "score": 0.355209,
+      "relevant": false
+     },
+     {
+      "name": "Sony WF-1000XM5 Wireless Earbuds",
+      "category": "Audio",
+      "score": 0.32171,
+      "relevant": false
+     }
+    ],
+    "Combined": [
+     {
+      "name": "Sony WH-1000XM5 Wireless Headphones",
+      "category": "Audio",
+      "score": 0.032787,
+      "relevant": true
+     },
+     {
+      "name": "Sony WF-1000XM5 Wireless Earbuds",
+      "category": "Audio",
+      "score": 0.031258,
+      "relevant": false
+     },
+     {
+      "name": "Apple MacBook Air 15\" M3",
+      "category": "Laptops",
+      "score": 0.028543,
+      "relevant": false
+     },
+     {
+      "name": "Dell XPS 13 9315 (i5-1230U)",
+      "category": "Laptops",
+      "score": 0.028259,
+      "relevant": false
+     },
+     {
+      "name": "LG Gram 14 (i7-1360P)",
+      "category": "Laptops",
+      "score": 0.028169,
+      "relevant": false
+     }
+    ]
+   },
+   "ndcg": {
+    "Keyword (BM25)": 1.0,
+    "Embeddings": 1.0,
+    "Combined": 1.0
+   }
+  },
+  {
+   "query": "RTX 4070 Super",
+   "type": "lookup",
+   "rule": "",
+   "relevantCount": 1,
+   "results": {
+    "Keyword (BM25)": [
+     {
+      "name": "NVIDIA GeForce RTX 4070 Ti Super 16GB",
+      "category": "Components",
+      "score": 15.701138,
+      "relevant": false
+     },
+     {
+      "name": "MSI Vector GP68HX (i9-13980HX, RTX 4070 Ti)",
+      "category": "Laptops",
+      "score": 15.440888,
+      "relevant": false
+     },
+     {
+      "name": "NVIDIA GeForce RTX 4070 Super 12GB",
+      "category": "Components",
+      "score": 15.166153,
+      "relevant": true
+     },
+     {
+      "name": "HP OMEN 16 (i7-13700H, RTX 4070)",
+      "category": "Laptops",
+      "score": 10.561422,
+      "relevant": false
+     },
+     {
+      "name": "Razer Blade 14 (Ryzen 9 7940HX, RTX 4070)",
+      "category": "Laptops",
+      "score": 9.867485,
+      "relevant": false
+     }
+    ],
+    "Embeddings": [
+     {
+      "name": "NVIDIA GeForce RTX 4070 Super 12GB",
+      "category": "Components",
+      "score": 0.623526,
+      "relevant": true
+     },
+     {
+      "name": "MSI Vector GP68HX (i9-13980HX, RTX 4070 Ti)",
+      "category": "Laptops",
+      "score": 0.604375,
+      "relevant": false
+     },
+     {
+      "name": "NVIDIA GeForce RTX 4070 Ti Super 16GB",
+      "category": "Components",
+      "score": 0.602882,
+      "relevant": false
+     },
+     {
+      "name": "NVIDIA GeForce RTX 4080 Super 16GB",
+      "category": "Components",
+      "score": 0.584695,
+      "relevant": false
+     },
+     {
+      "name": "NVIDIA GeForce RTX 4060 8GB",
+      "category": "Components",
+      "score": 0.565021,
+      "relevant": false
+     }
+    ],
+    "Combined": [
+     {
+      "name": "NVIDIA GeForce RTX 4070 Ti Super 16GB",
+      "category": "Components",
+      "score": 0.032266,
+      "relevant": false
+     },
+     {
+      "name": "NVIDIA GeForce RTX 4070 Super 12GB",
+      "category": "Components",
+      "score": 0.032266,
+      "relevant": true
+     },
+     {
+      "name": "MSI Vector GP68HX (i9-13980HX, RTX 4070 Ti)",
+      "category": "Laptops",
+      "score": 0.032258,
+      "relevant": false
+     },
+     {
+      "name": "NVIDIA GeForce RTX 4080 Super 16GB",
+      "category": "Components",
+      "score": 0.030777,
+      "relevant": false
+     },
+     {
+      "name": "HP OMEN 16 (i7-13700H, RTX 4070)",
+      "category": "Laptops",
+      "score": 0.02971,
+      "relevant": false
+     }
+    ]
+   },
+   "ndcg": {
+    "Keyword (BM25)": 0.5,
+    "Embeddings": 1.0,
+    "Combined": 0.63093
+   }
+  },
+  {
+   "query": "MX Master 3S",
+   "type": "lookup",
+   "rule": "",
+   "relevantCount": 1,
+   "results": {
+    "Keyword (BM25)": [
+     {
+      "name": "Logitech MX Master 3S Wireless Mouse",
+      "category": "Mice",
+      "score": 18.128901,
+      "relevant": true
+     },
+     {
+      "name": "Logitech MX Anywhere 3S Compact Wireless",
+      "category": "Mice",
+      "score": 16.604828,
+      "relevant": false
+     },
+     {
+      "name": "Logitech MX Master 3 for Mac Wireless",
+      "category": "Mice",
+      "score": 11.524926,
+      "relevant": false
+     },
+     {
+      "name": "Logitech MX Mechanical Full-Size",
+      "category": "Keyboards",
+      "score": 9.41473,
+      "relevant": false
+     },
+     {
+      "name": "Garmin Venu 3S (41mm)",
+      "category": "Wearables",
+      "score": 7.019021,
+      "relevant": false
+     }
+    ],
+    "Embeddings": [
+     {
+      "name": "Logitech MX Master 3S Wireless Mouse",
+      "category": "Mice",
+      "score": 0.583117,
+      "relevant": true
+     },
+     {
+      "name": "Logitech MX Mechanical Full-Size",
+      "category": "Keyboards",
+      "score": 0.523037,
+      "relevant": false
+     },
+     {
+      "name": "Logitech MX Anywhere 3S Compact Wireless",
+      "category": "Mice",
+      "score": 0.511343,
+      "relevant": false
+     },
+     {
+      "name": "Logitech MX Master 3 for Mac Wireless",
+      "category": "Mice",
+      "score": 0.50991,
+      "relevant": false
+     },
+     {
+      "name": "Logitech MX Keys S Full-Size Wireless",
+      "category": "Keyboards",
+      "score": 0.432513,
+      "relevant": false
+     }
+    ],
+    "Combined": [
+     {
+      "name": "Logitech MX Master 3S Wireless Mouse",
+      "category": "Mice",
+      "score": 0.032787,
+      "relevant": true
+     },
+     {
+      "name": "Logitech MX Anywhere 3S Compact Wireless",
+      "category": "Mice",
+      "score": 0.032002,
+      "relevant": false
+     },
+     {
+      "name": "Logitech MX Mechanical Full-Size",
+      "category": "Keyboards",
+      "score": 0.031754,
+      "relevant": false
+     },
+     {
+      "name": "Logitech MX Master 3 for Mac Wireless",
+      "category": "Mice",
+      "score": 0.031498,
+      "relevant": false
+     },
+     {
+      "name": "Logitech MX Keys S Full-Size Wireless",
+      "category": "Keyboards",
+      "score": 0.029469,
+      "relevant": false
+     }
+    ]
+   },
+   "ndcg": {
+    "Keyword (BM25)": 1.0,
+    "Embeddings": 1.0,
+    "Combined": 1.0
+   }
+  },
+  {
+   "query": "TL-SG108",
+   "type": "lookup",
+   "rule": "",
+   "relevantCount": 1,
+   "results": {
+    "Keyword (BM25)": [
+     {
+      "name": "TP-Link TL-SG108 8-Port Gigabit Switch",
+      "category": "Networking",
+      "score": 22.06808,
+      "relevant": true
+     },
+     {
+      "name": "TP-Link TL-SG2210P Managed 10-Port Switch",
+      "category": "Networking",
+      "score": 6.486701,
+      "relevant": false
+     }
+    ],
+    "Embeddings": [
+     {
+      "name": "TP-Link TL-SG108 8-Port Gigabit Switch",
+      "category": "Networking",
+      "score": 0.52293,
+      "relevant": true
+     },
+     {
+      "name": "TP-Link TL-SG2210P Managed 10-Port Switch",
+      "category": "Networking",
+      "score": 0.461908,
+      "relevant": false
+     },
+     {
+      "name": "Corsair K70 RGB Pro TKL Gaming Keyboard",
+      "category": "Keyboards",
+      "score": 0.420963,
+      "relevant": false
+     },
+     {
+      "name": "Logitech G PRO X TKL Wired Keyboard",
+      "category": "Keyboards",
+      "score": 0.375168,
+      "relevant": false
+     },
+     {
+      "name": "Keychron K8 Pro QMK TKL Keyboard",
+      "category": "Keyboards",
+      "score": 0.373202,
+      "relevant": false
+     }
+    ],
+    "Combined": [
+     {
+      "name": "TP-Link TL-SG108 8-Port Gigabit Switch",
+      "category": "Networking",
+      "score": 0.032787,
+      "relevant": true
+     },
+     {
+      "name": "TP-Link TL-SG2210P Managed 10-Port Switch",
+      "category": "Networking",
+      "score": 0.032258,
+      "relevant": false
+     },
+     {
+      "name": "LG Gram 14 (i7-1360P)",
+      "category": "Laptops",
+      "score": 0.025038,
+      "relevant": false
+     },
+     {
+      "name": "Lenovo ThinkPad T14s Gen 4 AMD (Ryzen 7 PRO 7840U)",
+      "category": "Laptops",
+      "score": 0.024802,
+      "relevant": false
+     },
+     {
+      "name": "ASUS ROG Zephyrus G14 2024 (Ryzen 9 8945HS, RTX 4060)",
+      "category": "Laptops",
+      "score": 0.023676,
+      "relevant": false
+     }
+    ]
+   },
+   "ndcg": {
+    "Keyword (BM25)": 1.0,
+    "Embeddings": 1.0,
+    "Combined": 1.0
+   }
+  },
+  {
+   "query": "i7-14700K",
+   "type": "lookup",
+   "rule": "",
+   "relevantCount": 1,
+   "results": {
+    "Keyword (BM25)": [
+     {
+      "name": "Intel Core i7-14700K (20-core, 5.6 GHz)",
+      "category": "Components",
+      "score": 21.489873,
+      "relevant": true
+     },
+     {
+      "name": "HP OMEN 16 (i7-13700H, RTX 4070)",
+      "category": "Laptops",
+      "score": 4.647025,
+      "relevant": false
+     },
+     {
+      "name": "Acer Predator Helios Neo 16 (i7-13700HX, RTX 4060)",
+      "category": "Laptops",
+      "score": 4.647025,
+      "relevant": false
+     },
+     {
+      "name": "Dell XPS 13 Plus 9320 (i7-1360P)",
+      "category": "Laptops",
+      "score": 4.54996,
+      "relevant": false
+     },
+     {
+      "name": "Dell Latitude 7440 (i7-1365U)",
+      "category": "Laptops",
+      "score": 4.539425,
+      "relevant": false
+     }
+    ],
+    "Embeddings": [
+     {
+      "name": "Intel Core i7-14700K (20-core, 5.6 GHz)",
+      "category": "Components",
+      "score": 0.467726,
+      "relevant": true
+     },
+     {
+      "name": "Intel Core i5-14600K (14-core, 5.3 GHz)",
+      "category": "Components",
+      "score": 0.413782,
+      "relevant": false
+     },
+     {
+      "name": "Dell Latitude 7440 (i7-1365U)",
+      "category": "Laptops",
+      "score": 0.392877,
+      "relevant": false
+     },
+     {
+      "name": "HP Spectre x360 14\" OLED (i7-1355U)",
+      "category": "Laptops",
+      "score": 0.388384,
+      "relevant": false
+     },
+     {
+      "name": "LG Gram 14 (i7-1360P)",
+      "category": "Laptops",
+      "score": 0.383817,
+      "relevant": false
+     }
+    ],
+    "Combined": [
+     {
+      "name": "Intel Core i7-14700K (20-core, 5.6 GHz)",
+      "category": "Components",
+      "score": 0.032787,
+      "relevant": true
+     },
+     {
+      "name": "Dell Latitude 7440 (i7-1365U)",
+      "category": "Laptops",
+      "score": 0.031258,
+      "relevant": false
+     },
+     {
+      "name": "HP Spectre x360 14\" OLED (i7-1355U)",
+      "category": "Laptops",
+      "score": 0.030777,
+      "relevant": false
+     },
+     {
+      "name": "Dell XPS 13 Plus 9320 (i7-1360P)",
+      "category": "Laptops",
+      "score": 0.02971,
+      "relevant": false
+     },
+     {
+      "name": "LG Gram 14 (i7-1360P)",
+      "category": "Laptops",
+      "score": 0.02967,
+      "relevant": false
+     }
+    ]
+   },
+   "ndcg": {
+    "Keyword (BM25)": 1.0,
+    "Embeddings": 1.0,
+    "Combined": 1.0
+   }
+  },
+  {
+   "query": "SN850X",
+   "type": "lookup",
+   "rule": "",
+   "relevantCount": 1,
+   "results": {
+    "Keyword (BM25)": [
+     {
+      "name": "WD Black SN850X 1TB NVMe SSD",
+      "category": "Drives & Storage",
+      "score": 8.771565,
+      "relevant": true
+     }
+    ],
+    "Embeddings": [
+     {
+      "name": "Samsung ViewFinity S9 27\" 5K IPS",
+      "category": "Monitors",
+      "score": 0.481903,
+      "relevant": false
+     },
+     {
+      "name": "WD Black SN850X 1TB NVMe SSD",
+      "category": "Drives & Storage",
+      "score": 0.471953,
+      "relevant": true
+     },
+     {
+      "name": "ASUS ROG Flow X16 (Ryzen 9 7940HX, RTX 4070)",
+      "category": "Laptops",
+      "score": 0.4285,
+      "relevant": false
+     },
+     {
+      "name": "MSI Vector GP68HX (i9-13980HX, RTX 4070 Ti)",
+      "category": "Laptops",
+      "score": 0.428154,
+      "relevant": false
+     },
+     {
+      "name": "TP-Link TL-SG108 8-Port Gigabit Switch",
+      "category": "Networking",
+      "score": 0.422352,
+      "relevant": false
+     }
+    ],
+    "Combined": [
+     {
+      "name": "WD Black SN850X 1TB NVMe SSD",
+      "category": "Drives & Storage",
+      "score": 0.032522,
+      "relevant": true
+     },
+     {
+      "name": "Dell XPS 13 9315 (i5-1230U)",
+      "category": "Laptops",
+      "score": 0.027588,
+      "relevant": false
+     },
+     {
+      "name": "ASUS ROG Zephyrus G14 2024 (Ryzen 9 8945HS, RTX 4060)",
+      "category": "Laptops",
+      "score": 0.02712,
+      "relevant": false
+     },
+     {
+      "name": "ASUS ROG Strix SCAR 16 (i9-14900HX, RTX 4080)",
+      "category": "Laptops",
+      "score": 0.026754,
+      "relevant": false
+     },
+     {
+      "name": "MSI Vector GP68HX (i9-13980HX, RTX 4070 Ti)",
+      "category": "Laptops",
+      "score": 0.026736,
+      "relevant": false
+     }
+    ]
+   },
+   "ndcg": {
+    "Keyword (BM25)": 1.0,
+    "Embeddings": 0.63093,
+    "Combined": 1.0
+   }
+  },
+  {
+   "query": "NH-D15",
+   "type": "lookup",
+   "rule": "",
+   "relevantCount": 1,
+   "results": {
+    "Keyword (BM25)": [
+     {
+      "name": "Noctua NH-D15 Chromax Black Air Cooler",
+      "category": "Components",
+      "score": 24.28227,
+      "relevant": true
+     }
+    ],
+    "Embeddings": [
+     {
+      "name": "Noctua NH-D15 Chromax Black Air Cooler",
+      "category": "Components",
+      "score": 0.430456,
+      "relevant": true
+     },
+     {
+      "name": "Corsair Vengeance RGB Pro DDR4-3600 32GB (2\u00d716GB)",
+      "category": "Memory",
+      "score": 0.253507,
+      "relevant": false
+     },
+     {
+      "name": "Keychron Q3 Max QMK TKL Keyboard",
+      "category": "Keyboards",
+      "score": 0.234923,
+      "relevant": false
+     },
+     {
+      "name": "Corsair Dominator Titanium DDR5-7200 32GB (2\u00d716GB)",
+      "category": "Memory",
+      "score": 0.234674,
+      "relevant": false
+     },
+     {
+      "name": "Acer Predator Helios Neo 16 (i7-13700HX, RTX 4060)",
+      "category": "Laptops",
+      "score": 0.231457,
+      "relevant": false
+     }
+    ],
+    "Combined": [
+     {
+      "name": "Noctua NH-D15 Chromax Black Air Cooler",
+      "category": "Components",
+      "score": 0.032787,
+      "relevant": true
+     },
+     {
+      "name": "Acer Predator Helios Neo 16 (i7-13700HX, RTX 4060)",
+      "category": "Laptops",
+      "score": 0.026621,
+      "relevant": false
+     },
+     {
+      "name": "ASUS ZenBook 14 OLED (Ryzen 7 7745HX)",
+      "category": "Laptops",
+      "score": 0.025795,
+      "relevant": false
+     },
+     {
+      "name": "MSI Creator Z16P B12UHST (i7-12700H, RTX 3080 Ti)",
+      "category": "Laptops",
+      "score": 0.025658,
+      "relevant": false
+     },
+     {
+      "name": "Dell XPS 13 9315 (i5-1230U)",
+      "category": "Laptops",
+      "score": 0.025603,
+      "relevant": false
+     }
+    ]
+   },
+   "ndcg": {
+    "Keyword (BM25)": 1.0,
+    "Embeddings": 1.0,
+    "Combined": 1.0
+   }
+  },
+  {
+   "query": "M404dn",
+   "type": "lookup",
+   "rule": "",
+   "relevantCount": 1,
+   "results": {
+    "Keyword (BM25)": [
+     {
+      "name": "HP LaserJet Pro M404dn Monochrome Printer",
+      "category": "Printers",
+      "score": 8.284593,
+      "relevant": true
+     }
+    ],
+    "Embeddings": [
+     {
+      "name": "Lenovo ThinkPad T14s Gen 4 AMD (Ryzen 7 PRO 7840U)",
+      "category": "Laptops",
+      "score": 0.419686,
+      "relevant": false
+     },
+     {
+      "name": "HP LaserJet Pro M404dn Monochrome Printer",
+      "category": "Printers",
+      "score": 0.402862,
+      "relevant": true
+     },
+     {
+      "name": "Crucial Pro DDR4-3200 32GB (2\u00d716GB)",
+      "category": "Memory",
+      "score": 0.349667,
+      "relevant": false
+     },
+     {
+      "name": "Corsair Vengeance RGB Pro DDR4-3600 32GB (2\u00d716GB)",
+      "category": "Memory",
+      "score": 0.348433,
+      "relevant": false
+     },
+     {
+      "name": "Apple MacBook Pro 14\" M4",
+      "category": "Laptops",
+      "score": 0.346651,
+      "relevant": false
+     }
+    ],
+    "Combined": [
+     {
+      "name": "HP LaserJet Pro M404dn Monochrome Printer",
+      "category": "Printers",
+      "score": 0.032522,
+      "relevant": true
+     },
+     {
+      "name": "Apple MacBook Pro 14\" M4",
+      "category": "Laptops",
+      "score": 0.028898,
+      "relevant": false
+     },
+     {
+      "name": "Apple MacBook Pro 14\" M4 Pro",
+      "category": "Laptops",
+      "score": 0.028485,
+      "relevant": false
+     },
+     {
+      "name": "Lenovo ThinkPad T14s Gen 4 AMD (Ryzen 7 PRO 7840U)",
+      "category": "Laptops",
+      "score": 0.02681,
+      "relevant": false
+     },
+     {
+      "name": "Apple MacBook Pro 16\" M4 Max",
+      "category": "Laptops",
+      "score": 0.026671,
+      "relevant": false
+     }
+    ]
+   },
+   "ndcg": {
+    "Keyword (BM25)": 1.0,
+    "Embeddings": 0.63093,
+    "Combined": 1.0
+   }
+  },
+  {
+   "query": "office chair with lumbar support",
+   "type": "none",
+   "rule": "Not sold here",
+   "relevantCount": 0,
+   "results": {
+    "Keyword (BM25)": [
+     {
+      "name": "Ubiquiti UniFi Switch Flex Mini 5-Port",
+      "category": "Networking",
+      "score": 5.681648,
+      "relevant": false
+     },
+     {
+      "name": "APC UPS 600VA Surge Protector Battery Backup",
+      "category": "Accessories",
+      "score": 4.952292,
+      "relevant": false
+     },
+     {
+      "name": "BenQ GW2785TC 27\" FHD IPS USB-C",
+      "category": "Monitors",
+      "score": 4.333442,
+      "relevant": false
+     },
+     {
+      "name": "HP Pavilion 15 (i5-1335U)",
+      "category": "Laptops",
+      "score": 4.228928,
+      "relevant": false
+     },
+     {
+      "name": "Govee RGBICWW LED Strip Lights 10m (Matter)",
+      "category": "Smart Home",
+      "score": 3.450615,
+      "relevant": false
+     }
+    ],
+    "Embeddings": [
+     {
+      "name": "Ergotron LX Monitor Arm (Single)",
+      "category": "Accessories",
+      "score": 0.332404,
+      "relevant": false
+     },
+     {
+      "name": "LG 32UN880-B 32\" 4K IPS Ergo USB-C",
+      "category": "Monitors",
+      "score": 0.288841,
+      "relevant": false
+     },
+     {
+      "name": "Microsoft Sculpt Ergonomic Desktop Keyboard",
+      "category": "Keyboards",
+      "score": 0.260201,
+      "relevant": false
+     },
+     {
+      "name": "Lenovo Yoga 9i 14\" OLED (i7-1355U)",
+      "category": "Laptops",
+      "score": 0.256355,
+      "relevant": false
+     },
+     {
+      "name": "Logitech Lift Vertical Ergonomic Mouse",
+      "category": "Mice",
+      "score": 0.233885,
+      "relevant": false
+     }
+    ],
+    "Combined": [
+     {
+      "name": "Microsoft Sculpt Ergonomic Desktop Keyboard",
+      "category": "Keyboards",
+      "score": 0.030798,
+      "relevant": false
+     },
+     {
+      "name": "APC UPS 600VA Surge Protector Battery Backup",
+      "category": "Accessories",
+      "score": 0.030214,
+      "relevant": false
+     },
+     {
+      "name": "BenQ GW2785TC 27\" FHD IPS USB-C",
+      "category": "Monitors",
+      "score": 0.028531,
+      "relevant": false
+     },
+     {
+      "name": "Dell P2723D 27\" QHD IPS USB-C",
+      "category": "Monitors",
+      "score": 0.028039,
+      "relevant": false
+     },
+     {
+      "name": "Lenovo Yoga 9i 14\" OLED (i7-1355U)",
+      "category": "Laptops",
+      "score": 0.02524,
+      "relevant": false
+     }
+    ]
+   },
+   "ndcg": {}
+  },
+  {
+   "query": "electric toothbrush",
+   "type": "none",
+   "rule": "Not sold here",
+   "relevantCount": 0,
+   "results": {
+    "Keyword (BM25)": [],
+    "Embeddings": [
+     {
+      "name": "Microsoft Arc Mouse Bluetooth Foldable",
+      "category": "Mice",
+      "score": 0.292016,
+      "relevant": false
+     },
+     {
+      "name": "Logitech MX Anywhere 3S Compact Wireless",
+      "category": "Mice",
+      "score": 0.269106,
+      "relevant": false
+     },
+     {
+      "name": "Apple Magic Mouse (USB-C, Black)",
+      "category": "Mice",
+      "score": 0.268668,
+      "relevant": false
+     },
+     {
+      "name": "Anker 3-in-1 MagSafe Cube Wireless Charger",
+      "category": "Mobile Accessories",
+      "score": 0.247084,
+      "relevant": false
+     },
+     {
+      "name": "Logitech Lift Vertical Ergonomic Mouse",
+      "category": "Mice",
+      "score": 0.245529,
+      "relevant": false
+     }
+    ],
+    "Combined": [
+     {
+      "name": "Apple MacBook Air 13\" M3",
+      "category": "Laptops",
+      "score": 0.023856,
+      "relevant": false
+     },
+     {
+      "name": "Apple MacBook Air 15\" M3",
+      "category": "Laptops",
+      "score": 0.021843,
+      "relevant": false
+     },
+     {
+      "name": "ASUS ZenBook 14 OLED (Ryzen 7 7745HX)",
+      "category": "Laptops",
+      "score": 0.020646,
+      "relevant": false
+     },
+     {
+      "name": "Microsoft Arc Mouse Bluetooth Foldable",
+      "category": "Mice",
+      "score": 0.020613,
+      "relevant": false
+     },
+     {
+      "name": "Samsung Galaxy Book3 Pro 14\" (i7-1360P)",
+      "category": "Laptops",
+      "score": 0.020481,
+      "relevant": false
+     }
+    ]
+   },
+   "ndcg": {}
+  },
+  {
+   "query": "fridge with an ice maker",
+   "type": "none",
+   "rule": "Not sold here",
+   "relevantCount": 0,
+   "results": {
+    "Keyword (BM25)": [],
+    "Embeddings": [
+     {
+      "name": "Corsair H60x 120mm AIO Cooler",
+      "category": "Components",
+      "score": 0.240531,
+      "relevant": false
+     },
+     {
+      "name": "NZXT Kraken 240 RGB AIO Liquid Cooler",
+      "category": "Components",
+      "score": 0.226435,
+      "relevant": false
+     },
+     {
+      "name": "Corsair H150i Elite LCD 360mm AIO Cooler",
+      "category": "Components",
+      "score": 0.221701,
+      "relevant": false
+     },
+     {
+      "name": "Corsair A115 Air Cooler",
+      "category": "Components",
+      "score": 0.198488,
+      "relevant": false
+     },
+     {
+      "name": "Noctua NH-D15 Chromax Black Air Cooler",
+      "category": "Components",
+      "score": 0.196371,
+      "relevant": false
+     }
+    ],
+    "Combined": [
+     {
+      "name": "Apple MacBook Air 15\" M3",
+      "category": "Laptops",
+      "score": 0.030214,
+      "relevant": false
+     },
+     {
+      "name": "Lenovo ThinkPad X1 Carbon Gen 12 (i7-1365U)",
+      "category": "Laptops",
+      "score": 0.02967,
+      "relevant": false
+     },
+     {
+      "name": "Apple MacBook Pro 14\" M4",
+      "category": "Laptops",
+      "score": 0.02885,
+      "relevant": false
+     },
+     {
+      "name": "Apple MacBook Air 13\" M3",
+      "category": "Laptops",
+      "score": 0.028589,
+      "relevant": false
+     },
+     {
+      "name": "ASUS ZenBook Pro 14 OLED (i9-13900H)",
+      "category": "Laptops",
+      "score": 0.027242,
+      "relevant": false
+     }
+    ]
+   },
+   "ndcg": {}
+  },
+  {
+   "query": "PlayStation 5 console",
+   "type": "none",
+   "rule": "Not sold here",
+   "relevantCount": 0,
+   "results": {
+    "Keyword (BM25)": [
+     {
+      "name": "Corsair Virtuoso RGB Wireless XT",
+      "category": "Audio",
+      "score": 13.494416,
+      "relevant": false
+     },
+     {
+      "name": "Seagate Expansion Desktop 8TB External HDD",
+      "category": "Drives & Storage",
+      "score": 4.838253,
+      "relevant": false
+     },
+     {
+      "name": "Logitech G535 Lightspeed Wireless Headset",
+      "category": "Audio",
+      "score": 4.722244,
+      "relevant": false
+     },
+     {
+      "name": "Acer Aspire 5 (Ryzen 5 7530U)",
+      "category": "Laptops",
+      "score": 2.42003,
+      "relevant": false
+     },
+     {
+      "name": "AMD Ryzen 5 7600X (6-core, 5.3 GHz)",
+      "category": "Components",
+      "score": 2.408417,
+      "relevant": false
+     }
+    ],
+    "Embeddings": [
+     {
+      "name": "Corsair Virtuoso RGB Wireless XT",
+      "category": "Audio",
+      "score": 0.309469,
+      "relevant": false
+     },
+     {
+      "name": "Logitech G560 LIGHTSYNC RGB PC Speakers",
+      "category": "Audio",
+      "score": 0.303293,
+      "relevant": false
+     },
+     {
+      "name": "G.Skill Trident Z5 RGB DDR5-6400 32GB (2\u00d716GB)",
+      "category": "Memory",
+      "score": 0.296997,
+      "relevant": false
+     },
+     {
+      "name": "AMD Ryzen 5 7600X (6-core, 5.3 GHz)",
+      "category": "Components",
+      "score": 0.290282,
+      "relevant": false
+     },
+     {
+      "name": "Ducky One 3 SF 65% Mechanical Keyboard",
+      "category": "Keyboards",
+      "score": 0.269117,
+      "relevant": false
+     }
+    ],
+    "Combined": [
+     {
+      "name": "Corsair Virtuoso RGB Wireless XT",
+      "category": "Audio",
+      "score": 0.032787,
+      "relevant": false
+     },
+     {
+      "name": "Logitech G535 Lightspeed Wireless Headset",
+      "category": "Audio",
+      "score": 0.031025,
+      "relevant": false
+     },
+     {
+      "name": "AMD Ryzen 5 7600X (6-core, 5.3 GHz)",
+      "category": "Components",
+      "score": 0.03101,
+      "relevant": false
+     },
+     {
+      "name": "GoPro HERO12 Black",
+      "category": "Cameras",
+      "score": 0.027984,
+      "relevant": false
+     },
+     {
+      "name": "Intel Core i5-14600K (14-core, 5.3 GHz)",
+      "category": "Components",
+      "score": 0.024501,
+      "relevant": false
+     }
+    ]
+   },
+   "ndcg": {}
+  },
+  {
+   "query": "drone with a gimbal camera",
+   "type": "none",
+   "rule": "Not sold here",
+   "relevantCount": 0,
+   "results": {
+    "Keyword (BM25)": [
+     {
+      "name": "GoPro HERO12 Black",
+      "category": "Cameras",
+      "score": 10.777884,
+      "relevant": false
+     },
+     {
+      "name": "Google Nest Hub Max (2nd Gen)",
+      "category": "Smart Home",
+      "score": 4.234387,
+      "relevant": false
+     },
+     {
+      "name": "Anker 360 Case for iPhone 15 Pro Max",
+      "category": "Mobile Accessories",
+      "score": 4.017588,
+      "relevant": false
+     },
+     {
+      "name": "Arlo Ultra 2 4K Outdoor Security Camera",
+      "category": "Smart Home",
+      "score": 3.822686,
+      "relevant": false
+     },
+     {
+      "name": "DJI Action 4 Adventure Combo",
+      "category": "Cameras",
+      "score": 3.585183,
+      "relevant": false
+     }
+    ],
+    "Embeddings": [
+     {
+      "name": "GoPro HERO12 Black",
+      "category": "Cameras",
+      "score": 0.485285,
+      "relevant": false
+     },
+     {
+      "name": "DJI Osmo Action 4",
+      "category": "Cameras",
+      "score": 0.423101,
+      "relevant": false
+     },
+     {
+      "name": "DJI Action 4 Adventure Combo",
+      "category": "Cameras",
+      "score": 0.420473,
+      "relevant": false
+     },
+     {
+      "name": "Sony ZV-E1 Full-Frame Vlogging Camera",
+      "category": "Cameras",
+      "score": 0.376061,
+      "relevant": false
+     },
+     {
+      "name": "Nikon Z fc Retro APS-C Mirrorless (Body)",
+      "category": "Cameras",
+      "score": 0.356125,
+      "relevant": false
+     }
+    ],
+    "Combined": [
+     {
+      "name": "GoPro HERO12 Black",
+      "category": "Cameras",
+      "score": 0.032787,
+      "relevant": false
+     },
+     {
+      "name": "DJI Action 4 Adventure Combo",
+      "category": "Cameras",
+      "score": 0.031258,
+      "relevant": false
+     },
+     {
+      "name": "Sony ZV-E1 Full-Frame Vlogging Camera",
+      "category": "Cameras",
+      "score": 0.030118,
+      "relevant": false
+     },
+     {
+      "name": "Arlo Ultra 2 4K Outdoor Security Camera",
+      "category": "Smart Home",
+      "score": 0.029911,
+      "relevant": false
+     },
+     {
+      "name": "GoPro HERO12 Black + Volta Battery Grip Bundle",
+      "category": "Cameras",
+      "score": 0.029857,
+      "relevant": false
+     }
+    ]
+   },
+   "ndcg": {}
+  },
+  {
+   "query": "running shoes for wide feet",
+   "type": "none",
+   "rule": "Not sold here",
+   "relevantCount": 0,
+   "results": {
+    "Keyword (BM25)": [
+     {
+      "name": "Garmin Forerunner 265 Music Running Watch",
+      "category": "Wearables",
+      "score": 6.285374,
+      "relevant": false
+     },
+     {
+      "name": "Epson WorkForce WF-7840 Wide-Format All-in-One",
+      "category": "Printers",
+      "score": 6.155654,
+      "relevant": false
+     },
+     {
+      "name": "Keychron K3 Ultra-Slim Low-Profile TKL",
+      "category": "Keyboards",
+      "score": 5.045919,
+      "relevant": false
+     },
+     {
+      "name": "Apple Silicone Case with MagSafe iPhone 15",
+      "category": "Mobile Accessories",
+      "score": 4.343944,
+      "relevant": false
+     },
+     {
+      "name": "Netgear Nighthawk RS700S Wi-Fi 7 Router",
+      "category": "Networking",
+      "score": 3.851881,
+      "relevant": false
+     }
+    ],
+    "Embeddings": [
+     {
+      "name": "Garmin Forerunner 265 Music Running Watch",
+      "category": "Wearables",
+      "score": 0.222143,
+      "relevant": false
+     },
+     {
+      "name": "Razer DeathAdder V3 HyperSpeed Wireless",
+      "category": "Mice",
+      "score": 0.152413,
+      "relevant": false
+     },
+     {
+      "name": "LG 40WP95C-W 40\" WQHD+ IPS Curved USB-C",
+      "category": "Monitors",
+      "score": 0.152032,
+      "relevant": false
+     },
+     {
+      "name": "Logitech MX Desk Mat Extended (Extended)",
+      "category": "Accessories",
+      "score": 0.146935,
+      "relevant": false
+     },
+     {
+      "name": "Bose QuietComfort Earbuds II",
+      "category": "Audio",
+      "score": 0.139055,
+      "relevant": false
+     }
+    ],
+    "Combined": [
+     {
+      "name": "Garmin Forerunner 265 Music Running Watch",
+      "category": "Wearables",
+      "score": 0.032787,
+      "relevant": false
+     },
+     {
+      "name": "Arlo Ultra 2 4K Outdoor Security Camera",
+      "category": "Smart Home",
+      "score": 0.027652,
+      "relevant": false
+     },
+     {
+      "name": "Epson WorkForce WF-7840 Wide-Format All-in-One",
+      "category": "Printers",
+      "score": 0.026767,
+      "relevant": false
+     },
+     {
+      "name": "Netgear Nighthawk RS700S Wi-Fi 7 Router",
+      "category": "Networking",
+      "score": 0.024819,
+      "relevant": false
+     },
+     {
+      "name": "Garmin Fenix 7X Solar Sapphire (51mm)",
+      "category": "Wearables",
+      "score": 0.02393,
+      "relevant": false
+     }
+    ]
+   },
+   "ndcg": {}
+  },
+  {
+   "query": "acoustic guitar for beginners",
+   "type": "none",
+   "rule": "Not sold here",
+   "relevantCount": 0,
+   "results": {
+    "Keyword (BM25)": [
+     {
+      "name": "Bose QuietComfort Earbuds II",
+      "category": "Audio",
+      "score": 4.838253,
+      "relevant": false
+     },
+     {
+      "name": "Apple HomePod Mini",
+      "category": "Smart Home",
+      "score": 4.547773,
+      "relevant": false
+     },
+     {
+      "name": "Logitech Z623 2.1 Desktop Speaker System",
+      "category": "Audio",
+      "score": 4.506151,
+      "relevant": false
+     }
+    ],
+    "Embeddings": [
+     {
+      "name": "SteelSeries Apex 9 Mini 60% Gaming Keyboard",
+      "category": "Keyboards",
+      "score": 0.290875,
+      "relevant": false
+     },
+     {
+      "name": "Razer Blade 14 (Ryzen 9 7940HX, RTX 4070)",
+      "category": "Laptops",
+      "score": 0.242141,
+      "relevant": false
+     },
+     {
+      "name": "SteelSeries Arctis Nova 1 Wired Gaming Headset",
+      "category": "Audio",
+      "score": 0.230403,
+      "relevant": false
+     },
+     {
+      "name": "Sennheiser HD 660S2 Open-Back Headphones",
+      "category": "Audio",
+      "score": 0.226139,
+      "relevant": false
+     },
+     {
+      "name": "be quiet! Dark Rock Pro 5 Air Cooler",
+      "category": "Components",
+      "score": 0.201159,
+      "relevant": false
+     }
+    ],
+    "Combined": [
+     {
+      "name": "Logitech Z623 2.1 Desktop Speaker System",
+      "category": "Audio",
+      "score": 0.030366,
+      "relevant": false
+     },
+     {
+      "name": "Apple MacBook Air 13\" M3",
+      "category": "Laptops",
+      "score": 0.028783,
+      "relevant": false
+     },
+     {
+      "name": "ASUS ZenBook 14 OLED (Ryzen 7 7745HX)",
+      "category": "Laptops",
+      "score": 0.028191,
+      "relevant": false
+     },
+     {
+      "name": "Razer Blade 14 (Ryzen 9 7940HX, RTX 4070)",
+      "category": "Laptops",
+      "score": 0.026767,
+      "relevant": false
+     },
+     {
+      "name": "HP Spectre x360 14\" OLED (i7-1355U)",
+      "category": "Laptops",
+      "score": 0.026161,
+      "relevant": false
+     }
+    ]
+   },
+   "ndcg": {}
+  },
+  {
+   "query": "paper shredder",
+   "type": "none",
+   "rule": "Not sold here",
+   "relevantCount": 0,
+   "results": {
+    "Keyword (BM25)": [
+     {
+      "name": "Canon PIXMA MG3620 Wireless All-in-One",
+      "category": "Printers",
+      "score": 4.280845,
+      "relevant": false
+     },
+     {
+      "name": "HP LaserJet MFP M236sdw All-in-One Laser",
+      "category": "Printers",
+      "score": 4.19951,
+      "relevant": false
+     },
+     {
+      "name": "HP LaserJet Enterprise M507dn High-Volume",
+      "category": "Printers",
+      "score": 4.045772,
+      "relevant": false
+     },
+     {
+      "name": "HP LaserJet Pro M404dn Monochrome Printer",
+      "category": "Printers",
+      "score": 3.973048,
+      "relevant": false
+     },
+     {
+      "name": "Brother HL-L8360CDW Colour Laser Printer",
+      "category": "Printers",
+      "score": 3.769762,
+      "relevant": false
+     }
+    ],
+    "Embeddings": [
+     {
+      "name": "Epson WorkForce WF-7840 Wide-Format All-in-One",
+      "category": "Printers",
+      "score": 0.344579,
+      "relevant": false
+     },
+     {
+      "name": "Brother HL-L8360CDW Colour Laser Printer",
+      "category": "Printers",
+      "score": 0.278069,
+      "relevant": false
+     },
+     {
+      "name": "HP LaserJet Pro M404dn Monochrome Printer",
+      "category": "Printers",
+      "score": 0.274221,
+      "relevant": false
+     },
+     {
+      "name": "Canon PIXMA MG3620 Wireless All-in-One",
+      "category": "Printers",
+      "score": 0.260913,
+      "relevant": false
+     },
+     {
+      "name": "Epson EcoTank ET-4850 All-in-One Ink Tank",
+      "category": "Printers",
+      "score": 0.256312,
+      "relevant": false
+     }
+    ],
+    "Combined": [
+     {
+      "name": "Canon PIXMA MG3620 Wireless All-in-One",
+      "category": "Printers",
+      "score": 0.032018,
+      "relevant": false
+     },
+     {
+      "name": "Brother HL-L8360CDW Colour Laser Printer",
+      "category": "Printers",
+      "score": 0.031514,
+      "relevant": false
+     },
+     {
+      "name": "HP LaserJet Pro M404dn Monochrome Printer",
+      "category": "Printers",
+      "score": 0.031498,
+      "relevant": false
+     },
+     {
+      "name": "HP LaserJet MFP M236sdw All-in-One Laser",
+      "category": "Printers",
+      "score": 0.031281,
+      "relevant": false
+     },
+     {
+      "name": "HP LaserJet Enterprise M507dn High-Volume",
+      "category": "Printers",
+      "score": 0.030159,
+      "relevant": false
+     }
+    ]
+   },
+   "ndcg": {}
+  }
+ ]
+}

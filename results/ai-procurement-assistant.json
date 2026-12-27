@@ -1,0 +1,224 @@
+{
+ "meta": {
+  "version": "1.0.0",
+  "notebook": "manufacturing/ai-procurement-assistant/ai_procurement_assistant.ipynb",
+  "python": "3.12.13",
+  "numpy": "2.5.0",
+  "pandas": "3.0.3"
+ },
+ "dataset": {
+  "commit": "ffa6da7107adb288334bcce293f6f7cadb16a16a",
+  "purchaseOrders": 32,
+  "receipts": 27,
+  "inspections": 27,
+  "awaiting": 5,
+  "from": "2026-01-02",
+  "to": "2026-05-20"
+ },
+ "weights": {
+  "quality": 0.4,
+  "delivery": 0.35,
+  "lead": 0.25
+ },
+ "leadCap": 30,
+ "sensitivity": {
+  "combinations": 120,
+  "sameOrder": 108,
+  "positions": {
+   "Amrit": [
+    1,
+    1
+   ],
+   "Purohit": [
+    2,
+    2
+   ],
+   "Vishwakarma": [
+    3,
+    5
+   ],
+   "Sudarshan": [
+    3,
+    4
+   ],
+   "Paschim": [
+    4,
+    5
+   ]
+  }
+ },
+ "squaredOrderSame": true,
+ "suppliers": [
+  {
+   "name": "Amrit",
+   "fullName": "Amrit Lubricants Pvt Ltd",
+   "supplies": [
+    "Graphite Based Forging Lubricant"
+   ],
+   "receipts": 5,
+   "onTime": 5,
+   "accepted": 5,
+   "lead": 5.8,
+   "leadMin": 5,
+   "leadMax": 7,
+   "onTimeRange": [
+    0.565509,
+    1.0
+   ],
+   "acceptedRange": [
+    0.565509,
+    1.0
+   ],
+   "score": 95.166667,
+   "scoreSquared": 95.166667,
+   "qualityPoints": 100.0,
+   "deliveryPoints": 100.0,
+   "leadPoints": 80.666667,
+   "looMin": 95.0,
+   "looMax": 95.416667
+  },
+  {
+   "name": "Purohit",
+   "fullName": "Purohit Steel Alloys Pvt Ltd",
+   "supplies": [
+    "EN8 Steel Billet 50mm dia",
+    "EN8 Steel Billet 75mm dia"
+   ],
+   "receipts": 10,
+   "onTime": 10,
+   "accepted": 10,
+   "lead": 7.8,
+   "leadMin": 7,
+   "leadMax": 9,
+   "onTimeRange": [
+    0.72246,
+    1.0
+   ],
+   "acceptedRange": [
+    0.72246,
+    1.0
+   ],
+   "score": 93.5,
+   "scoreSquared": 93.5,
+   "qualityPoints": 100.0,
+   "deliveryPoints": 100.0,
+   "leadPoints": 74.0,
+   "looMin": 93.425926,
+   "looMax": 93.611111
+  },
+  {
+   "name": "Vishwakarma",
+   "fullName": "Vishwakarma Tooling Pvt Ltd",
+   "supplies": [
+    "Graphite Based Forging Lubricant"
+   ],
+   "receipts": 2,
+   "onTime": 2,
+   "accepted": 2,
+   "lead": 21.0,
+   "leadMin": 21,
+   "leadMax": 21,
+   "onTimeRange": [
+    0.342372,
+    1.0
+   ],
+   "acceptedRange": [
+    0.342372,
+    1.0
+   ],
+   "score": 82.5,
+   "scoreSquared": 82.5,
+   "qualityPoints": 100.0,
+   "deliveryPoints": 100.0,
+   "leadPoints": 30.0,
+   "looMin": 82.5,
+   "looMax": 82.5
+  },
+  {
+   "name": "Sudarshan",
+   "fullName": "Sudarshan Metal Trading Co",
+   "supplies": [
+    "EN24 Steel Billet 40mm dia"
+   ],
+   "receipts": 5,
+   "onTime": 2,
+   "accepted": 3,
+   "lead": 11.0,
+   "leadMin": 9,
+   "leadMax": 13,
+   "onTimeRange": [
+    0.117618,
+    0.76928
+   ],
+   "acceptedRange": [
+    0.23072,
+    0.882382
+   ],
+   "score": 53.833333,
+   "scoreSquared": 44.233333,
+   "qualityPoints": 60.0,
+   "deliveryPoints": 40.0,
+   "leadPoints": 63.333333,
+   "looMin": 44.166667,
+   "looMax": 63.75
+  },
+  {
+   "name": "Paschim",
+   "fullName": "Paschim Steel Corporation",
+   "supplies": [
+    "SS304 Steel Billet 40mm dia"
+   ],
+   "receipts": 5,
+   "onTime": 0,
+   "accepted": 3,
+   "lead": 14.0,
+   "leadMin": 12,
+   "leadMax": 16,
+   "onTimeRange": [
+    0.0,
+    0.434491
+   ],
+   "acceptedRange": [
+    0.23072,
+    0.882382
+   ],
+   "score": 37.333333,
+   "scoreSquared": 27.733333,
+   "qualityPoints": 60.0,
+   "deliveryPoints": 0.0,
+   "leadPoints": 53.333333,
+   "looMin": 32.916667,
+   "looMax": 43.541667
+  }
+ ],
+ "rejected": [
+  {
+   "supplier": "Sudarshan",
+   "item_name": "EN24 Steel Billet 40mm dia",
+   "receipt_date": "2026-02-16",
+   "dimensional_reading": "0.06",
+   "hardness_reading": "69"
+  },
+  {
+   "supplier": "Paschim",
+   "item_name": "SS304 Steel Billet 40mm dia",
+   "receipt_date": "2026-03-18",
+   "dimensional_reading": "0.06",
+   "hardness_reading": "69"
+  },
+  {
+   "supplier": "Sudarshan",
+   "item_name": "EN24 Steel Billet 40mm dia",
+   "receipt_date": "2026-04-17",
+   "dimensional_reading": "0.06",
+   "hardness_reading": "69"
+  },
+  {
+   "supplier": "Paschim",
+   "item_name": "SS304 Steel Billet 40mm dia",
+   "receipt_date": "2026-05-20",
+   "dimensional_reading": "0.06",
+   "hardness_reading": "69"
+  }
+ ]
+}

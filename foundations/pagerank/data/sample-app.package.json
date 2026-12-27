@@ -1,0 +1,8 @@
+{
+  "name": "sample-web-application",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A typical Node.js web application, declared only so that npm resolves its dependency graph. No application code.",
+  "dependencies": { "next": "16.1.6", "react": "19.2.0", "react-dom": "19.2.0", "express": "5.1.0", "axios": "1.12.2", "lodash": "4.17.21", "zod": "4.1.12", "jsonwebtoken": "9.0.2", "pg": "8.16.3", "winston": "3.18.3", "dotenv": "17.2.3", "nodemailer": "7.0.9", "ioredis": "5.8.1" },
+  "devDependencies": { "jest": "30.2.0", "eslint": "9.38.0", "webpack": "5.102.1", "webpack-cli": "6.0.1", "@babel/core": "7.28.4", "@babel/preset-env": "7.28.3", "babel-loader": "10.0.0", "typescript": "5.9.3", "prettier": "3.6.2", "nodemon": "3.1.10", "supertest": "7.1.4" }
+}

@@ -1,0 +1,39 @@
+{
+ "name": "Constructed RFM teaching set",
+ "version": "1.0.0",
+ "origin": "Written by hand. Customers inside a group are identical, and a gap in recency was left between two groups so that K-Means separates them cleanly. The four segments are therefore present by construction.",
+ "fields": [
+  "recencyDays",
+  "orders",
+  "spend",
+  "customers"
+ ],
+ "groups": [
+  [5, 35, 8500, 4],
+  [8, 30, 7200, 5],
+  [12, 28, 6500, 5],
+  [7, 33, 7800, 4],
+  [15, 28, 6000, 5],
+  [10, 32, 6900, 4],
+  [6, 38, 9000, 3],
+  [15, 18, 2400, 7],
+  [25, 15, 2000, 9],
+  [20, 17, 2200, 8],
+  [35, 12, 1600, 8],
+  [30, 14, 1800, 9],
+  [45, 13, 1500, 9],
+  [110, 10, 5000, 6],
+  [130, 8, 3800, 7],
+  [150, 6, 3200, 7],
+  [160, 5, 3500, 6],
+  [170, 12, 4800, 7],
+  [120, 8, 3000, 7],
+  [60, 2, 280, 12],
+  [75, 1, 150, 15],
+  [85, 1, 200, 12],
+  [80, 3, 320, 12],
+  [65, 2, 180, 10],
+  [90, 1, 120, 10],
+  [70, 2, 300, 9]
+ ]
+}

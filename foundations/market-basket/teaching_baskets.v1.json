@@ -1,0 +1,115 @@
+{
+ "name": "Constructed grocery teaching set",
+ "version": "1.0.0",
+ "origin": "Written by hand to teach association rules. Not observed purchases. Every repeated basket is an exact copy of its template, so rules with 100% confidence are present by construction.",
+ "templates": [
+  {
+   "items": ["whole-milk", "butter", "yogurt"],
+   "repeat": 12
+  },
+  {
+   "items": ["whole-milk", "yogurt", "tropical-fruit"],
+   "repeat": 10
+  },
+  {
+   "items": ["whole-milk", "butter", "eggs"],
+   "repeat": 8
+  },
+  {
+   "items": ["bread", "butter", "coffee"],
+   "repeat": 12
+  },
+  {
+   "items": ["bread", "eggs", "whole-milk"],
+   "repeat": 10
+  },
+  {
+   "items": ["bread", "coffee", "eggs"],
+   "repeat": 6
+  },
+  {
+   "items": ["pasta", "vegetables", "red-meat"],
+   "repeat": 15
+  },
+  {
+   "items": ["pasta", "cheese", "vegetables"],
+   "repeat": 10
+  },
+  {
+   "items": ["cheese", "wine", "red-meat"],
+   "repeat": 12
+  },
+  {
+   "items": ["cheese", "wine", "tropical-fruit"],
+   "repeat": 8
+  },
+  {
+   "items": ["yogurt", "tropical-fruit", "bread"],
+   "repeat": 8
+  },
+  {
+   "items": ["vegetables", "tropical-fruit"],
+   "repeat": 5
+  },
+  {
+   "items": ["coffee", "whole-milk"],
+   "repeat": 4
+  },
+  {
+   "items": ["rice", "chicken", "vegetables"],
+   "repeat": 15
+  },
+  {
+   "items": ["rice", "chicken", "herbs-spices"],
+   "repeat": 15
+  },
+  {
+   "items": ["herbs-spices", "vegetables", "chicken"],
+   "repeat": 10
+  },
+  {
+   "items": ["beer", "red-meat", "soda"],
+   "repeat": 12
+  },
+  {
+   "items": ["beer", "bread", "soda"],
+   "repeat": 10
+  },
+  {
+   "items": ["chocolate", "whole-milk"],
+   "repeat": 12
+  },
+  {
+   "items": ["chocolate", "coffee"],
+   "repeat": 12
+  },
+  {
+   "items": ["wine", "cheese", "herbs-spices"],
+   "repeat": 12
+  },
+  {
+   "items": ["pasta", "wine", "cheese"],
+   "repeat": 8
+  },
+  {
+   "items": ["soda", "bread", "chocolate"],
+   "repeat": 10
+  },
+  {
+   "items": ["rice", "eggs", "bread"],
+   "repeat": 8
+  },
+  {
+   "items": ["coffee", "chocolate", "whole-milk"],
+   "repeat": 8
+  },
+  {
+   "items": ["yogurt", "tropical-fruit", "whole-milk"],
+   "repeat": 7
+  },
+  {
+   "items": ["chicken", "vegetables", "eggs"],
+   "repeat": 8
+  }
+ ]
+}

@@ -1,0 +1,271 @@
+{
+ "meta": {
+  "version": "1.0.0",
+  "notebook": "manufacturing/supplier-intelligence-dashboard/supplier_intelligence_dashboard.ipynb",
+  "python": "3.12.13",
+  "numpy": "2.5.0",
+  "pandas": "3.0.3"
+ },
+ "dataset": {
+  "commit": "ffa6da7107adb288334bcce293f6f7cadb16a16a",
+  "orders": 32,
+  "spend": 4544400.0,
+  "from": "2026-01-02",
+  "to": "2026-06-06",
+  "workOrders": 50,
+  "suppliersOnFile": 8
+ },
+ "index": 4711.690355,
+ "suppliers": [
+  {
+   "name": "Purohit",
+   "fullName": "Purohit Steel Alloys Pvt Ltd",
+   "spend": 3000000.0,
+   "share": 0.660153,
+   "orders": 12.0,
+   "score": 93.5,
+   "onTime": 10,
+   "accepted": 10,
+   "receipts": 10,
+   "lead": 7.8,
+   "materials": [
+    "EN8 Steel Billet 50mm dia",
+    "EN8 Steel Billet 75mm dia"
+   ],
+   "singleSourced": true,
+   "workOrders": 20,
+   "products": [
+    "Connecting Rod 4-Cyl",
+    "Coupling Half",
+    "Flange DN50 Class 150",
+    "Propeller Shaft Yoke"
+   ],
+   "salesShare": 0.463609,
+   "monthly": {
+    "2026-01": 500000.0,
+    "2026-02": 500000.0,
+    "2026-03": 500000.0,
+    "2026-04": 500000.0,
+    "2026-05": 500000.0,
+    "2026-06": 500000.0
+   }
+  },
+  {
+   "name": "Sudarshan",
+   "fullName": "Sudarshan Metal Trading Co",
+   "spend": 566400.0,
+   "share": 0.124637,
+   "orders": 6.0,
+   "score": 53.833333,
+   "onTime": 2,
+   "accepted": 3,
+   "receipts": 5,
+   "lead": 11.0,
+   "materials": [
+    "EN24 Steel Billet 40mm dia"
+   ],
+   "singleSourced": true,
+   "workOrders": 10,
+   "products": [
+    "Crankshaft 3-Cyl",
+    "Knuckle Pin"
+   ],
+   "salesShare": 0.247804,
+   "monthly": {
+    "2026-01": 94400.0,
+    "2026-02": 94400.0,
+    "2026-03": 94400.0,
+    "2026-04": 94400.0,
+    "2026-05": 94400.0,
+    "2026-06": 94400.0
+   }
+  },
+  {
+   "name": "Paschim",
+   "fullName": "Paschim Steel Corporation",
+   "spend": 504000.0,
+   "share": 0.110906,
+   "orders": 6.0,
+   "score": 37.333333,
+   "onTime": 0,
+   "accepted": 3,
+   "receipts": 5,
+   "lead": 14.0,
+   "materials": [
+    "SS304 Steel Billet 40mm dia"
+   ],
+   "singleSourced": true,
+   "workOrders": 5,
+   "products": [
+    "Valve Component Body"
+   ],
+   "salesShare": 0.058471,
+   "monthly": {
+    "2026-01": 84000.0,
+    "2026-02": 84000.0,
+    "2026-03": 84000.0,
+    "2026-04": 84000.0,
+    "2026-05": 84000.0,
+    "2026-06": 84000.0
+   }
+  },
+  {
+   "name": "Amrit",
+   "fullName": "Amrit Lubricants Pvt Ltd",
+   "spend": 384000.0,
+   "share": 0.0845,
+   "orders": 6.0,
+   "score": 95.166667,
+   "onTime": 5,
+   "accepted": 5,
+   "receipts": 5,
+   "lead": 5.8,
+   "materials": [
+    "Graphite Based Forging Lubricant"
+   ],
+   "singleSourced": false,
+   "workOrders": 50,
+   "products": [
+    "Connecting Rod 4-Cyl",
+    "Coupling Half",
+    "Crankshaft 3-Cyl",
+    "Flange DN50 Class 150",
+    "Flange DN80 Class 300",
+    "Gear Blank Module 3",
+    "Knuckle Pin",
+    "Propeller Shaft Yoke",
+    "Steering Spindle",
+    "Valve Component Body"
+   ],
+   "salesShare": 1.0,
+   "monthly": {
+    "2026-01": 64000.0,
+    "2026-02": 64000.0,
+    "2026-03": 64000.0,
+    "2026-04": 64000.0,
+    "2026-05": 64000.0,
+    "2026-06": 64000.0
+   }
+  },
+  {
+   "name": "Vishwakarma",
+   "fullName": "Vishwakarma Tooling Pvt Ltd",
+   "spend": 90000.0,
+   "share": 0.019805,
+   "orders": 2.0,
+   "score": 82.5,
+   "onTime": 2,
+   "accepted": 2,
+   "receipts": 2,
+   "lead": 21.0,
+   "materials": [
+    "Graphite Based Forging Lubricant"
+   ],
+   "singleSourced": false,
+   "workOrders": 50,
+   "products": [
+    "Connecting Rod 4-Cyl",
+    "Coupling Half",
+    "Crankshaft 3-Cyl",
+    "Flange DN50 Class 150",
+    "Flange DN80 Class 300",
+    "Gear Blank Module 3",
+    "Knuckle Pin",
+    "Propeller Shaft Yoke",
+    "Steering Spindle",
+    "Valve Component Body"
+   ],
+   "salesShare": 1.0,
+   "monthly": {
+    "2026-01": 45000.0,
+    "2026-04": 45000.0
+   }
+  }
+ ],
+ "materials": [
+  {
+   "item_code": "RM-EN24-40",
+   "item_name": "EN24 Steel Billet 40mm dia",
+   "suppliers": [
+    "Sudarshan"
+   ],
+   "spend": 566400.0,
+   "single": true
+  },
+  {
+   "item_code": "RM-EN8-50",
+   "item_name": "EN8 Steel Billet 50mm dia",
+   "suppliers": [
+    "Purohit"
+   ],
+   "spend": 2160000.0,
+   "single": true
+  },
+  {
+   "item_code": "RM-EN8-75",
+   "item_name": "EN8 Steel Billet 75mm dia",
+   "suppliers": [
+    "Purohit"
+   ],
+   "spend": 840000.0,
+   "single": true
+  },
+  {
+   "item_code": "RM-GRAPH-LUB",
+   "item_name": "Graphite Based Forging Lubricant",
+   "suppliers": [
+    "Amrit",
+    "Vishwakarma"
+   ],
+   "spend": 474000.0,
+   "single": false
+  },
+  {
+   "item_code": "RM-SS304-40",
+   "item_name": "SS304 Steel Billet 40mm dia",
+   "suppliers": [
+    "Paschim"
+   ],
+   "spend": 504000.0,
+   "single": true
+  }
+ ],
+ "unbought": [
+  {
+   "item_code": "RM-CUT-OIL",
+   "item_name": "Cutting Oil Concentrate",
+   "workOrders": 40
+  },
+  {
+   "item_code": "RM-EN19-50",
+   "item_name": "EN19 Steel Billet 50mm dia",
+   "workOrders": 15
+  }
+ ],
+ "whatIf": [
+  {
+   "moved": 0,
+   "index": 4711.690355
+  },
+  {
+   "moved": 0.1,
+   "index": 3927.246416
+  },
+  {
+   "moved": 0.2,
+   "index": 3317.123351
+  },
+  {
+   "moved": 0.3,
+   "index": 2881.321163
+  },
+  {
+   "moved": 0.4,
+   "index": 2619.839849
+  },
+  {
+   "moved": 0.5,
+   "index": 2532.679412
+  }
+ ]
+}
